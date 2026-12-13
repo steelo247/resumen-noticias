@@ -42,8 +42,8 @@ FUENTES = {
     ],
     "Mercados y bolsillo": [
         ("Google News BCE", gnews("BCE euríbor tipos")),
-        ("Google News Riksbank", gnews("Riksbank krona elpris", "en", "GB")),
-        ("Google News mercados", gnews("MSCI World bolsa mercados")),
+        ("Google News Riksbank", gnews("Riksbanken OR elpriset OR kronan", "sv", "SE")),
+        ("Google News mercados", gnews("bolsas Wall Street Ibex mercados")),
     ],
     "Medioambiente": [
         ("Google News clima", gnews("clima medioambiente energía renovable")),
