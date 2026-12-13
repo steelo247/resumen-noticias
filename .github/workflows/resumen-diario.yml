@@ -2,7 +2,7 @@ name: Resumen diario
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "30 3 * * *"
   workflow_dispatch:
 
 permissions:
