@@ -1,0 +1,235 @@
+{
+  "fecha": "2026-12-13",
+  "titulo": "Domingo 13 de diciembre de 2026",
+  "semanal": true,
+  "tema_del_dia": {
+    "titulo": "Puigdemont vuelve a Cataluña tras nueve años en Bélgica",
+    "texto": "Ya amnistiado, regresó el sábado y fue recibido en el Parlament, donde defendió el 1-O y pidió reactivar la vía independentista. Llega en plena negociación PP-Vox para formar Gobierno, así que la cuestión territorial marcará el arranque de la legislatura.",
+    "fuente": "EFE / Infobae",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "PP, Vox y UPN suman 186 escaños tras el 29-N; Feijóo quiere cerrar el pacto programático con Vox antes del 23 de diciembre.",
+              "fuente": "Teleceuta",
+              "url": "https://teleceuta.com/feijoo-apuesta-por-un-gobierno-de-coalicion-con-vox-y-planea-cerrar-el-acuerdo-programatico-antes-del-23-de-diciembre/"
+            },
+            {
+              "texto": "Sánchez sigue en funciones y deja la secretaría general del PSOE; Armengol dirige la gestora.",
+              "fuente": "Qué!",
+              "url": "https://www.que.es/2026/12/04/gobierno-pp-vox-investidura-feijoo/"
+            },
+            {
+              "texto": "Las Cortes se constituyen el 23 de diciembre y el Rey prevé abrir consultas el 30.",
+              "fuente": "Moncloa.com",
+              "url": "https://www.moncloa.com/2026/12/02/sanchez-moncloa-gobierno-3478196"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El IPC adelantado de noviembre baja al 4,1%, ocho décimas menos que en octubre.",
+              "fuente": "INE",
+              "url": "https://ine.es/dyngs/Prensa/adIPC1126.pdf"
+            },
+            {
+              "texto": "La Seguridad Social cierra noviembre con 22,6 millones de afiliados, +3,6% interanual; construcción lidera (+7,6%).",
+              "fuente": "Ministerio de Inclusión",
+              "url": "https://www.inclusion.gob.es/es/w/la-seguridad-social-suma-cerca-de-788.000-afiliados-en-el-ultimo-ano-y-se-mantiene-por-encima-de-los-22-6-millones-en-noviembre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Sikorski replica a Trump que EE. UU. no tiene tropas ni da dinero a Ucrania que pueda retirar.",
+              "fuente": "The Daily Letter",
+              "url": "https://dailyletter.us/topic/poland"
+            },
+            {
+              "texto": "Solo el 42,1% de los polacos apoya derribar misiles rusos sobre Ucrania que vayan hacia Polonia (casi 70% hace dos años).",
+              "fuente": "GSC",
+              "url": "https://www.gscentre.eu/post/disinformation-in-poland-risk-assessment-12-december-2026"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El banco central mantiene el tipo de referencia en el 3,75% con la inflación en el 3,1%.",
+              "fuente": "Rankia PL",
+              "url": "https://rankia.pl/decyzja-rpp-w-grudniu-2026-stopy-375-podwyzka-to-61-zl-do-raty/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Kristersson forma nuevo Gobierno de centroderecha; Busch pasa a Exteriores y Thand Ringqvist (Centro) es viceprimera ministra.",
+              "fuente": "Reuters / US News",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-04/swedens-new-government-to-prioritise-long-term-growth-prime-minister-says"
+            },
+            {
+              "texto": "El Riksdag aprueba el presupuesto 2027 (176-136) sin las promesas electorales; la batalla llega en primavera.",
+              "fuente": "The Local",
+              "url": "https://thelocal.se/20261210/today-in-sweden-green-light-for-budget-and-new-deadly-violence-stats"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El paro registrado baja al 6,3% en noviembre (6,7% hace un año).",
+              "fuente": "The Local",
+              "url": "https://thelocal.se/20261210/today-in-sweden-green-light-for-budget-and-new-deadly-violence-stats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Costa aplaza la negociación del presupuesto plurianual a la segunda mitad de enero; la cumbre del 16 de diciembre durará un solo día.",
+              "fuente": "European Pravda",
+              "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El Senado aprueba (82-14) financiación temporal y evita el cierre del Gobierno.",
+              "fuente": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013"
+            },
+            {
+              "texto": "El Supremo revisará los nombramientos de fiscales federales sin confirmación del Senado.",
+              "fuente": "PBS",
+              "url": "https://www.pbs.org/newshour/tag/donald-trump"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La Fed sube tipos 25 pb hasta el 4–4,25% y prevé dos subidas más en 2027.",
+              "fuente": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027"
+            },
+            {
+              "texto": "Semana dura en Wall Street: el S&P 500 cae un 3,2% y queda ~10% bajo su récord de octubre.",
+              "fuente": "Open Outcry",
+              "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-1a6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "El BCE decide el jueves 17; el mercado da por hecha una subida del depósito del 2,50% al 2,75%.",
+      "fuente": "Rankia",
+      "url": "https://www.rankia.com/blog/mejores-depositos/7572496-bce-subida-tipos-diciembre"
+    },
+    {
+      "texto": "El euríbor baja por cuarta sesión seguida, hasta el 3,281%.",
+      "fuente": "Rankia",
+      "url": "https://www.rankia.com/blog/mejores-hipotecas/7585539-euribor-hoy-11-diciembre-2026"
+    },
+    {
+      "texto": "MSCI World −3,19% en la semana (+2,80% en el año); emergentes −3,90%.",
+      "fuente": "MarketScreener",
+      "url": "https://www.marketscreener.com/quote/index/MSCI-WORLD-107361487/"
+    },
+    {
+      "texto": "Luz en SE3 (Eskilstuna): 141,61 öre/kWh sin IVA el sábado.",
+      "fuente": "elbruk.se",
+      "url": "https://www.elbruk.se/"
+    },
+    {
+      "texto": "Riksbank decide el 16; Nordea espera que mantenga ahora y suba en febrero.",
+      "fuente": "The Star / Bloomberg",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/08/swedishinflation-rise-backs-riksbank-outlook"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "La OMS calcula que mejorar agua, saneamiento e higiene ha salvado 3,8 millones de vidas desde 2000.",
+      "fuente": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-50-of-2026/"
+    },
+    {
+      "texto": "Tailandia aprueba una ley que reconoce el derecho de sus ciudadanos a respirar aire limpio.",
+      "fuente": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-50-of-2026/"
+    },
+    {
+      "texto": "Las muertes por sarampión en el mundo marcan un mínimo histórico.",
+      "fuente": "Positive News",
+      "url": "https://www.positive.news/society/good-news-stories-from-week-49-of-2026/"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Lun 14–mar 15",
+      "texto": "Cumbre del G20 en Miami"
+    },
+    {
+      "fecha": "Mié 16",
+      "texto": "Riksbank y cumbre de un día de líderes de la UE"
+    },
+    {
+      "fecha": "Jue 17",
+      "texto": "Decisión del BCE (14:15)"
+    },
+    {
+      "fecha": "Mar 22",
+      "texto": "Últimos decretos del Gobierno en funciones"
+    },
+    {
+      "fecha": "Mié 23",
+      "texto": "Se constituyen Congreso y Senado"
+    }
+  ],
+  "generado": "2026-12-13T15:00"
+}
