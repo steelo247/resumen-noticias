@@ -23,6 +23,59 @@ const foto = (img) => img?.url ? `
     <figcaption>${esc(img.lugar)}${img.pagina ? ` · <a href="${esc(img.pagina)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : ""}</figcaption>
   </figure>` : "";
 
+
+// ====== Tiempo (Open-Meteo, gratis y sin clave; se carga en directo) ======
+const CIUDADES = [
+  { nombre: "Madrid", lat: 40.4168, lon: -3.7038 },
+  { nombre: "Eskilstuna", lat: 59.3666, lon: 16.5077 },
+];
+
+const WMO = {
+  0: ["☀️", "Despejado"], 1: ["🌤️", "Casi despejado"], 2: ["⛅", "Parcialmente nuboso"],
+  3: ["☁️", "Nublado"], 45: ["🌫️", "Niebla"], 48: ["🌫️", "Niebla helada"],
+  51: ["🌦️", "Llovizna débil"], 53: ["🌦️", "Llovizna"], 55: ["🌧️", "Llovizna intensa"],
+  56: ["🌧️", "Llovizna helada"], 57: ["🌧️", "Llovizna helada"],
+  61: ["🌧️", "Lluvia débil"], 63: ["🌧️", "Lluvia"], 65: ["🌧️", "Lluvia fuerte"],
+  66: ["🌧️", "Lluvia helada"], 67: ["🌧️", "Lluvia helada"],
+  71: ["🌨️", "Nieve débil"], 73: ["🌨️", "Nieve"], 75: ["❄️", "Nieve intensa"], 77: ["🌨️", "Granos de nieve"],
+  80: ["🌦️", "Chubascos"], 81: ["🌧️", "Chubascos"], 82: ["⛈️", "Chubascos fuertes"],
+  85: ["🌨️", "Chubascos de nieve"], 86: ["❄️", "Chubascos de nieve"],
+  95: ["⛈️", "Tormenta"], 96: ["⛈️", "Tormenta con granizo"], 99: ["⛈️", "Tormenta con granizo"],
+};
+
+const hora = (iso) => iso ? iso.slice(11, 16) : "–";
+
+async function tiempoCiudad(c) {
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}` +
+    `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,` +
+    `precipitation_sum,snowfall_sum,sunrise,sunset&current=temperature_2m` +
+    `&timezone=auto&forecast_days=1`;
+  const d = await (await fetch(url)).json();
+  const v = (k) => d.daily[k][0];
+  const [icono, texto] = WMO[v("weather_code")] || ["🌡️", "—"];
+  const nieve = v("snowfall_sum") > 0 ? ` · ❄️ ${v("snowfall_sum")} cm` : "";
+  const lluvia = v("precipitation_probability_max") != null ? `💧 ${v("precipitation_probability_max")}%` : "";
+  return `
+    <div class="ciudad">
+      <div class="c-top"><span class="c-nombre">${c.nombre}</span><span class="c-icono">${icono}</span></div>
+      <div class="c-temp">${Math.round(d.current.temperature_2m)}°
+        <span class="c-mm">${Math.round(v("temperature_2m_min"))}° / ${Math.round(v("temperature_2m_max"))}°</span></div>
+      <div class="c-txt">${texto}</div>
+      <div class="c-det">${lluvia}${nieve}</div>
+      <div class="c-det">🌅 ${hora(v("sunrise"))} · 🌇 ${hora(v("sunset"))}</div>
+    </div>`;
+}
+
+async function cargarTiempo() {
+  const caja = document.getElementById("tiempo");
+  try {
+    const partes = await Promise.all(CIUDADES.map(tiempoCiudad));
+    caja.innerHTML = partes.join("");
+  } catch (e) {
+    caja.innerHTML = "";
+  }
+}
+
 function pintar(d) {
   $("fecha").textContent = d.titulo || d.fecha;
   let html = "";
@@ -86,7 +139,8 @@ $("siguiente").onclick = () => pos > 0 && cargar(pos - 1);
 
 // Al volver a la app (desde segundo plano), recarga por si hay resumen nuevo.
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible") iniciar();
+  if (document.visibilityState === "visible") { iniciar(); cargarTiempo(); }
 });
 
 iniciar();
+cargarTiempo();

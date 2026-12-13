@@ -110,3 +110,21 @@ footer { text-align: center; color: var(--suave); font-size: 12px; margin-top: 2
   border-radius: 10px; display: block; margin-bottom: 8px; background: var(--borde);
 }
 .positiva p { margin: 0; }
+
+/* Tiempo: dos tarjetas arriba del todo */
+.tiempo {
+  max-width: 680px; margin: 14px auto 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.tiempo:empty { display: none; }
+.ciudad {
+  background: var(--tarjeta); border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: 12px;
+}
+.c-top { display: flex; justify-content: space-between; align-items: center; }
+.c-nombre { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
+.c-icono { font-size: 22px; }
+.c-temp { font-size: 28px; font-weight: 600; line-height: 1.2; }
+.c-mm { font-size: 13px; font-weight: 400; color: var(--suave); margin-left: 4px; }
+.c-txt { font-size: 14px; margin-bottom: 4px; }
+.c-det { font-size: 12px; color: var(--suave); line-height: 1.6; }
