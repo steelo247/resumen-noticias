@@ -10,6 +10,8 @@ import json
 import os
 import re
 import sys
+import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -18,7 +20,7 @@ import anthropic
 import feedparser
 
 sys.path.insert(0, str(Path(__file__).parent))
-from fuentes import FUENTES, HORAS, MAX_POR_FEED  # noqa: E402
+from fuentes import FUENTES, HORAS, HORAS_POR_REGION, LUGARES, MAX_POR_FEED  # noqa: E402
 
 MODELO = "claude-sonnet-5-5"
 ZONA = ZoneInfo("Europe/Madrid")
@@ -36,10 +38,23 @@ def limpiar(texto: str, maximo: int = 280) -> str:
     return texto[:maximo]
 
 
+def imagen_entrada(e) -> str:
+    for clave in ("media_content", "media_thumbnail"):
+        for m in e.get(clave, []) or []:
+            if m.get("url"):
+                return m["url"]
+    for enl in e.get("links", []):
+        if enl.get("type", "").startswith("image/"):
+            return enl.get("href", "")
+    m = re.search(r'<img[^>]+src="([^"]+)"', e.get("summary", "") + str(e.get("content", "")))
+    return m.group(1) if m else ""
+
+
 def leer_feeds() -> str:
-    limite = datetime.now(timezone.utc) - timedelta(hours=HORAS)
     bloques = []
     for region, feeds in FUENTES.items():
+        horas = HORAS_POR_REGION.get(region, HORAS)
+        limite = datetime.now(timezone.utc) - timedelta(hours=horas)
         lineas = []
         vistos = set()
         for medio, url in feeds:
@@ -59,13 +74,63 @@ def leer_feeds() -> str:
                     continue
                 vistos.add(clave)
                 resumen = limpiar(e.get("summary", ""))
-                lineas.append(f"- [{medio}] {titulo} — {resumen} <{e.get('link', '')}>")
+                img = imagen_entrada(e) if region == "Positivas" else ""
+                img = f" [img: {img}]" if img else ""
+                lineas.append(f"- [{medio}] {titulo} — {resumen} <{e.get('link', '')}>{img}")
                 n += 1
                 if n >= MAX_POR_FEED:
                     break
             print(f"{region} / {medio}: {n} noticias")
         bloques.append(f"### {region}\n" + ("\n".join(lineas) or "(sin noticias)"))
     return "\n\n".join(bloques)
+
+
+def foto_lugar(region: str, hoy: datetime) -> dict | None:
+    """Busca en Wikimedia Commons una foto horizontal de un lugar de la región."""
+    lugares = LUGARES.get(region)
+    if not lugares:
+        return None
+    inicio = (hoy.toordinal() + len(region)) % len(lugares)
+    for k in range(len(lugares)):  # si un lugar falla, prueba el siguiente
+        lugar = lugares[(inicio + k) % len(lugares)]
+        params = urllib.parse.urlencode({
+            "action": "query", "format": "json", "generator": "search",
+            "gsrsearch": f"{lugar} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 15,
+            "prop": "imageinfo", "iiprop": "url|size|mime", "iiurlwidth": 1200,
+        })
+        req = urllib.request.Request(
+            f"https://commons.wikimedia.org/w/api.php?{params}",
+            headers={"User-Agent": "resumen-noticias/1.0 (https://github.com/steelo247/resumen-noticias)"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                paginas = json.load(r).get("query", {}).get("pages", {})
+        except Exception as e:
+            print(f"[aviso] foto {lugar}: {e}")
+            continue
+        candidatas = []
+        for pg in paginas.values():
+            info = (pg.get("imageinfo") or [{}])[0]
+            w, h = info.get("width", 0), info.get("height", 1)
+            if info.get("mime") == "image/jpeg" and w >= 1600 and w / h >= 1.4:
+                candidatas.append((pg.get("index", 99), info))
+        if candidatas:
+            info = sorted(candidatas, key=lambda c: c[0])[0][1]
+            return {"url": info.get("thumburl") or info["url"], "lugar": lugar,
+                    "pagina": info.get("descriptionurl", "")}
+    return None
+
+
+def agenda_previa() -> str:
+    previos = sorted(DATA.glob("????-??-??.json"), reverse=True)
+    for f in previos[:3]:
+        try:
+            agenda = json.loads(f.read_text(encoding="utf-8")).get("agenda")
+        except Exception:
+            continue
+        if agenda:
+            return f"\nAGENDA PUBLICADA EL {f.stem} (actualízala; quita lo que ya pasó)\n" + \
+                json.dumps(agenda, ensure_ascii=False)
+    return ""
 
 
 def resumenes_semana(hoy: datetime) -> str:
@@ -97,16 +162,21 @@ Entrega el resultado llamando a la herramienta "guardar_resumen" (no escribas te
 - regiones, en este orden: España 🇪🇸, Polonia 🇵🇱, Suecia 🇸🇪, Unión Europea 🇪🇺, EE. UU. 🇺🇸.
 - Temas por región: Política, Economía y (solo si hay algo) Medioambiente; 1-2 items por tema \
 ({max_items} como máximo si es semanal).
-- me_afecta: 3-5 items (BCE/euríbor, Riksbank/corona, luz en Suecia, mercados MSCI World/emergentes, \
-cosas prácticas para vivir en Madrid o mudarse a Suecia).
-- positivas: 2-3 buenas noticias.
-- agenda: solo si es semanal (fechas clave de la próxima semana); si no, lista vacía.
+- me_afecta: 4-6 items. SIEMPRE empieza por 1 item sobre el MSCI World y 1 sobre mercados \
+emergentes (cómo van y por qué); después BCE/euríbor, Riksbank/corona, luz en Suecia y cosas \
+prácticas para vivir en Madrid o mudarse a Suecia.
+- positivas: 3-4 buenas noticias variadas: naturaleza y ecosistemas (especies que se recuperan, \
+conservación), inventos y avances científicos curiosos, y sociedad. Si el titular trae [img: URL], \
+pon esa URL en "imagen"; si no, deja "imagen" vacío. Prioriza las que tengan imagen.
+- agenda: eventos importantes con fecha de los próximos 7 días (bancos centrales, datos de \
+IPC/empleo, votaciones, cumbres, elecciones). Solo fechas que aparezcan en los titulares o en la \
+agenda previa; no inventes. Ordénalos por fecha.
 - titulo: "{fecha_corta}". fecha: "{fecha_iso}". semanal: {semanal_bool}.
 - Sé conciso: cada texto, una sola frase.
 
 TITULARES
 {titulares}
-{extra}"""
+{extra}{agenda}"""
 
 
 ITEM = {"type": "object", "properties": {"texto": {"type": "string"}, "fuente": {"type": "string"}, "url": {"type": "string"}}, "required": ["texto", "fuente", "url"]}
@@ -132,7 +202,9 @@ HERRAMIENTA = {
                     "required": ["tema", "items"]}}},
                 "required": ["nombre", "bandera", "secciones"]}},
             "me_afecta": {"type": "array", "items": ITEM},
-            "positivas": {"type": "array", "items": ITEM},
+            "positivas": {"type": "array", "items": {"type": "object", "properties": {
+                "texto": {"type": "string"}, "fuente": {"type": "string"}, "url": {"type": "string"},
+                "imagen": {"type": "string"}}, "required": ["texto", "fuente", "url"]}},
             "agenda": {"type": "array", "items": {"type": "object", "properties": {
                 "fecha": {"type": "string"}, "texto": {"type": "string"}},
                 "required": ["fecha", "texto"]}},
@@ -145,7 +217,7 @@ HERRAMIENTA = {
 def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
     fecha_larga = f"{DIAS[hoy.weekday()]} {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}"
     modo = ("Es DOMINGO: haz el resumen SEMANAL (lo más importante de la semana por región, "
-            "usando también los resúmenes diarios anteriores que te paso al final) y rellena 'agenda'."
+            "usando también los resúmenes diarios anteriores que te paso al final)."
             if semanal else "Haz el resumen DIARIO.")
     extra = ""
     if semanal:
@@ -156,6 +228,7 @@ def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
         fecha_larga=fecha_larga, fecha_iso=hoy.date().isoformat(),
         fecha_corta=fecha_larga.capitalize(), semanal_bool="true" if semanal else "false",
         modo=modo, titulares=titulares, extra=extra, max_items=3 if semanal else 2,
+        agenda=agenda_previa(),
     )
     cliente = anthropic.Anthropic()
     for intento in range(2):
@@ -188,6 +261,11 @@ def main():
     titulares = leer_feeds()
     datos = pedir_resumen(titulares, hoy, semanal)
     datos["generado"] = hoy.isoformat(timespec="minutes")
+    for r in datos.get("regiones", []):
+        foto = foto_lugar(r.get("nombre", ""), hoy)
+        if foto:
+            r["imagen"] = foto
+            print(f"Foto {r['nombre']}: {foto['lugar']}")
 
     DATA.mkdir(parents=True, exist_ok=True)
     (DATA / f"{hoy.date()}.json").write_text(

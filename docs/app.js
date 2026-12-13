@@ -16,6 +16,13 @@ const lista = (items) => `<ul>${(items || []).map((it) =>
 const bloque = (titulo, interior, clase = "", abierto = true) =>
   `<details class="${clase}" ${abierto ? "open" : ""}><summary>${titulo}</summary><div class="cuerpo">${interior}</div></details>`;
 
+// Foto de cabecera de cada región (Wikimedia Commons)
+const foto = (img) => img?.url ? `
+  <figure class="banner">
+    <img src="${esc(img.url)}" alt="${esc(img.lugar)}" loading="lazy" onerror="this.parentNode.remove()">
+    <figcaption>${esc(img.lugar)}${img.pagina ? ` · <a href="${esc(img.pagina)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : ""}</figcaption>
+  </figure>` : "";
+
 function pintar(d) {
   $("fecha").textContent = d.titulo || d.fecha;
   let html = "";
@@ -29,13 +36,19 @@ function pintar(d) {
   for (const r of d.regiones || []) {
     const secs = (r.secciones || []).filter((s) => s.items?.length)
       .map((s) => `<h3>${esc(s.tema)}</h3>${lista(s.items)}`).join("");
-    if (secs) html += bloque(`${r.bandera || ""} ${esc(r.nombre)}`, secs);
+    if (secs) html += bloque(`${r.bandera || ""} ${esc(r.nombre)}`, foto(r.imagen) + secs, "region");
   }
 
   if (d.me_afecta?.length) html += bloque("💶 Lo que me afecta", lista(d.me_afecta));
-  if (d.positivas?.length) html += bloque("🌱 Noticias positivas", lista(d.positivas), "positivas");
+  if (d.positivas?.length) {
+    html += bloque("🌱 Noticias positivas", d.positivas.map((it) => `
+      <article class="positiva">
+        ${it.imagen ? `<img src="${esc(it.imagen)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
+        <p>${esc(it.texto)} ${enlace(it)}</p>
+      </article>`).join(""), "positivas");
+  }
   if (d.agenda?.length) {
-    html += bloque("📅 Próxima semana", `<ul class="agenda">${d.agenda.map((a) =>
+    html += bloque(d.semanal ? "📅 Próxima semana" : "📅 Próximos días", `<ul class="agenda">${d.agenda.map((a) =>
       `<li><span class="dia">${esc(a.fecha)}</span>${esc(a.texto)}</li>`).join("")}</ul>`, "agenda");
   }
 

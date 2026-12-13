@@ -41,6 +41,8 @@ FUENTES = {
         ("Google News US", gnews("United States Trump Congress economy", "en", "US")),
     ],
     "Mercados y bolsillo": [
+        ("Google News MSCI World", gnews("MSCI World index stocks", "en", "US")),
+        ("Google News emergentes", gnews("emerging markets stocks MSCI", "en", "US")),
         ("Google News BCE", gnews("BCE euríbor tipos")),
         ("Google News Riksbank", gnews("Riksbanken OR elpriset OR kronan", "sv", "SE")),
         ("Google News mercados", gnews("bolsas Wall Street Ibex mercados")),
@@ -51,7 +53,29 @@ FUENTES = {
     "Positivas": [
         ("Positive News", "https://www.positive.news/feed/"),
         ("Good News Network", "https://www.goodnewsnetwork.org/feed/"),
+        ("ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml"),
+        ("Google News inventos", gnews("invento innovación descubrimiento científico")),
+        ("Google News naturaleza", gnews("species recovery conservation wildlife rewilding", "en", "GB")),
     ],
+}
+
+# Horas hacia atrás por región (las positivas se publican menos, así que miramos más días).
+HORAS_POR_REGION = {"Positivas": 96}
+
+# Lugares para la foto de cabecera de cada región (se elige uno distinto cada día
+# y se busca la foto en Wikimedia Commons). Añade o quita los que quieras.
+LUGARES = {
+    "España": ["Puente Nuevo Ronda", "Alhambra Granada", "La Concha San Sebastián",
+               "Plaza de España Sevilla", "Picos de Europa", "Toledo skyline",
+               "Teide Tenerife", "Gran Vía Madrid", "Sagrada Família", "Cuenca casas colgadas"],
+    "Polonia": ["Kraków Main Square", "Morskie Oko", "Gdańsk Long Bridge", "Wrocław Market Square",
+                "Poznań Old Market Square", "Malbork Castle", "Warsaw Old Town", "Bieszczady"],
+    "Suecia": ["Gamla stan Stockholm", "Abisko", "Visby", "Stockholm archipelago",
+               "Eskilstuna", "Gothenburg harbour", "Kebnekaise", "Uppsala Cathedral"],
+    "Unión Europea": ["Grand-Place Brussels", "Prague Charles Bridge", "Lisbon Alfama",
+                      "Amsterdam canals", "Dolomites Tre Cime", "Hallstatt", "Dubrovnik", "Tallinn Old Town"],
+    "EE. UU.": ["Grand Canyon", "Manhattan skyline", "Yosemite Valley", "Golden Gate Bridge",
+                "Monument Valley", "Chicago skyline", "Yellowstone Grand Prismatic", "Zion Canyon"],
 }
 
 # Máximo de titulares por feed (controla el coste: más titulares = más tokens).
