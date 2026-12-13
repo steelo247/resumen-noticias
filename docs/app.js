@@ -26,9 +26,13 @@ const foto = (img) => img?.url ? `
 
 // ====== Tiempo (Open-Meteo, gratis y sin clave; se carga en directo) ======
 const CIUDADES = [
-  { nombre: "Madrid", lat: 40.4168, lon: -3.7038 },
-  { nombre: "Eskilstuna", lat: 59.3666, lon: 16.5077 },
+  { nombre: "Madrid", bandera: "🇪🇸", lat: 40.4168, lon: -3.7038 },
+  { nombre: "Eskilstuna", bandera: "🇸🇪", lat: 59.3666, lon: 16.5077 },
 ];
+
+// Hora de actualización: la del cron de GitHub (03:30 UTC) pasada a tu hora local
+const CRON_UTC = { h: 3, m: 30 };
+const ORDEN = ["España", "Suecia", "Polonia", "Unión Europea", "EE. UU."];
 
 const WMO = {
   0: ["☀️", "Despejado"], 1: ["🌤️", "Casi despejado"], 2: ["⛅", "Parcialmente nuboso"],
@@ -57,6 +61,7 @@ async function tiempoCiudad(c) {
   const lluvia = v("precipitation_probability_max") != null ? `💧 ${v("precipitation_probability_max")}%` : "";
   return `
     <div class="ciudad">
+      <span class="c-bandera" aria-hidden="true">${c.bandera}</span>
       <div class="c-top"><span class="c-nombre">${c.nombre}</span><span class="c-icono">${icono}</span></div>
       <div class="c-temp">${Math.round(d.current.temperature_2m)}°
         <span class="c-mm">${Math.round(v("temperature_2m_min"))}° / ${Math.round(v("temperature_2m_max"))}°</span></div>
@@ -78,6 +83,10 @@ async function cargarTiempo() {
 
 function pintar(d) {
   $("fecha").textContent = d.titulo || d.fecha;
+  $("frase").innerHTML = d.frase?.texto
+    ? `<p>“${esc(d.frase.texto)}”</p><span>${esc(d.frase.referencia || "")}</span>` : "";
+  const orden = (r) => { const i = ORDEN.indexOf(r.nombre); return i < 0 ? 99 : i; };
+  d.regiones = [...(d.regiones || [])].sort((a, b) => orden(a) - orden(b));
   let html = "";
 
   if (d.tema_del_dia) {
@@ -106,7 +115,9 @@ function pintar(d) {
   }
 
   $("contenido").innerHTML = html;
-  $("pie").textContent = d.generado ? `Generado: ${d.generado.replace("T", " ")}` : "";
+  const ref = new Date(); ref.setUTCHours(CRON_UTC.h, CRON_UTC.m, 0, 0);
+  const horaLocal = ref.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
+  $("pie").textContent = `Actualizado cada día a las ${horaLocal} h`;
   $("anterior").disabled = pos >= dias.length - 1;
   $("siguiente").disabled = pos <= 0;
   window.scrollTo(0, 0);

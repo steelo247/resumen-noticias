@@ -32,6 +32,12 @@ body {
   border-bottom: 1px solid var(--borde);
 }
 .cabecera { text-align: center; }
+/* Frase del día en dorado, bajo la fecha */
+.frase { max-width: 560px; margin: 14px auto 0; text-align: center; padding: 0 8px; }
+.frase:empty { display: none; }
+.frase p { margin: 0; color: var(--acento); font-style: italic; font-size: 13px; line-height: 1.45; }
+.frase span { display: block; margin-top: 3px; font-size: 10px; letter-spacing: .1em;
+  text-transform: uppercase; color: color-mix(in srgb, var(--acento) 70%, var(--suave)); }
 .marca { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--acento); }
 h1 { margin: 0; font-size: 17px; font-weight: 600; }
 .nav {
@@ -118,9 +124,16 @@ footer { text-align: center; color: var(--suave); font-size: 12px; margin-top: 2
 }
 .tiempo:empty { display: none; }
 .ciudad {
+  position: relative; overflow: hidden;
   background: var(--tarjeta); border: 1px solid var(--borde);
   border-radius: var(--radio); padding: 12px;
 }
+/* Bandera grande y difuminada en la esquina superior izquierda */
+.c-bandera {
+  position: absolute; top: -18px; left: -14px; font-size: 78px; line-height: 1;
+  opacity: .22; filter: blur(1.5px); pointer-events: none;
+}
+.ciudad > div { position: relative; }
 .c-top { display: flex; justify-content: space-between; align-items: center; }
 .c-nombre { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
 .c-icono { font-size: 22px; }

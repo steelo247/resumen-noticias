@@ -159,10 +159,10 @@ no tiene nada relevante en un tema, omite ese tema.
 - Cada item lleva el medio y la URL exacta del titular del que sale.
 
 Entrega el resultado llamando a la herramienta "guardar_resumen" (no escribas texto aparte).
-- regiones, en este orden: España 🇪🇸, Polonia 🇵🇱, Suecia 🇸🇪, Unión Europea 🇪🇺, EE. UU. 🇺🇸.
+- regiones, en este orden: España 🇪🇸, Suecia 🇸🇪, Polonia 🇵🇱, Unión Europea 🇪🇺, EE. UU. 🇺🇸.
 - Temas por región: Política, Economía y (solo si hay algo) Medioambiente; 1-2 items por tema \
 ({max_items} como máximo si es semanal).
-- me_afecta: 4-6 items. SIEMPRE empieza por 1 item sobre el MSCI World y 1 sobre mercados \
+- me_afecta: EXACTAMENTE 5 items. SIEMPRE empieza por 1 item sobre el MSCI World y 1 sobre mercados \
 emergentes (cómo van y por qué); después BCE/euríbor, Riksbank/corona, luz en Suecia y cosas \
 prácticas para vivir en Madrid o mudarse a Suecia.
 - positivas: 3-4 buenas noticias variadas: naturaleza y ecosistemas (especies que se recuperan, \
@@ -171,6 +171,10 @@ pon esa URL en "imagen"; si no, deja "imagen" vacío. Prioriza las que tengan im
 - agenda: eventos importantes con fecha de los próximos 7 días (bancos centrales, datos de \
 IPC/empleo, votaciones, cumbres, elecciones). Solo fechas que aparezcan en los titulares o en la \
 agenda previa; no inventes. Ordénalos por fecha.
+- frase: un versículo breve de la Biblia (máx. 35 palabras) que encaje con el día: tiempo \
+litúrgico (Adviento, Navidad, Cuaresma, Semana Santa, Pascua…), festividad o, si no hay nada \
+especial, uno inspirador. Cita LITERAL de la Reina-Valera 1909 y su referencia (p. ej. "Filipenses 4:4"). \
+Si no estás seguro del texto exacto, elige otro versículo que sí conozcas bien.
 - titulo: "{fecha_corta}". fecha: "{fecha_iso}". semanal: {semanal_bool}.
 - Sé conciso: cada texto, una sola frase.
 
@@ -190,6 +194,9 @@ HERRAMIENTA = {
             "fecha": {"type": "string"},
             "titulo": {"type": "string"},
             "semanal": {"type": "boolean"},
+            "frase": {"type": "object", "properties": {
+                "texto": {"type": "string"}, "referencia": {"type": "string"}},
+                "required": ["texto", "referencia"]},
             "tema_del_dia": {"type": "object", "properties": {
                 "titulo": {"type": "string"}, "texto": {"type": "string"},
                 "fuente": {"type": "string"}, "url": {"type": "string"}},
@@ -209,7 +216,7 @@ HERRAMIENTA = {
                 "fecha": {"type": "string"}, "texto": {"type": "string"}},
                 "required": ["fecha", "texto"]}},
         },
-        "required": ["fecha", "titulo", "semanal", "tema_del_dia", "regiones", "me_afecta", "positivas", "agenda"],
+        "required": ["fecha", "titulo", "semanal", "frase", "tema_del_dia", "regiones", "me_afecta", "positivas", "agenda"],
     },
 }
 
