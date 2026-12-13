@@ -262,12 +262,37 @@ def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
         print(f"[aviso] Respuesta incompleta (intento {intento + 1})")
     raise SystemExit("No se pudo obtener el resumen.")
 
+
+def pedir_frase(hoy: datetime) -> dict | None:
+    """Plan B: si el resumen llega sin versículo, se pide aparte (consulta muy barata)."""
+    fecha_larga = f"{DIAS[hoy.weekday()]} {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}"
+    prompt = (f"Hoy es {fecha_larga}. Dame un versículo breve de la Biblia (máx. 35 palabras) que "
+              "encaje con el día: tiempo litúrgico (Adviento, Navidad, Cuaresma, Semana Santa, Pascua…), "
+              "festividad o, si no hay nada especial, uno inspirador. Cita LITERAL de la Reina-Valera 1909; "
+              "si no estás seguro del texto exacto, elige otro que conozcas bien. Responde SOLO con JSON: "
+              '{"texto": "...", "referencia": "Libro capítulo:versículo"}')
+    try:
+        resp = anthropic.Anthropic().messages.create(
+            model=MODELO, max_tokens=300, messages=[{"role": "user", "content": prompt}])
+        texto = "".join(b.text for b in resp.content if b.type == "text")
+        ini, fin = texto.find("{"), texto.rfind("}")
+        frase = json.loads(texto[ini:fin + 1])
+        return frase if frase.get("texto") else None
+    except Exception as e:
+        print(f"[aviso] frase: {e}")
+        return None
+
+
 def main():
     hoy = datetime.now(ZONA)
     semanal = "--semanal" in sys.argv or hoy.weekday() == 6
     titulares = leer_feeds()
     datos = pedir_resumen(titulares, hoy, semanal)
     datos["generado"] = hoy.isoformat(timespec="minutes")
+    if not (datos.get("frase") or {}).get("texto"):
+        print("Sin versículo en el resumen: lo pido aparte")
+        datos["frase"] = pedir_frase(hoy)
+    print(f"Versículo: {(datos.get('frase') or {}).get('referencia', '—')}")
     for r in datos.get("regiones", []):
         foto = foto_lugar(r.get("nombre", ""), hoy)
         if foto:
