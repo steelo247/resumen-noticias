@@ -3,8 +3,8 @@
   "titulo": "Domingo 13 de diciembre de 2026",
   "semanal": true,
   "tema_del_dia": {
-    "titulo": "España arranca el traspaso de poderes",
-    "texto": "Sánchez y Feijóo se reúnen este lunes en Moncloa para ordenar el traspaso de poderes, con Feijóo pidiendo un equipo negociador formal, mientras Vox y PP avanzan en su pacto de gobierno y el nuevo reglamento europeo de retorno marca los límites legales de las políticas migratorias que Vox reclama.",
+    "titulo": "Arranca el traspaso de poderes en España",
+    "texto": "Sánchez y Feijóo se reúnen este lunes en Moncloa para empezar a preparar el traspaso de poderes tras el 29-N, en un clima de desconfianza, mientras PP y Vox dicen avanzar en su pacto de Gobierno.",
     "fuente": "Europa Press",
     "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
   },
@@ -17,19 +17,19 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "Sánchez y Feijóo se reúnen este lunes en Moncloa para el traspaso de poderes, en un clima de desconfianza mutua, y Feijóo pedirá un equipo negociador formal y el intercambio de documentación.",
-              "fuente": "Europa Press",
-              "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
+              "texto": "Feijóo pedirá a Sánchez este lunes un equipo negociador formal para el traspaso de poderes y el intercambio de documentación, en la primera reunión en Moncloa tras tres años sin apenas interlocución.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
             },
             {
-              "texto": "Vox asegura que la negociación con el PP avanza \"de forma positiva\" y quiere cerrar el pacto programático lo antes posible, mientras el PP busca encaje legal en el reglamento europeo de retorno para la \"remigración\" que pide Vox, que la norma no ampara en forma de deportaciones indiscriminadas.",
+              "texto": "Vox asegura que las negociaciones con el PP avanzan de forma positiva y quiere cerrar el pacto programático cuanto antes.",
               "fuente": "Europa Press",
               "url": "https://www.europapress.es/nacional/noticia-vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-antes-posible-20261213133403.html"
             },
             {
-              "texto": "El nuevo Gobierno israelí, con Yair Lapid en Exteriores, anuncia que devolverá su representación diplomática a España y a Irlanda y pone fin a \"la política del boicot\".",
+              "texto": "Más de 30.000 personas marcharon en Madrid por la educación pública, la víspera de cumplirse dos meses de huelga indefinida docente.",
               "fuente": "Europa Press",
-              "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html"
+              "url": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html"
             }
           ]
         },
@@ -37,12 +37,12 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "El rechazo de Defensa al submarino S82 de Navantia añade casi 1.000 millones de déficit a los primeros presupuestos de Feijóo.",
+              "texto": "El rechazo de Defensa al submarino S82 de Navantia sumaría cerca de 1.000 millones de déficit extra a los primeros presupuestos de Feijóo.",
               "fuente": "El Mundo",
               "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html"
             },
             {
-              "texto": "Las rentas de las viviendas nuevas anunciadas suben a doble dígito en pequeñas capitales como Palencia, Huesca, Zamora o Cuenca, mientras en Madrid crecen por debajo del 5% y en Barcelona se estabilizan.",
+              "texto": "El alquiler de las viviendas nuevas anunciadas sube a doble dígito en capitales pequeñas como Palencia, Huesca, Zamora o Cuenca, mientras en Madrid crece por debajo del 5%.",
               "fuente": "Expansión",
               "url": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html"
             }
@@ -52,9 +52,9 @@
           "tema": "Medioambiente",
           "items": [
             {
-              "texto": "Castilla y León incorpora 14 drones para detectar focos de calor de noche y sembrar en laderas quemadas.",
-              "fuente": "ECOticias.com",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMXdLd3RrRk1aeXVLWlFscE83Y0pvcC05V0hrUUs5UHhuZ25jODRjZmZWV2czbFJ2QndwN2EwUklEbjNyVXVpTFMxdjlqX0JNeEN5dVc4cElURWZTcnBmSzJmMlNBMzBhS1pnOGt6UEhOUUxDdmZVZHFKM0ZYakwyZnVTcVhWbTZ5WGxHY2dvVjhkVzZWUk9GY0REZ2x2NVF5?oc=5"
+              "texto": "Lidl e Iberdrola instalarán unos 2.500 puntos de recarga en más de 600 supermercados de España.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDNsSHIwSEJPSzlaSF8xa1pPZGtuNE5BMDFneXlVcUVmcWoyLVM0allwMXB5c1o0eEd3dHEyX19jOUtiaTlfeWNia2VCVHhrMkRaMFJEM2JZaVZCMWhkdzVmRzM0NmprS2VFR3pGdE9PVlhqZkZzYUVpcFJrRVR6NUt5UmwyeEJ0RjNsT3dFWDBTbzJ6LTFrb0JqbXBteGp5bTVwMQ?oc=5"
             }
           ]
         }
@@ -73,19 +73,19 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "El gobierno de Donald Tusk cumple tres años en el poder, con balances en los medios que destacan nuevas prestaciones y miles de millones de la UE, pero también problemas en los hospitales.",
-              "fuente": "Radio ESKA",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlFEbDAxdHFWM2tjcXBERTREenJFd2ZsbkVqblJRdnM0Wnl3S0h3aDg4YVhOeHhWeUxVaU5MNmVOVl9lc2tzTzdNUkRjZVdyajlfNTFXQUtEYnRfUWNpZDRmeXhjeVhJMEFCWlEyRUF4WUVmMGFNSHZlSlczc2JFUFdnaVV0Tm5PWTBHdVMwaTJrczVvTDZKYzRiRl91Y0hqUkFadXo1bVJQbHVBcFZheGlacXp3c01w?oc=5"
-            },
-            {
-              "texto": "Polonia pide a la OTAN que intercepte misiles y drones rusos sobre Ucrania y ha movilizado aviones y defensa antiaérea por los ataques rusos.",
+              "texto": "Varsovia pide a la OTAN que intercepte misiles y drones rusos sobre Ucrania \"antes de que muera alguien\".",
               "fuente": "The Kyiv Independent",
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalVyMWN0VVN5Z0ttaVVHMk9jWktLWFJiUlNPWGlMWHlmSnBkbW1HRkNmVTE5Z0tnVG4yN0Z1VjdMYm9SV1dSSXN1N2xST2MtaHQyeXVUZUxjWklRbFlsRmxXYnMtZ0pCTEpidkFpTUlZd1h6dWtYUTJLRHlWMTRmOWdXNFAtdlNuNktxdVJpVWlSOWF0Q1lZVWlnZzhUTU5KVzN4ZV9qc1VHU1JQVHpUOVB0b3RPeWxPeGc?oc=5"
             },
             {
-              "texto": "Trump quiere a Polonia en el G20, pero Rusia se interpone, y Varsovia busca apoyos entre potencias emergentes escépticas para tener un puesto permanente.",
-              "fuente": "Politico Europe",
-              "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+              "texto": "Según The Times, EE. UU. está cerca de establecer una base permanente en Polonia, pendiente de aprobación final.",
+              "fuente": "The Times",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUgwOFU2ZXB3NmcxeF9PQ1BaWE9wNHYtY3RwdlB2RUwtNVlTZUtfa1Z4X3Vra1d3b1FmT2hXUmFPVGw0UUJyMW85azRUeXo5Vi1RNWlhQ2dRSV91V1Q3bWstaWRtSmxaeWlDRTF1cC1RazVNeEtSbUozdi1PdGFzcm00YmV0cHZYRXV2eDBXODlpVkl0c0I4R2F0YkFWQQ?oc=5"
+            },
+            {
+              "texto": "El Gobierno de Donald Tusk cumple tres años en el poder, con balances en los medios sobre nuevas prestaciones, fondos de la UE y problemas en hospitales.",
+              "fuente": "Radio ESKA",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlFEbDAxdHFWM2tjcXBERTREenJFd2ZsbkVqblJRdnM0Wnl3S0h3aDg4YVhOeHhWeUxVaUw1NmVOVl9lc2tzTzdNUkRjZVdyajlfNTFXQUtEYnRfUWNpZDRmeXhjeVhJMEFCWlEyRUF4WUVmMGFNSHZlSlczc2JFUFdnaVV0Tm5PWTBHdVMwaTJrczVvTDZKYzRiRl91Y0hqUkFadXo1bVJQbHVBcFZheGlacXp3c01w?oc=5"
             }
           ]
         },
@@ -93,14 +93,14 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "La deuda pública polaca ya ronda los 3 billones de zlotys tras tres años del Gobierno de Tusk, según wnp.pl.",
-              "fuente": "wnp.pl",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWpNWlRlR1FscmVkNHg1VS1BVGQzdGlIZ2JpSVpxeEVlQURWeHljUXJnQXhCbVR0amU0bWRJdUpBS2tGcVNHdXR0U2ZIS1VUNXROTU02UWNIUUVrWEhQTHlsUE1aQ2t1bWF5WGJSZThIUWpUNk8yZkVjOWdWVm5GNUM4QUwxNEF1am9qVFhNN2owdzk1aERTQnQ1clc1bEE3ZDVwUS1NWUtMcE0?oc=5"
+              "texto": "Los economistas polacos discrepan sobre los tipos de 2027 mientras la deuda pública se acerca al límite constitucional.",
+              "fuente": "IntelliNews",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHVweE53azh2WFlSOF9wWEs5YlBQVjU3RE9RN3dDaGk3UXMyeXVqOEJSZU5BMnZTdEdmQU9NQkhlZW5HcGNZeThPTXJ3b1FqUnVXdzJ0enJZM2tIVmxPcy1yX3RfNkxxTVByRlFjTXFOSG1LOWtVMXA2RmpveGlqTjQ1NERxdUoxalEwRngwMkU2M29lcGZWMGxqRzd3M19XRmlibA?oc=5"
             },
             {
-              "texto": "Las previsiones de tipos de interés para 2027 en Polonia muestran una divergencia sorprendente entre analistas.",
-              "fuente": "Business Insider Polska",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0NpNWNtUTJ0WF9CdHRmTk44WnhvRnJMb1E2Z24wX3VHQ25jV2pJcFNfa2ZHSmJoRkk3b0JucWlvU2prOHhmVHhvZ0hXOUlEODc5WHpveGJkMkZBTVFwUmlla21lOFpZVmNaZm5OUWQxYVdqdC04QzNpWVZlbHJJXzBXUUhNUG56b0tMRlpOakRmOHUtbG5aQXNHWGRWQVZBU0lGclROMjNWSGlyaEE0b0habUJPUmJvcEt6M3h3?oc=5"
+              "texto": "La deuda que Polonia tiene que devolver ronda ya los 3 billones de zlotys, según wnp.pl.",
+              "fuente": "wnp.pl",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWpNWlRlR1FscmVkNHg1VS1BVGQzdGlIZ2JpSVpxeEVlQURWeHljUXJnQXhCbVR0amU0bWRJdUpBS2tGcVNHdXR0U2ZIS1VUNXROTU02UWNIUUVrWEhQTHlsUE1aQ2t1bWF5WGJSZThIUWpUNk8yZkVjOWdWVm5GNUM4QUwxNEF1am9qVFhNN2owdzk1aERTQnQ1clc1bEE3ZDVwUS1NWUtMcE0?oc=5"
             }
           ]
         }
@@ -116,22 +116,27 @@
       "bandera": "🇸🇪",
       "secciones": [
         {
-          "tema": "Economía",
+          "tema": "Política",
           "items": [
             {
-              "texto": "El Riksbank mantiene el tipo de interés sin cambios en el 1,75%.",
-              "fuente": "TV4 Nyheterna",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTElkY2doTkZMSmpjYl9iU3ZLVjE5MVlzNEpjVmxBaDVNWVRiWW1DOVJ1RHFXN1FIbElYUk5IWjBIVnVqdVJqZHdiRFBRa2RzMTJ5QjBocFlvcnI1N2c5RTRFNVIzLWhmeXl3a0hVTEdNZEVxQzg0MmsyaUxtbnJzRU4zLXJXOURhUmxMalMtMmZjYnlBT2JMU01lN0ZzNGd1OXc?oc=5"
-            },
+              "texto": "Suecia y Canadá crean nuevas agencias de inteligencia ante la amenaza rusa, según el Washington Post.",
+              "fuente": "Українська правда",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yTFNrcjBpcTJZdVI5V3lBVzN4S0VPUms1SzRFS20xQm1yaXlaYzNTXzFoczZwNEY1d3MwR0xDTW9VNmNyUzhqbnA1aHpFSkdyVWhIbmR1SkJ1R3BzR2lzMkVYY2dXUjZiZWxqX1F3WWfSAXBBVV95cUxNckxTa3IwaXEyWXVSOVd5QVczeEtFT1JrNUs0RUttMUJtcml5WmMzU18xaHM2cDRGNXdzMEdMQ01vVTZjclM4am5wNWh6RUpHclVoSG5kdUpCdUdwc0dpczJFWGNnV1I2YmVsal9Rd1ln?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
             {
               "texto": "Los grandes bancos suecos prevén que las hipotecas serán más caras en 2027.",
               "fuente": "Omni",
               "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxNnhKa0xCVHFfdEwxa0tPaVQ5WmtzYTloUkw2R01mc2w0SElSX2ZKQUF2di0zMXFOWV84NXJvdDQxczQyNTU1Y21tZ1JqODlJSTZzYzZEVlN5VUh4ZERFMmg0dEstN2xQUVk5R0xIZGYxN19OaUZBMUFBZw?oc=5"
             },
             {
-              "texto": "El precio de la luz del lunes llegará a un máximo de 4,53 coronas en el sur de Suecia, con el reactor Ringhals 4 en vías de reincorporarse.",
-              "fuente": "Finanstid",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GclNDOFJaTHlONjExRjFGSXUwdThQdWUzSnlYTllkYjVwdWVaSmduekJnZTdqSVpoN1pNdVVYM2ExMmdiZEgzNzNNbE5YWFUyeXoyaDAycFY5SW5BdnVJT3kzV2M1VjVjaUVlZU13?oc=5"
+              "texto": "La taxista eléctrica vietnamita VinGroup se expande a Suecia.",
+              "fuente": "Scandasia",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWU12QzhJTXlWdWhFQjBkTXl3eFhGNnQtLVV6RENELVNEQVVna2t0MVlDYzc2NWdfZ3E3cklXMW1DTnhRMTdFZG1rX3JNZ2dSajU2XzltNjluZXZtWVpIcTdpdWVYbnlPal9GNGZ1bkVNcDltQUpGelhIWmRka2NTWQ?oc=5"
             }
           ]
         },
@@ -139,7 +144,7 @@
           "tema": "Medioambiente",
           "items": [
             {
-              "texto": "La cartografía de naturaleza perdida de SVT destaca una franja costera protegida de Sundsvall convertida en un parque logístico.",
+              "texto": "La cartografía de naturaleza perdida de SVT señala una franja costera protegida de Sundsvall convertida en parque logístico como la mayor explotación de suelo cercano a la costa.",
               "fuente": "SVT Nyheter",
               "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/stadsnara-gronomrade-blev-dyr-logistikpark-tragiskt"
             }
@@ -160,19 +165,19 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "El primer ministro belga, Bart De Wever, dimite por el bloqueo presupuestario que fracturó su coalición y el rey Felipe le pide seguir en funciones.",
+              "texto": "Von der Leyen dice que Europa está lista para \"resetear\" las relaciones con el nuevo Gobierno israelí, que ya ha anunciado el regreso de embajadores a España e Irlanda.",
               "fuente": "Politico Europe",
-              "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+              "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
             },
             {
-              "texto": "AfD forma su primer gobierno regional en Sajonia-Anhalt, con planes que afectan a igualdad de género, educación cívica y política migratoria.",
-              "fuente": "El País",
-              "url": "https://elpais.com/internacional/2026/12/13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html"
+              "texto": "La explosión en la fábrica Prva Iskra de Barič (Serbia) deja al menos 13 muertos y cerca de 1.800 heridos, sin pruebas de sabotaje por ahora.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800"
             },
             {
-              "texto": "La explosión en la fábrica Prva Iskra de Barič, en Serbia, deja 13 muertos y cerca de 1.800 heridos, y el país decreta tres días de luto nacional.",
-              "fuente": "El Mundo",
-              "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e5e39e4d4d888578b45ac.html"
+              "texto": "Le Pen pide aplazar de nuevo las negociaciones del presupuesto de la UE para que lo apruebe el sucesor de Macron, mientras Lisnard arranca campaña en Lyon contra la Comisión.",
+              "fuente": "Politico Europe",
+              "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
             }
           ]
         },
@@ -180,14 +185,19 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "El ajuste al presupuesto francés de 2027 suprimirá cerca de 5.000 empleos y debería adoptarse la próxima semana salvo que prospere una moción de censura.",
+              "texto": "El ajuste del presupuesto francés de 2027 supondrá suprimir cerca de 5.000 empleos y debería adoptarse la próxima semana si no prospera una moción de censura.",
               "fuente": "Expansión",
               "url": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html"
             },
             {
-              "texto": "España intentará frenar en la negociación con Bruselas el recorte del 32% de los días de pesca en el Mediterráneo.",
+              "texto": "España intentará frenar en Bruselas un recorte del 32% de los días de pesca en el Mediterráneo y defiende mantener 180 jornadas.",
               "fuente": "Europa Press",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmlMUnp2UkNZV3ZxZ1lKbF8zb0tlc0QtbmhVV3FvMXVNZWZpWlJtYllMQXRmQlAtbWk2U2pIX0YzbFE2Z1phTS1SeVY0WFVWWEhuclYyTlViMG0tZXZ1b05WYnh5c1FFZUVQSzBrUll2a3dPcVlKRTJFOXVyTHctTzJfTHpfRi04T2pqR0VDOVhvbDhTVW1vZXJpNGpCWWgtWTdmV0VEa1RONDNQVjcxUmZoT1RSUHJ5VlQ3WlE2VHhlM3Vqc01nYmdJbmkwY2la?oc=5"
+            },
+            {
+              "texto": "Bruselas plantea una nueva tasa al comercio electrónico extracomunitario para reforzar los controles.",
+              "fuente": "Modaes",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJ5aUI2dGNoYjhDNDdLTHZfOGl1VU9qMUdkSW1yd3hlR18tNmludEVPSTAzYWEwckFGMlFOQlBUSjJxLW1LSDVpa05lTlNIX3VOaUtLSVlPbHY3dGxydWpjQklVcnNVWkRmWEdaUjdnS1N4aUdqOE9uRUxmWEpTYWxCcktFRmlSelJpWG5jY3VrNlFoOEdnLVZCVlRMWlhTTkxva3JCRDB6b2RIRkRPbllPc0hnUQ?oc=5"
             }
           ]
         }
@@ -206,19 +216,19 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "El Senado aprueba la ley de financiación y Trump la firma, con lo que se evita el cierre del Gobierno hasta el 19 de marzo.",
+              "texto": "El Senado aprobó la financiación que evita el cierre del Gobierno federal, con fondos hasta el 19 de marzo según medios.",
               "fuente": "BBC",
               "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "texto": "Los republicanos ganan los dos últimos escaños de la Cámara de Representantes de las elecciones de medio mandato tras las segundas vueltas en Luisiana.",
+              "texto": "Los republicanos ganan los dos últimos escaños de la Cámara de Representantes de las elecciones de medio mandato tras las segundas vueltas de Luisiana.",
               "fuente": "BBC",
               "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "texto": "Trump anuncia que Putin participará por videoconferencia en el G20 de Miami de los días 14 y 15 de diciembre.",
-              "fuente": "Europa Press",
-              "url": "https://www.europapress.es/internacional/noticia-trump-anuncia-putin-participara-videoconferencia-cumbre-g20-20261213091244.html"
+              "texto": "EE. UU. acoge desde el lunes 14 la cumbre del G20 en Miami, con Putin por videoconferencia y sin Zelenski en la lista de invitados.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
             }
           ]
         },
@@ -226,9 +236,9 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "El vicepresidente Vance dice a los directivos de empresas que \"la era de la globalización ha terminado\" y advierte del malestar creciente de los trabajadores.",
-              "fuente": "The Hill",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnYtZlEzd2JvUnpieTVmWVZWdWFCdWdfT3k2TF9EcUZuMmVCUXhWOFp1MTQ0V003cTJfRGw1aVlTd25HeUZ2cENzcUYyU2hpdVJLdENoeXMzTWRYd0JuUFpYbF9nSmRtTXR6UUxibTl5NF9nVHpTNUk3QlNlQjk2YkNURVdjWWlo0gGOAUFVX3lxTE5rVGx6RVc3ZHJOWkV3NWlFZlpBcHpZVGJBX1NENXkxNVFHWXk3R252ajZXQUFLTGljak5iTWxUTElQQ1dZTkpzS1RZY2E1VmtEakx3dTF3QzBpNG9IZEE1V211RWVsQlFMWWdFaFp2QjZpSG9EQ1BEZksxUmI2X3ExVGtCREdpcjNFOXk5cGc?oc=5"
+              "texto": "El responsable de comercio de EE. UU. asegura que no cederá ante las amenazas de China por las restricciones a los chips.",
+              "fuente": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5"
             }
           ]
         }
@@ -242,59 +252,59 @@
   ],
   "me_afecta": [
     {
-      "texto": "MSCI World: Wall Street cerró mixta con el Nasdaq liderando el repunte, y Hartnett (BofA) ve las acciones de EE. UU. como refugio si estalla la burbuja de la IA, que tiene en tensión a los mercados.",
-      "fuente": "El Heraldo de San Luis Potosí",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzQ5OGRQZ3p5bVQzc1J6MmpaaVZvQVpOVThqODNSMThGR0pwaTdHRlZOYUF0WElpaUpfX3JYWThhQVZhWTdFOTFPV3lCWTY0VllSUldxS1lBYkdPYkgzQ0xtMlJEM1VtRUhKWlZTaHplSnVGTTJRVXhNV1NTVzBsbWJYN2JHYk1HbVBpZk5aZUxNbmpRcUlEVGdpYkNxeEQtcV83cTJXajlqV2dCeGc?oc=5"
+      "texto": "MSCI World: los análisis de la semana se centran en el riesgo de una burbuja de IA, y Hartnett (BofA) ve las acciones de EE. UU. como refugio si estalla.",
+      "fuente": "Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jb1F6dHRhUURJYWhIZHpxMnZrd1FvRXg5X0J4UGcwczR3ZHNkc1NkN3lFVnVROXhWLUYydEtzQXU5bmtVVi1oR3Y1NjNUTlp1N2c?oc=5"
     },
     {
-      "texto": "Emergentes: no hay cifras de índices en los titulares; el contexto es el mensaje de Vance de que la globalización ha terminado, relevante para el comercio emergente justo antes del G20 de Miami.",
-      "fuente": "The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnYtZlEzd2JvUnpieTVmWVZWdWFCdWdfT3k2TF9EcUZuMmVCUXhWOFp1MTQ0V003cTJfRGw1aVlTd25HeUZ2cENzcUYyU2hpdVJLdENoeXMzTWRYd0JuUFpYbF9nSmRtTXR6UUxibTl5NF9nVHpTNUk3QlNlQjk2YkNURVdjWWlo0gGOAUFVX3lxTE5rVGx6RVc3ZHJOWkV3NWlFZlpBcHpZVGJBX1NENXkxNVFHWXk3R252ajZXQUFLTGljak5iTWxUTElQQ1dZTkpzS1RZY2E1VmtEakx3dTF3QzBpNG9IZEE1V211RWVsQlFMWWdFaFp2QjZpSG9EQ1BEZksxUmI2X3ExVGtCREdpcjNFOXk5cGc?oc=5"
+      "texto": "Emergentes: India vuelve con fuerza a bolsa (814.000 millones de dólares recuperados), pero Bloomberg avisa de que en 2027 necesitará algo más que la IA.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5"
     },
     {
-      "texto": "BCE: los analistas esperan que el jueves suba los tipos del 2,50% al 2,75%, lo que encarecería hipotecas y créditos antes de acabar el año.",
+      "texto": "BCE: los analistas esperan una subida de tipos del 2,50% al 2,75% en la reunión del jueves 17 de diciembre, lo que encarecería hipotecas y créditos.",
       "fuente": "20 Minutos",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tCM2dMRGhaWGFBbXl0R0JqVlprRjNUbXRBZmh5eS1wdThic3NqQVFlQmJzeDFmblRjSUJ2eWdjNUxmMThNUmRkcHdkYmdiQzVQdWV6U0p4V0pHeDhicGNxSHRQTFkxbkdBWW8xbmM5ZEtPYmMyVF9oRURiMzZ4LXVEUnpJX1dacml3RnF3bHZrZGFtN21iSmFSeFMyeHg5T0RSRUhqRldBMDQ4WkFhWXBpQ0VHdHJVajJvNXYzNktNd0dRSUpWMkZoMjhJNll5aENtSzFnemhuX2ZEU2RVOUluZG5JN3I3Q3lsSg?oc=5"
     },
     {
-      "texto": "Riksbank: mantiene el tipo en el 1,75% y los grandes bancos suecos prevén hipotecas más caras en 2027, algo a tener en cuenta si compras vivienda en Suecia.",
-      "fuente": "Omni",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxNnhKa0xCVHFfdEwxa0tPaVQ5WmtzYTloUkw2R01mc2w0SElSX2ZKQUF2di0zMXFOWV84NXJvdDQxczQyNTU1Y21tZ1JqODlJSTZzYzZEVlN5VUh4ZERFMmg0dEstN2xQUVk5R0xIZGYxN19OaUZBMUFBZw?oc=5"
+      "texto": "Riksbank: decide su tipo el miércoles 16 de diciembre, y los grandes bancos suecos prevén hipotecas más caras en 2027.",
+      "fuente": "Finanstid",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ZGp3Zm5oS1ZsWURYZF96X1VmN3hBa1d5dEYta0V5YXc1UFg4VTFwODVtcUhMVE1CWTA1YlNXVU9uSWpwOW8xNGdGVTV3S2FQZjFNSHJWOVNVS1JNWklFeGRHRHNzQlVGN1ljY3pYbWc?oc=5"
     },
     {
-      "texto": "Luz en Suecia: el lunes el precio llegará a 4,53 coronas en el sur del país, con Ringhals 4 a punto de volver, y los precios difieren mucho entre norte y sur.",
+      "texto": "Luz en Suecia: el lunes el precio llegará a 4,53 coronas/kWh en las horas más caras del sur, con Ringhals 4 a punto de reincorporarse; el centro (Eskilstuna) no se detalla.",
       "fuente": "Finanstid",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GclNDOFJaTHlONjExRjFGSXUwdThQdWUzSnlYTllkYjVwdWVaSmduekJnZTdqSVpoN1pNdVVYM2ExMmdiZEgzNzNNbE5YWFUyeXoyaDAycFY5SW5BdnVJT3kzV2M1VjVjaUVlZU13?oc=5"
     },
     {
-      "texto": "Los años cotizados en otro país de la UE cuentan para la pensión de jubilación en España, según confirma la Seguridad Social, útil para tu traslado a Suecia.",
+      "texto": "Mudanza: la Seguridad Social confirma que los años cotizados en otro país de la UE cuentan para la pensión española.",
       "fuente": "Expansión",
       "url": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html"
     }
   ],
   "positivas": [
     {
-      "texto": "Científicos han descifrado la receta biológica completa del taxol, un potente fármaco contra el cáncer, y lo han producido en plantas de tabaco modificadas, lo que podría abaratarlo y ampliar su acceso.",
-      "fuente": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "texto": "California abre el mayor paso de fauna del mundo, que cruza 10 carriles de la autopista 101 para que los pumas puedan moverse sin riesgo.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
       "imagen": ""
     },
     {
-      "texto": "Cámaras acopladas a tiburones ballena muestran que el pez más grande del mundo se alimenta a profundidades antes ignoradas, lo que explica cómo prospera en océanos con poco alimento.",
-      "fuente": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "texto": "Las poblaciones de peces de agua dulce han aumentado en los ríos de Inglaterra en el último cuarto de siglo, y la variedad de especies también crece desde 2000.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
       "imagen": ""
     },
     {
-      "texto": "Los Juegos Olímpicos Masái en Kenia convierten a antiguos cazadores de leones en atletas y ayudan a proteger a estos felinos.",
-      "fuente": "ECOticias.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnU1WnBBaDVLUFdnbGFXUGY2NUI3bWhCTjRkS082NEJLSXo4blVKNEU1TjJSdzliRHRFRGlOR0lnUndxckI2cmh4aTdValNlLUQ3TTBNelVHVHZZanJoM0s3MWU4RFhUQ2NNeFZLZWlVSVJBY01vRllyajE0ckZhTDdYT0xGQlI5?oc=5",
+      "texto": "Congelar tumores de mama en un procedimiento ambulatorio, en lugar de operar, tuvo un 100% de éxito en un ensayo de fase III.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
       "imagen": ""
     },
     {
-      "texto": "Las Gemínidas, la lluvia de meteoros más intensa del año, alcanzan su pico entre el 13 y el 14 de diciembre con hasta 50 estrellas fugaces por hora y poca interferencia de la Luna.",
-      "fuente": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "texto": "Bomberos, forestales y una asociación de conservación tardaron tres horas en sacar a una manada de bisontes europeos atrapada en el barro en Pomerania Occidental.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
       "imagen": ""
     }
   ],
@@ -316,6 +326,10 @@
       "texto": "Francia debería adoptar su presupuesto de 2027 salvo que prospere una moción de censura."
     },
     {
+      "fecha": "Miércoles 16 dic",
+      "texto": "Decisión de tipos del Riksbank."
+    },
+    {
       "fecha": "Jueves 17 dic",
       "texto": "Reunión del BCE, con subida de tipos del 2,50% al 2,75% esperada por los analistas."
     },
@@ -324,5 +338,5 @@
       "texto": "Aina Calvo, número dos de Interior, declara como imputada en la Audiencia Nacional por la entrada masiva en Ceuta."
     }
   ],
-  "generado": "2026-12-13T16:21+01:00"
+  "generado": "2026-12-13T20:50+01:00"
 }
