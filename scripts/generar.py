@@ -162,14 +162,23 @@ def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
         resp = cliente.messages.create(
             model=MODELO, max_tokens=16000,
             tools=[HERRAMIENTA],
-            tool_choice={"type": "tool", "name": "guardar_resumen"},
+            tool_choice={"type": "auto"},
             messages=[{"role": "user", "content": prompt}],
         )
         print(f"Tokens: entrada {resp.usage.input_tokens}, salida {resp.usage.output_tokens}, "
               f"fin: {resp.stop_reason}")
-        for bloque in resp.content:
-            if bloque.type == "tool_use" and resp.stop_reason != "max_tokens":
-                return bloque.input
+        if resp.stop_reason != "max_tokens":
+            for bloque in resp.content:
+                if bloque.type == "tool_use":
+                    return bloque.input
+            # Plan B: si respondió con texto, buscar el JSON dentro
+            texto = "".join(b.text for b in resp.content if b.type == "text")
+            ini, fin = texto.find("{"), texto.rfind("}")
+            if ini != -1 and fin > ini:
+                try:
+                    return json.loads(texto[ini:fin + 1])
+                except json.JSONDecodeError:
+                    pass
         print(f"[aviso] Respuesta incompleta (intento {intento + 1})")
     raise SystemExit("No se pudo obtener el resumen.")
 
