@@ -93,33 +93,53 @@ no tiene nada relevante en un tema, omite ese tema.
 - Resume con tus palabras, no copies frases.
 - Cada item lleva el medio y la URL exacta del titular del que sale.
 
-Responde SOLO con JSON válido (sin ``` ni texto extra) con esta forma:
-{{
-  "fecha": "{fecha_iso}",
-  "titulo": "{fecha_corta}",
-  "semanal": {semanal_bool},
-  "tema_del_dia": {{"titulo": "...", "texto": "3-4 frases con contexto", "fuente": "...", "url": "..."}},
-  "regiones": [
-    {{"nombre": "España", "bandera": "🇪🇸", "secciones": [
-      {{"tema": "Política", "items": [{{"texto": "...", "fuente": "...", "url": "..."}}]}},
-      {{"tema": "Economía", "items": [...]}},
-      {{"tema": "Medioambiente", "items": [...]}}
-    ]}}
-    // en este orden: España 🇪🇸, Polonia 🇵🇱, Suecia 🇸🇪, Unión Europea 🇪🇺, EE. UU. 🇺🇸
-    // 1-2 items por tema (3 si es semanal); Medioambiente solo si hay algo
-  ],
-  "me_afecta": [{{"texto": "...", "fuente": "...", "url": "..."}}],
-  // 3-5 items: BCE/euríbor, Riksbank/corona, luz en Suecia, mercados MSCI World/emergentes, \
-cosas prácticas para vivir en Madrid o mudarse a Suecia
-  "positivas": [{{"texto": "...", "fuente": "...", "url": "..."}}],
-  // 2-3 buenas noticias
-  "agenda": [{{"texto": "...", "fecha": "..."}}]
-  // solo si es semanal: fechas clave de la próxima semana; si no, lista vacía
-}}
+Entrega el resultado llamando a la herramienta "guardar_resumen" (no escribas texto aparte).
+- regiones, en este orden: España 🇪🇸, Polonia 🇵🇱, Suecia 🇸🇪, Unión Europea 🇪🇺, EE. UU. 🇺🇸.
+- Temas por región: Política, Economía y (solo si hay algo) Medioambiente; 1-2 items por tema \
+({max_items} como máximo si es semanal).
+- me_afecta: 3-5 items (BCE/euríbor, Riksbank/corona, luz en Suecia, mercados MSCI World/emergentes, \
+cosas prácticas para vivir en Madrid o mudarse a Suecia).
+- positivas: 2-3 buenas noticias.
+- agenda: solo si es semanal (fechas clave de la próxima semana); si no, lista vacía.
+- titulo: "{fecha_corta}". fecha: "{fecha_iso}". semanal: {semanal_bool}.
+- Sé conciso: cada texto, una sola frase.
 
 TITULARES
 {titulares}
 {extra}"""
+
+
+ITEM = {"type": "object", "properties": {"texto": {"type": "string"}, "fuente": {"type": "string"}, "url": {"type": "string"}}, "required": ["texto", "fuente", "url"]}
+
+HERRAMIENTA = {
+    "name": "guardar_resumen",
+    "description": "Guarda el resumen de noticias estructurado.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "fecha": {"type": "string"},
+            "titulo": {"type": "string"},
+            "semanal": {"type": "boolean"},
+            "tema_del_dia": {"type": "object", "properties": {
+                "titulo": {"type": "string"}, "texto": {"type": "string"},
+                "fuente": {"type": "string"}, "url": {"type": "string"}},
+                "required": ["titulo", "texto"]},
+            "regiones": {"type": "array", "items": {"type": "object", "properties": {
+                "nombre": {"type": "string"}, "bandera": {"type": "string"},
+                "secciones": {"type": "array", "items": {"type": "object", "properties": {
+                    "tema": {"type": "string"},
+                    "items": {"type": "array", "items": ITEM}},
+                    "required": ["tema", "items"]}}},
+                "required": ["nombre", "bandera", "secciones"]}},
+            "me_afecta": {"type": "array", "items": ITEM},
+            "positivas": {"type": "array", "items": ITEM},
+            "agenda": {"type": "array", "items": {"type": "object", "properties": {
+                "fecha": {"type": "string"}, "texto": {"type": "string"}},
+                "required": ["fecha", "texto"]}},
+        },
+        "required": ["fecha", "titulo", "semanal", "tema_del_dia", "regiones", "me_afecta", "positivas", "agenda"],
+    },
+}
 
 
 def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
@@ -135,25 +155,23 @@ def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
     prompt = PROMPT.format(
         fecha_larga=fecha_larga, fecha_iso=hoy.date().isoformat(),
         fecha_corta=fecha_larga.capitalize(), semanal_bool="true" if semanal else "false",
-        modo=modo, titulares=titulares, extra=extra,
+        modo=modo, titulares=titulares, extra=extra, max_items=3 if semanal else 2,
     )
     cliente = anthropic.Anthropic()
-    ultimo_error = None
     for intento in range(2):
         resp = cliente.messages.create(
-            model=MODELO, max_tokens=8000,
+            model=MODELO, max_tokens=16000,
+            tools=[HERRAMIENTA],
+            tool_choice={"type": "tool", "name": "guardar_resumen"},
             messages=[{"role": "user", "content": prompt}],
         )
-        texto = "".join(b.text for b in resp.content if b.type == "text").strip()
-        texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto)
-        print(f"Tokens: entrada {resp.usage.input_tokens}, salida {resp.usage.output_tokens}")
-        try:
-            return json.loads(texto)
-        except json.JSONDecodeError as e:
-            ultimo_error = e
-            print(f"[aviso] JSON inválido (intento {intento + 1}): {e}")
-    raise SystemExit(f"No se pudo obtener JSON válido: {ultimo_error}")
-
+        print(f"Tokens: entrada {resp.usage.input_tokens}, salida {resp.usage.output_tokens}, "
+              f"fin: {resp.stop_reason}")
+        for bloque in resp.content:
+            if bloque.type == "tool_use" and resp.stop_reason != "max_tokens":
+                return bloque.input
+        print(f"[aviso] Respuesta incompleta (intento {intento + 1})")
+    raise SystemExit("No se pudo obtener el resumen.")
 
 def main():
     hoy = datetime.now(ZONA)
