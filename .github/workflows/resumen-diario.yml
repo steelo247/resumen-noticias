@@ -2,8 +2,11 @@ name: Resumen diario
 
 on:
   schedule:
+    # Hora UTC. 03:30 UTC = 04:30 en Madrid/Estocolmo en invierno (05:30 en verano).
     - cron: "30 3 * * *"
-  workflow_dispatch:
+    # Intento de seguridad por si GitHub se salta el primero (no gasta si ya hay resumen).
+    - cron: "10 5 * * *"
+  workflow_dispatch: # botón "Run workflow" para lanzarlo a mano
 
 permissions:
   contents: write
@@ -29,7 +32,12 @@ jobs:
       - name: Generar resumen
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/generar.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/generar.py --si-falta
+          else
+            python scripts/generar.py
+          fi
 
       - name: Guardar en el repositorio
         run: |
