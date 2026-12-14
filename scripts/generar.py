@@ -285,6 +285,9 @@ def pedir_frase(hoy: datetime) -> dict | None:
 
 def main():
     hoy = datetime.now(ZONA)
+    if "--si-falta" in sys.argv and (DATA / f"{hoy.date()}.json").exists():
+        print(f"Ya existe el resumen de {hoy.date()}: no hago nada.")
+        return
     semanal = "--semanal" in sys.argv or hoy.weekday() == 6
     titulares = leer_feeds()
     datos = pedir_resumen(titulares, hoy, semanal)
