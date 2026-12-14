@@ -120,6 +120,25 @@ def foto_lugar(region: str, hoy: datetime) -> dict | None:
     return None
 
 
+def versiculos_usados(dias: int = 14) -> list[str]:
+    """Referencias de los versículos de los últimos días, para no repetirlos."""
+    usados = []
+    for f in sorted(DATA.glob("????-??-??.json"), reverse=True)[:dias]:
+        try:
+            ref = (json.loads(f.read_text(encoding="utf-8")).get("frase") or {}).get("referencia")
+        except Exception:
+            continue
+        if ref and ref not in usados:
+            usados.append(ref)
+    return usados
+
+
+def aviso_repetidos() -> str:
+    usados = versiculos_usados()
+    return ("NO repitas ninguno de estos versículos, ya usados en los últimos días: "
+            + "; ".join(usados) + ". Elige uno distinto.") if usados else ""
+
+
 def agenda_previa() -> str:
     previos = sorted(DATA.glob("????-??-??.json"), reverse=True)
     for f in previos[:3]:
@@ -173,8 +192,8 @@ IPC/empleo, votaciones, cumbres, elecciones). Solo fechas que aparezcan en los t
 agenda previa; no inventes. Ordénalos por fecha.
 - frase: un versículo breve de la Biblia (máx. 35 palabras) que encaje con el día: tiempo \
 litúrgico (Adviento, Navidad, Cuaresma, Semana Santa, Pascua…), festividad o, si no hay nada \
-especial, uno inspirador. Cita LITERAL de la Reina-Valera 1909 y su referencia (p. ej. "Filipenses 4:4"). \
-Si no estás seguro del texto exacto, elige otro versículo que sí conozcas bien.
+especial, uno inspirador. Cita LITERAL de la Reina-Valera 1909 y su referencia en formato "Libro capítulo:versículo". \
+Si no estás seguro del texto exacto, elige otro versículo que sí conozcas bien. {repetidos}
 - titulo: "{fecha_corta}". fecha: "{fecha_iso}". semanal: {semanal_bool}.
 - Sé conciso: cada texto, una sola frase.
 
@@ -235,7 +254,7 @@ def pedir_resumen(titulares: str, hoy: datetime, semanal: bool) -> dict:
         fecha_larga=fecha_larga, fecha_iso=hoy.date().isoformat(),
         fecha_corta=fecha_larga.capitalize(), semanal_bool="true" if semanal else "false",
         modo=modo, titulares=titulares, extra=extra, max_items=3 if semanal else 2,
-        agenda=agenda_previa(),
+        agenda=agenda_previa(), repetidos=aviso_repetidos(),
     )
     cliente = anthropic.Anthropic()
     for intento in range(2):
@@ -269,7 +288,7 @@ def pedir_frase(hoy: datetime) -> dict | None:
     prompt = (f"Hoy es {fecha_larga}. Dame un versículo breve de la Biblia (máx. 35 palabras) que "
               "encaje con el día: tiempo litúrgico (Adviento, Navidad, Cuaresma, Semana Santa, Pascua…), "
               "festividad o, si no hay nada especial, uno inspirador. Cita LITERAL de la Reina-Valera 1909; "
-              "si no estás seguro del texto exacto, elige otro que conozcas bien. Responde SOLO con JSON: "
+              "si no estás seguro del texto exacto, elige otro que conozcas bien. " + aviso_repetidos() + " Responde SOLO con JSON: "
               '{"texto": "...", "referencia": "Libro capítulo:versículo"}')
     try:
         resp = anthropic.Anthropic().messages.create(
