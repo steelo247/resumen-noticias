@@ -3,14 +3,14 @@
   "titulo": "Lunes 14 de diciembre de 2026",
   "semanal": false,
   "frase": {
-    "texto": "El pueblo que andaba en tinieblas vió gran luz; los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.",
-    "referencia": "Isaías 9:2"
+    "texto": "Mas los que esperan á Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+    "referencia": "Isaías 40:31"
   },
   "tema_del_dia": {
-    "titulo": "Muere Pasqual Maragall a los 85 años",
-    "texto": "El exalcalde de Barcelona y expresidente de la Generalitat falleció el domingo, enfermo de alzhéimer desde 2007, según la fundación que lleva su nombre, y Cataluña decreta cuatro días de luto hasta el jueves 17 de diciembre.",
-    "fuente": "Europa Press",
-    "url": "https://www.europapress.es/catalunya/noticia-muere-85-anos-pasqual-maragall-enfermo-alzheimer-2007-20261213230307.html"
+    "titulo": "Sánchez y Feijóo abren el traspaso de poderes en un clima de desconfianza",
+    "texto": "El presidente en funciones y el líder del PP se reúnen hoy en La Moncloa, casi dos años después de su último encuentro, para fijar la hoja de ruta de la transición y pactar los equipos que la gestionarán. Moncloa cree que el PP quiere gobernar antes de la investidura, algo que considera ilegal, mientras Génova sostiene que el Gobierno no le informa. En paralelo, Bruselas ha aplazado a petición de España la votación sobre las sanciones a la venezolana Delcy Rodríguez, un asunto que Feijóo había exigido frenar.",
+    "fuente": "El País",
+    "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
   },
   "regiones": [
     {
@@ -21,14 +21,14 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "Sánchez y Feijóo se reúnen hoy en La Moncloa para fijar la hoja de ruta del traspaso de poderes, en un clima de desconfianza y tras casi dos años sin verse.",
+              "texto": "Sánchez y Feijóo se reúnen hoy en La Moncloa para encarrilar el traspaso de poderes, con previsión de pactar los equipos de transición pese a la desconfianza mutua.",
               "fuente": "El País",
               "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
             },
             {
-              "texto": "Bruselas aplaza el debate sobre las sanciones a Delcy Rodríguez a petición del Gobierno en funciones, mientras Kaja Kallas insiste en que deberían levantarse.",
+              "texto": "Muere a los 85 años Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat, enfermo de alzhéimer desde 2007; Cataluña decreta luto hasta el jueves 17.",
               "fuente": "Europa Press",
-              "url": "https://www.europapress.es/internacional/noticia-espana-fuerza-aplazamiento-debate-venezuela-frena-decision-sanciones-rodriguez-20261214081610.html"
+              "url": "https://www.europapress.es/catalunya/noticia-generalitat-decreta-dias-luto-catalunya-partir-lunes-muerte-maragall-20261214075253.html"
             }
           ]
         },
@@ -41,9 +41,9 @@
               "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html"
             },
             {
-              "texto": "Mercadona repite como la empresa española con mayores ingresos, y Repsol, ACS, Iberdrola e Inditex encabezan el ranking de grandes grupos.",
-              "fuente": "El Mundo",
-              "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html"
+              "texto": "La Seguridad Social confirma que los años cotizados en otros países de la UE y de fuera computan para la pensión de jubilación en España.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html"
             }
           ]
         },
@@ -51,9 +51,9 @@
           "tema": "Medioambiente",
           "items": [
             {
-              "texto": "Lidl e Iberdrola instalarán unos 2.500 puntos de recarga en más de 600 supermercados de España.",
+              "texto": "Andalucía prepara más de 40 millones de euros para regenerar el monte privado y combatir la seca y los incendios.",
               "fuente": "ECOticias",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDNsSHIwSEJPSzlaSF8xa1pPZGtuNE5BMDFneXlVcUVmcWoyLVM0allwMXB5c1o0eEd3dHEyX19jOUtiaTlfeWNia2VCVHhrMkRaMFJEM2JZaVZCMWhkdzVmRzM0NmprS2VFR3pGdE9PVlhqZkZzYUVpcFJrRVR6NUt5UmwyeEJ0RjNsT3dFWDBTbzJ6LTFrb0JqbXBteGp5bTVwMQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbzlBNkdiR05KLUVTbmp4dU13OEplVW1yZlJldzhXTlphanVwS2hDVXlua3hKMHBaeDQyVFhDS2F2NGdSN0NSb1B3NDVVUWwwMk9RRFRFRll0Qnpvajc5bC1MakNEMWFvZnY4WmxCalo0WGVTdlRVRzd4ZS1CbVF5TE5HVE1WOTlpRHBFTDNoVUVFc2theEE?oc=5"
             }
           ]
         }
@@ -72,7 +72,7 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "El diputado socialdemócrata Sarkis Khatchadourian exige a la ministra de Exteriores, Ebba Busch (KD), que pase de las palabras a los hechos y reconozca el genocidio armenio de 1915, algo que ella reclamó antes de ser ministra.",
+              "texto": "Un diputado socialdemócrata exige a la ministra de Exteriores, Ebba Busch (KD), que pase de las palabras a los hechos y reconozca el genocidio armenio de 1915, que ella reclamaba antes de llegar al cargo.",
               "fuente": "SVT Nyheter",
               "url": "https://www.svt.se/nyheter/lokalt/sodertalje/han-tar-folkmordsfragan-till-ebba-busch-kd"
             }
@@ -82,9 +82,14 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "Cuatro trabajadores más de NCC enfermaron en la obra del nuevo horno de SSAB en Luleå, que ya estaba cerrada por casos anteriores.",
-              "fuente": "SVT Nyheter",
-              "url": "https://www.svt.se/nyheter/lokalt/norrbotten/nya-sjukdomsfall-pa-ssab-trots-att-arbetsplatsen-ar-stangd"
+              "texto": "La mitad de los propietarios de vivienda espera una subida de tipos, pero menos de uno de cada cinco cree que el Riksbank deba subirlos.",
+              "fuente": "Via TT",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMW4yVUVESzVrTEotYWNKTDN6TFdvMk1sNTZlbVFOUk9BczhheW5BclNDRkZzWlBscW4xZkFZczEteWllankxZ3RQTWdXVVpkV1ZrZ29lWUYwdUpYSlp5OTJOSVhLRnZWVHhvSlMxNUthN3piSlJzNWhmZ3NUS2JQa21HdUZmRWk2dHhDeUxxYU5CLU41cmZHNU1FZ3lXUmNsYi1JYWc0eXB0WlVDTTJ5NkxjMTM5WElKU09lSmxsWmx6aFJWTU5KY3hoUGRhalpHVTZOS2xqODF4SFJzQkxnQVZ5d3FydDFTLWlZMWp5NXRMVnk5UjJIVG5n?oc=5"
+            },
+            {
+              "texto": "El consejero delegado de Alleima advierte de posibles paradas en la producción de acero si el precio de la electricidad sigue disparado.",
+              "fuente": "Industrinyheter",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjAtRDZrMm55aVN5eWpTcW5rS0IycVdjbE1ocFdXandfUEFjcldIdzNmSHJWX21tZnpJd1Y4N19tMzVuS1JrUXR5dldfZUpENVpNbktidUhMWFpjcUdJSVJxeGlQNmRMaWZlb0RVOFNBWUtST3QtTGJ3S3dPRXFJUTkxWms3eDFITU5uTWwway1mMjFOblluVQ?oc=5"
             }
           ]
         }
@@ -103,12 +108,12 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "A tres años de la toma de posesión del Gobierno de Tusk, el Ejecutivo presume de logros y la oposición lo critica.",
+              "texto": "Se cumplen tres años del Gobierno de Tusk: el Ejecutivo presume de logros y la oposición lo critica.",
               "fuente": "Radio Zachód",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOenBMdGdpZ3h0NzNzTndlYVI1S1YxSWlSdks3RWtTeFZEQmpDb2R4Z3AyOWR3bUE2LTNYZW11RmYyejVwNnlzSXhBbzNxVk5FQjlZUE5iVGlNNE4yX25JRGstUTNDTFV2YUFsOHpTZERTa3JnaGxZWmlBUEY3RzZXN2gzZFhJNmVhZ0UtRFM1a2pMaVRIT2Z1SXRxM3dDeVJ10gGmAUFVX3lxTE1wRkl6aDBVNnh3aXF2NzI2aXNUSElCemNxaTRub1RpWFZ0OEJUVFdPMG5SNTR5RG9Hc1JVbjRraG8wb0ZxeXR4SFBIck9ZSUZjcHFKUUcxOUJoWGwzQUpqRGZ5ZXBiOFQzdGR5WFpqMXlNTG10ZjNJUGY0WFdZbUxpRk81aXhvY21WTW5DTTN4YnNXazI1Y0lva0JSQVgwamQ2VkpDNFE?oc=5"
             },
             {
-              "texto": "Polonia presiona a la OTAN para que intercepte los misiles y drones rusos sobre Ucrania \"antes de que alguien muera\".",
+              "texto": "Polonia presiona a la OTAN para que intercepte misiles y drones rusos sobre Ucrania antes de que haya víctimas mortales.",
               "fuente": "The Kyiv Independent",
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalVyMWN0VVN5Z0ttaVVHMk9jWktLWFJiUlNPWGlMWHlmSnBkbW1HRkNmVTE5Z0tnVG4yN0Z1VjdMYm9SV1dSSXN1N2xST2MtaHQyeXVUZUxjWklRbFlsRmxXYnMtZ0pCTEpidkFpTUlZd1h6dWtYUTJLRHlWMTRmOWdXNFAtdlNuNktxdVJpVWlSOWF0Q1lZVWlnZzhUTU5KVzN4ZV9qc1VHU1JQVHpUOVB0b3RPeWxPeGc?oc=5"
             }
@@ -118,24 +123,14 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "El ministro de Finanzas, Domański, asegura que se ha logrado \"aplastar\" la inflación.",
-              "fuente": "Money.pl",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTF5al92UVdUNE1YNExZZUd3QmVHRGd3UXdxS3gyTlJjN3IydUdVZ1dIN19GellJcHo1N0xidGdrbnZPT0hwWl9fNnhlcGlIOFkyZEgxQ20wT3NxYXRMUHFlcUZzQzB0dHBMQXgwNHFsWWpuYm9DdWVqTHdtdjJtV0ZPX0Zna3NxQ2VCRXVfQWpPMmxDUkJN?oc=5"
-            },
-            {
-              "texto": "Domański descarta por ahora elevar la cuantía exenta de impuestos (kwota wolna): \"en este momento no podemos hacerlo\".",
+              "texto": "El ministro de Finanzas, Domański, afirma que ahora mismo el Estado no puede elevar el mínimo exento del impuesto sobre la renta.",
               "fuente": "Interia Biznes",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkFtbmJTUXF5T1QzajVYYUktVHNSZFdiZmdGc1J3NjNBZGJZaEpkak0zZUFpaHBMenc3U3FsZ3lDN190dTF1MWppZW8wVllRU2g3QTF4cmFZOU9OUDRINndNRGhXVFFHZTVXRlB1SU0zY1NGU3lEM0xYZXN1WTYxb2VVM3lJMnc4dVVHdTFQdlUwTU5rZE5hTFZVUW1temEwVU92VTZzeGsyZnhxdFFwMXlxQVlzZw?oc=5"
-            }
-          ]
-        },
-        {
-          "tema": "Medioambiente",
-          "items": [
+            },
             {
-              "texto": "Polonia cierra tras 46 años la mayor mina de lignito de Europa y proyecta convertirla en el lago más profundo del país.",
-              "fuente": "Fix The News",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDlDczJadS1acS1rUWpCYVh3elYzRmJmRzdUQVdhRTB4OC1qc2J5VUp6R3Q3NVZGanRvOFRDeWY1cFhaSWlZUVpxQWNhdVlYY0NwZG1pVDRIRTlCaU10ZDBDa2R0aGQ3dGJzVzhpNTRibkhzYkNYUFhmUE5FSGVScXh6Q0ROeDFOMkVZOFByNFFnZjQt?oc=5"
+              "texto": "Domański presume de haber logrado \"aplastar\" la inflación y dice que su equipo heredó un país en el marasmo.",
+              "fuente": "Money.pl",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTF5al92UVdUNE1YNExZZUd3QmVHRGd3UXdxS3gyTlJjN3IydUdVZ1dIN19GellJcHo1N0xidGdrbnZPT0hwWl9fNnhlcGlIOFkyZEgxQ20wT3NxYXRMUHFlcUZzQzB0dHBMQXgwNHFsWWpuYm9DdWVqTHdtdjJtV0ZPX0Zna3NxQ2VCRXVfQWpPMmxDUkJN?oc=5"
             }
           ]
         }
@@ -154,14 +149,14 @@
           "tema": "Política",
           "items": [
             {
+              "texto": "Bruselas aplaza a petición del Gobierno español en funciones la votación sobre levantar las sanciones a Delcy Rodríguez, aunque Kallas insiste en que deberían retirarse.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/internacional/noticia-espana-fuerza-aplazamiento-debate-venezuela-frena-decision-sanciones-rodriguez-20261214081610.html"
+            },
+            {
               "texto": "El Consejo de Exteriores debería aprobar hoy el 22.º paquete de sanciones a Rusia, aunque sigue sin resolverse la prohibición de entrada a turistas rusos.",
               "fuente": "Politico Europe",
               "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-            },
-            {
-              "texto": "Von der Leyen dice que Europa está lista para \"resetear\" la relación con el nuevo Gobierno israelí de Eisenkot.",
-              "fuente": "Politico Europe",
-              "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
             }
           ]
         },
@@ -169,9 +164,14 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "El ajuste de los presupuestos franceses de 2027 supondrá suprimir unos 5.000 empleos públicos, y su adopción está prevista la próxima semana salvo moción de censura.",
+              "texto": "El nuevo ajuste del presupuesto francés de 2027 supondrá suprimir cerca de 5.000 empleos y debería adoptarse la próxima semana si no prospera una moción de censura.",
               "fuente": "Expansión",
               "url": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html"
+            },
+            {
+              "texto": "Bruselas plantea una nueva tasa al comercio electrónico de fuera de la UE para reforzar los controles.",
+              "fuente": "Modaes",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJ5aUI2dGNoYjhDNDdLTHZfOGl1VU9qMUdkSW1yd3hlR18tNmludEVPSTAzYWEwckFGMlFOQlBUSjJxLW1LSDVpa05lTlNIX3VOaUtLSVlPbHY3dGxydWpjQklVcnNVWkRmWEdaUjdnS1N4aUdqOE9uRUxmWEpTYWxCcktFRmlSelJpWG5jY3VrNlFoOEdnLVZCVlRMWlhTTkxva3JCRDB6b2RIRkRPbllPc0hnUQ?oc=5"
             }
           ]
         },
@@ -179,12 +179,12 @@
           "tema": "Medioambiente",
           "items": [
             {
-              "texto": "Meloni hace fracasar el acuerdo sobre el mercado de carbono de la UE mientras los gobiernos de derecha empujan por un régimen de derechos de emisión mucho más débil.",
+              "texto": "Meloni hace descarrilar un acuerdo sobre el mercado europeo de carbono, en una ofensiva de gobiernos de derechas por debilitar el sistema.",
               "fuente": "Politico Europe",
               "url": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
             },
             {
-              "texto": "Los centros de datos previstos en Europa podrían consumir tanta energía como Alemania y emitir tantos gases como Bélgica, según una investigación en la que participa El País.",
+              "texto": "Una investigación con participación de El País calcula que los centros de datos planeados en Europa podrían consumir tanta energía como Alemania y emitir tantos gases como Bélgica.",
               "fuente": "El País",
               "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html"
             }
@@ -205,14 +205,14 @@
           "tema": "Política",
           "items": [
             {
-              "texto": "Trump acoge en Miami el G20, con Putin por videollamada y sin invitación a Zelenski, buscando impulsar la IA, reducir la regulación y elevar la producción de energía.",
-              "fuente": "Expansión",
-              "url": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html"
+              "texto": "Los republicanos ganan los dos últimos escaños de la Cámara de Representantes en las segundas vueltas de Luisiana, cerrando las legislativas de medio mandato.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "texto": "Los republicanos ganan los dos últimos escaños de la Cámara de Representantes de las elecciones de medio mandato tras la segunda vuelta en Luisiana.",
-              "fuente": "BBC US",
-              "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+              "texto": "Un juez federal bloquea cautelarmente la reforma que la Administración Trump planeaba en el campo de golf de East Potomac Park, en Washington.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
             }
           ]
         },
@@ -220,14 +220,9 @@
           "tema": "Economía",
           "items": [
             {
-              "texto": "Se evita un cierre del Gobierno federal tras ampliarse la financiación hasta marzo de 2027.",
-              "fuente": "CEO Magazyn",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FWlFfMkZ5OFVBVDdXQS01XzRYNzZkWUV2RXpKem1HVHlZVWJrQzdPMFlRZUN0dG9maTdCMmh3MmU5SFIyMk1MeXNydjh2LUVleFZncjNQdXRkN3BDU09rZDQyWUhTZTBXb0s0?oc=5"
-            },
-            {
-              "texto": "Los bancos intentan frenar un posible tope a los tipos de las tarjetas de crédito que Washington estudia imponer.",
-              "fuente": "The Tribune-Democrat",
-              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSU81c19oaHNfZ3Z6MHlLaEZEc0x1NXFVZjVhdUVwR2V5QjZWLTh2dUQ3b0RzQWg5QUtxcGhnMXdXSVZYamZEWTdHcGxYMzY5SGNhUlhkU0pWWURkYWNRV2VjSnhGckktVGJaV1B5M0xCVU5yb015V1VtMExVcXJSVlJSbzJDM3JMdzc5MjVEVHRCYW9HRUZtUEZMMGczcmV2YTlCUUp1b0dZMWNBYjhaRlNIUmZNSmQ4Tk9EeHhfM1lDckRnMl83RzU1WGJJc2w3SGp6VVZhZlhvZnI1dkI3bEtPY2IwOFh6M2tweUsybVg5V0VDZUlBaQ?oc=5"
+              "texto": "Trump acoge el G20 en Miami con la meta de impulsar la IA, reducir la regulación y elevar la producción de energía barata.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html"
             }
           ]
         }
@@ -241,38 +236,32 @@
   ],
   "me_afecta": [
     {
-      "texto": "MSCI World: las bolsas empiezan la semana sin rumbo claro, con Asia en rango estrecho por los temores sobre la IA y todos los ojos en las reuniones de bancos centrales.",
+      "texto": "MSCI World: las bolsas asiáticas arrancan la semana en rango estrecho por el temor persistente a la IA, y las europeas dudan ante el aluvión de reuniones de bancos centrales.",
       "fuente": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5"
     },
     {
-      "texto": "Emergentes: sus bolsas rebotan gracias a un repunte tecnológico, y el won surcoreano lidera las ganancias entre las divisas.",
+      "texto": "Emergentes: sus bolsas rebotan impulsadas por el repunte tecnológico, y el won surcoreano lidera las ganancias entre las divisas.",
       "fuente": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5"
     },
     {
-      "texto": "BCE y euríbor: los analistas esperan que el BCE suba los tipos del 2,50% al 2,75% el jueves 17, y el euríbor frena su caída, así que la revisión de enero de las hipotecas variables sigue saliendo cara.",
-      "fuente": "Rankia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWJqOXJtWkh1Yi1ZVnRpWWlYUTRkcmRtYjRseFI3Z2t6OWJUQ1VKRFdfYnhjY2dTaVpHVF83Q3ZGMWJ1SlMzRG1tSnVMb05nR0lhejM3aVNzbkViV0xvbFVYLVNPekJKMXlSVHF4ZjQ1eFY4LUphYkVzNDRHNm1fbWVHN21sSkR2OGRB?oc=5"
+      "texto": "BCE: los analistas esperan que el jueves 17 suba los tipos del 2,50% al 2,75%, lo que encarecería hipotecas y créditos variables.",
+      "fuente": "Moncloa.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2YzRWNYWGpZU0RwTVdUeENReUpDY1VhNk9DLTVOZTJLTzhrb2pOM0RFU0otdEx1bVIwWEVBSHdMN1hrWG5NMDBuWlJ6eVcwWDJqWUd5OWdsZl9taU1uNUpjQ0g1N05ZbGkwZnEyYm40bkxvTmRyaXY3R0NvUGQ0TkpmUUU?oc=5"
     },
     {
-      "texto": "Riksbank y luz: decide el miércoles, con voces como la del economista jefe de DI pidiendo subir ya los tipos, y mañana la electricidad llegará a 4,53 coronas en el sur de Suecia.",
+      "texto": "Riksbank: decide el miércoles 16 sobre los tipos, y el economista jefe de DI sostiene que debería subirlos ya mientras LO advierte contra las subidas, algo que afecta a la corona y a tu futura hipoteca o alquiler.",
+      "fuente": "Dagens industri",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aaldBRDRqOTh1OG5hbE1xWHItUHFMTi01TW9NcmFIUU9vN2JyRHlOd2RGZmxjZW05TVAxZ1FMVWFlT0ZYQTgya3RrUGhFZXpxbHJna3YyQmlnRkN1bGpyT2FrdXhwSkpOU2ZVWE04SQ?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el precio sube este lunes hasta 4,53 coronas/kWh en el sur del país, con el reactor Ringhals 4 a punto de volver a funcionar.",
       "fuente": "Finanstid",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ZGp3Zm5oS1ZsWURYZF96X1VmN3hBa1d5dEYta0V5YXc1UFg4VTFwODVtcUhMVE1CWTA1YlNXVU9uSWpwOW8xNGdGVTV3S2FQZjFNSHJWOVNVS1JNWklFeGRHRHNzQlVGN1ljY3pYbWc?oc=5"
-    },
-    {
-      "texto": "Mudanza a Suecia: según la Seguridad Social, los años cotizados en otro país de la UE cuentan para la pensión de jubilación en España.",
-      "fuente": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html"
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GclNDOFJaTHlONjExRjFGSXUwdThQdWUzSnlYTllkYjVwdWVaSmduekJnZTdqSVpoN1pNdVVYM2ExMmdiZEgzNzNNbE5YWFUyeXoyaDAycFY5SW5BdnVJT3kzV2M1VjVjaUVlZU13?oc=5"
     }
   ],
   "positivas": [
-    {
-      "texto": "Cámaras acopladas a tiburones ballena muestran que el pez más grande del mundo se alimenta de forma muy versátil, incluso a profundidades poco exploradas, lo que explica cómo prospera donde hay poca comida.",
-      "fuente": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-      "imagen": ""
-    },
     {
       "texto": "El bosque nativo vuelve a crecer bajo los eucaliptos en la Reserva Costera Valdiviana, en Chile.",
       "fuente": "ECOticias",
@@ -280,15 +269,21 @@
       "imagen": ""
     },
     {
-      "texto": "Científicos descifran la receta biológica completa del taxol, un fármaco contra el cáncer, y logran que plantas de tabaco lo fabriquen, lo que podría abaratarlo y ampliar su acceso.",
+      "texto": "Científicos descifran la receta biológica completa del taxol, un potente fármaco contra el cáncer, y logran que plantas de tabaco lo fabriquen, lo que podría abaratarlo y ampliar el acceso.",
       "fuente": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
       "imagen": ""
     },
     {
-      "texto": "El telescopio Roman de la NASA capta en solo nueve horas un panorama de mil millones de píxeles de la nebulosa de Carina, con más de 2 millones de estrellas.",
+      "texto": "Cámaras acopladas a tiburones ballena muestran que el pez más grande del mundo se alimenta de formas muy variadas y a profundidades poco exploradas, lo que explicaría cómo prospera donde hay poca comida.",
       "fuente": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Un centenar de corredores en bañador y gorro de Papá Noel desafían los 6 °C en Budapest en la 23.ª Santa Speedo Run, una carrera benéfica navideña.",
+      "fuente": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest",
       "imagen": ""
     }
   ],
@@ -330,5 +325,5 @@
       "texto": "Aina Calvo, número dos de Interior, declara como imputada en la Audiencia Nacional por la entrada masiva en Ceuta."
     }
   ],
-  "generado": "2026-12-14T08:39+01:00"
+  "generado": "2026-12-14T09:16+01:00"
 }
