@@ -1,0 +1,338 @@
+{
+  "fecha": "2026-12-15",
+  "titulo": "Martes 15 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.",
+    "referencia": "Juan 1:5"
+  },
+  "tema_del_dia": {
+    "titulo": "Traspaso de poderes en España, con Vox presente en la negociación",
+    "texto": "Feijóo se reunió ayer con Sánchez en La Moncloa y le reclamó información sobre seis asuntos clave para la transición, además de pedirle que no indulte al exfiscal general García Ortiz, sin que Sánchez se comprometiera a ello. La Moncloa asume que Vox tendrá presencia inédita en el proceso, y Feijóo ha adoptado el término «remigración» en una versión limitada: expulsar a los inmigrantes que delincan y recortar derechos a los irregulares. Entretanto siguen las negociaciones PP-Vox para la investidura y el Gobierno en funciones aprueba hoy la subida de las pensiones.",
+    "fuente": "El Mundo",
+    "url": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Feijóo pidió a Sánchez en La Moncloa información sobre seis temas clave para la transición y que no indulte a García Ortiz, sin recibir promesa expresa del presidente en funciones.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/espana/2026/12/14/6b20304cfdddff4a458b45bb.html"
+            },
+            {
+              "texto": "Feijóo acepta la «remigración» de Vox en versión limitada: expulsar a inmigrantes que delincan y recortar derechos a los irregulares, buscando un encaje constitucional.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El Gobierno confirma que las pensiones contributivas subirán un 3,5% en 2027, las mínimas entre un 8,8% y un 14,2% y la máxima hasta 3.481 euros al mes.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html"
+            },
+            {
+              "texto": "El IPC de noviembre baja al 4%, una décima más de lo esperado por las gasolinas, aunque encadena cuatro meses con tasas iguales o superiores al 4%.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Las lluvias devuelven agua a la marisma de Doñana y abren una oportunidad para terminar las obras pendientes.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTV9GSV9FMnRIbmJzUm9JUDhKaUdlNTZNYnpXQ3RrbjZkOWZ0Q2NPUjhob1l5ZW93TkVmYmtMWHE4MDhjdVZGaTcySUIzUDVXa1NpMERnTUVvZVNTbHo2Z0stZFFSZGJ3WlBzSWU0UXJFWU1NUm9IWmc1UXpBU0dFLVFzdF9XaTdCaTZjaE41cDBMaGJ6c0lKLWJTVlk?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/San_Sebastian_Kontxa_beach_1190650.jpg/1280px-San_Sebastian_Kontxa_beach_1190650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "La Concha San Sebastián",
+        "pagina": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_1190650.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El sondeo SVT/Verian de diciembre muestra que uno de cada dos votantes del Centerpartiet lo ha abandonado desde las elecciones de septiembre, con un apoyo entre los más bajos jamás medidos.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/inrikes/svtverian-ny-skracksiffra-for-centerpartiet"
+            },
+            {
+              "texto": "Peter Hultqvist deja la portavocía de Defensa del Partido Socialdemócrata y la vicepresidencia de la comisión de Defensa tras casi 16 años en el cargo.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/inrikes/hultqvist-s-bor-gora-nagot-annat-eller-slappa-fram-nagon-ny"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "En 2027, 24 municipios suecos subirán el impuesto local y 65 lo bajarán, según el mapa de tipos municipales publicado por The Local.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261214/map-heres-how-much-local-tax-youll-pay-in-sweden-in-2027"
+            },
+            {
+              "texto": "Desde 2027, las normas de la UE sobre pagos bancarios instantáneos se extenderán también a Suecia y a otros cinco países fuera del euro.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261214/eu-to-extend-instant-euro-payment-rules-to-denmark-and-sweden"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gothenburg_port_May_2008.jpg/1280px-Gothenburg_port_May_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Gothenburg harbour",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gothenburg_port_May_2008.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia asiste por primera vez a una cumbre del G20, que el presidente Nawrocki presentó como reconocimiento a los logros económicos del país.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/15/poland-attends-g20-summit-for-first-time/"
+            },
+            {
+              "texto": "Dos encuestas indican que menos de un tercio de los polacos apoya el veto de Nawrocki a la liberalización del aborto.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/14/majority-of-poles-oppose-presidents-decision-to-veto-liberalisation-of-abortion-laws/"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Las siderúrgicas polacas recortan producción por el coste de la energía, y la más perjudicada es la que ya se ha pasado a la electricidad.",
+              "fuente": "Rzeczpospolita",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2NlUENNaTNmVDhwTHpjMjkwdHZxaEZyMXA4X2REYW51VDVYT2tvX2dsNDZJUGVRcmF6SzJ6bDNDWUlWdVhzbEgxYmhfeGFBTnc2QmxMZFJWVVhYWXNreU9xRUdPYzdnXzcxcDNDQ0xkV3I3SnlITjBuU2JtY3BWbFItc19BX0pBbC0wQXVncGc1MlVsREYxenhqNTI0UHBhT3hyRm5KN3B0bENyREVZTHpRemQ5cVhSc2pLWm9zaEtwbG1LT0ZKbm9QVWpIZw?oc=5"
+            },
+            {
+              "texto": "El déficit por cuenta corriente de Polonia se amplió en octubre, según ING.",
+              "fuente": "ING Think",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMnVncV8tMkdyUG51c25nOF90d3hzeExmMnZucDlPZk00b3Z5YU1ZOGR6MlZUU0JnR1pOSWtDbS1wOEQ2UkZGMFhXUVE1TlQxTzkwZXoyYzhzUHRsckNXaXdxRkZ4aFU0VFhUQUNUNWVpcXh6X2RQRVZITGt4SUR1Zi1JR09oVnFQQTBQQTRNS3VkQXVKQS1WRF9nT0M5ZTNVcmllQkZFcXpRdlF2QllwYTI5QWwzdTJQN05FRTY0Y2ZBQ29haDhENHJDZVd0STRO?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG/1280px-Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Bieszczady",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Merz preguntó directamente a Lavrov en el G20 cuántos soldados más está dispuesta a sacrificar Rusia en la guerra de Ucrania.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit"
+            },
+            {
+              "texto": "La Comisión Europea estudia vetar los visados turísticos a ciudadanos rusos en la UE.",
+              "fuente": "Demócrata",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZi1uaHIwSThLLVpHWG5RdVFRcFFONkFXb3VjUjNXQlljZEt5NFdxeFUybDZiM2xiNzY1cXBZS1dkNXBUQ201VVZzQUE0ZlpuUEVsNVFpVXU5U2JJTTdPLVdVcnRMTWJuUlhpZ2JzYjBqTDNTVF9SM01RM1lodXBaQjR0MkRoWjhmMEtOOVJWSFBabThGTDJJb0pBajFlSjl3eUJ0SzZvR2xJWGRSZFBIeFlpekFid1FhVTMyVlhPbWZUd9IBxwFBVV95cUxOVXlqbnRPVlM0S0N3ZnhnZEc2a3pla0gyeDlnLTJLd0hTcTJUTVdFdVE0MHFXVzhGTjBRSjg4QUFHeDZrSno2Q1BTdzRMeGNBWjhFNzBqbFFCdVB3TTFYblJCcEw0T01uWkMzbnNDaTF5S193b2ptWVVhTjg4clRlQ1ktNnpwN2NBbE5kd204TkNLVTlDMmNnSS0yQUl3QlQtbmRiajBKRGdJdFAxYmwyem91MzJ1aWJub1IwZVNqcW1fcjJiRkw0?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El Parlamento Europeo respalda normas «Made in Europe» para industrias estratégicas, que limitan el acceso de empresas de fuera de la UE al dinero público.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261215/eu-lawmakers-back-made-in-europe-rules-for-industry"
+            },
+            {
+              "texto": "Los nuevos billetes de euro llevarán aves en lugar de figuras culturales: el abejaruco se impuso a Beethoven.",
+              "fuente": "Politico Europe",
+              "url": "https://www.politico.eu/article/pretty-fly-birds-beat-cultural-icons-new-euro-banknotes-ecb/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "La UE arranca la negociación de las cuotas de pesca 2027 en el Atlántico y el Mediterráneo, con la flota de arrastre española entre los sectores en juego.",
+              "fuente": "El País",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTXh3OUVSTHFRMzlOWmRpeUxzNUxTQ1JDcWhFWHRzMTZKejFyZDhFbFBHdDYwVTVOWXowVU5Wb1J2WnBtaDlCN2YyRlE2cExYX0FNb2pnYWRaVXMtb08tUkIzaGdYZ09NSmx6YXBfN2k0TmZxSHduVTZwRUdVOE05Sm9xc0N3Z2FCZGNyWExKZUhyS2h0NDhmSWt0QnlMT3dCcHNEOTNZQkN3LTd3MjZ5RE9ibzZYamtrb1QwNFlkR1JXNjNUc3hteDc3XzZvVVdyV3ZPQXFEN1lSSXFzNm1PVdIB9AFBVV95cUxPN2NHWUtGVTA0X3U5ZXJHRGhqNUo5SmcyTkVqQ1BpdlJ5ZGpFUk1ubWQwWFdoR3djeGdUMU52WWJxOUllMzUyUnZmeG5CX29IYjlKUU12aVJHaUFMTGNGOTN5TDZhWEhoUVp5VkZRWFdEVlQ5RjItbHItWUtaMW1idVo0TTdmYXlpdXBwdkdBU05YbmdRSU44b2Z6NF9OYzk2ZzYxaWdmZm1KU1lWc01VM09RNDRJUHBtT0ZjbmJRWTc3Wm9raWx3a3N4TFlCcldZbDFrMjA1SU83RWFlbU5DdnNValFhQTdBWnZSTmtvUnFSLUIz?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Alfama%2C_Lisbon_%28DSC03367%29.jpg/1280px-Alfama%2C_Lisbon_%28DSC03367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Lisbon Alfama",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03367).jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Un juez federal desestima el caso por filtración de información clasificada contra el exdirector del FBI James Comey, el tercer intento de procesarlo; Trump dice que se volverá a presentar.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "El Tribunal Supremo deja en pie las leyes de Texas y Luisiana que obligan a exhibir los Diez Mandamientos en las escuelas públicas.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "EE. UU. firma en el G20 acuerdos comerciales con Vietnam e India que, según Trump, reducirán aranceles a las exportaciones estadounidenses.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "Trump defiende sus aranceles en la cumbre de Miami mientras Xi critica el «proteccionismo».",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/14/pulso-comercial-g20-trump-reivindica-aranceles-xi-carga-proteccionismo.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg/1280px-John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Monument Valley",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: los futuros de EE. UU. suben, pero Bloomberg describe la recuperación de las bolsas como frágil, con la IA y los tipos como focos de duda.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nUGY3OW1oQm9vTnVTLXBiTWFGbnJ0UzZVUzNoRjZGeF9CWjFxZVBnVC13ZkRUWFo0WjU3S0p6VzBjQmRHOTczYTc0ZUFVbldsT2p2TUJEdlo?oc=5"
+    },
+    {
+      "texto": "Emergentes: las bolsas emergentes rebotan impulsadas por el rally tecnológico, con el won surcoreano liderando las ganancias de divisas.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5"
+    },
+    {
+      "texto": "BCE: se reúne el jueves 17 con otra subida de tipos sobre la mesa y el euríbor ya por encima del 3,3%, lo que encarece las hipotecas variables.",
+      "fuente": "Economía 3",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVU82SHNpRVByN2pLdGJHMzJPZ3Y0blljZ044bnVPN28wMmZQbXZqaVczV1JteHZhdktXZkotU214RGpSdW5HLXZmM2Mxcmdlb2xtOTJudTRTU3FUR1R2VHJxMVhIQXB2cUZSUHhFa0dvSENCLWdwOFBYOFRjX2FpUUNrc3pnOXNCbXJiU1I1eng3LWJUYjNubw?oc=5"
+    },
+    {
+      "texto": "Riksbank: decide mañana miércoles sobre tipos y el banco hipotecario SBAB reclama una subida ya en diciembre.",
+      "fuente": "Finanswatch",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ITE4xRzhZZVlxM1B1NnJ5VmdwTXY3X05jTnVOelZIZGt1ZlhNRnpsQ2MzV0dySU5wWGNweFZUNzIwcVhfRFg5cmdNR3RwdVhTUlY2MDVUOHFjZDlJTzNvNnVR?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el Gobierno dejará de indexar automáticamente el impuesto de la electricidad a la inflación, según el ministro de Energía Carl-Oskar Bohlin.",
+      "fuente": "The Local Sweden",
+      "url": "https://www.thelocal.se/20261214/sweden-to-scrap-automatic-annual-hikes-to-electricity-tax"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Un proyecto de reintroducción de vida silvestre a 100 años ya devuelve vida a las Highlands escocesas.",
+      "fuente": "My Modern Met",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QdktReTBaam5RSHNSb2g3WDA5Wm1BTzBaNUx1S2NmVktMSWcxeER4SVJmcWFYbGZwVEdodm1QVVMwMHljYmZJS1ctdl9qWjN5VWxyWmduV2hrMlY0YkNoRWUydk8ySWhIczZVMEpBUFZMSkktdEE?oc=5",
+      "imagen": ""
+    },
+    {
+      "texto": "Las cuatro manadas de bisontes de México suman ya 726 ejemplares mientras avanza su plan de conservación.",
+      "fuente": "Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzF3dWxVeTZzYnQteVdwYldwTThZeENYS0pzSk9qc0o3bzQ0bGx6MjR4YVBBZUNPbnhvMlVGMVN5cWVfYkZWWldhd0dHR1J3UFI1WGRUOW9YMlNzZi1SWjFxb1pLNGpKMWN6QTBWUXRRSDNvcVg0TGxoM1ZwMTdrYUoxRmZ4dEdwcEF5aHpjbmZDVElzTThF?oc=5",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos descifran la receta biológica completa del taxol, un fármaco contra el cáncer, y logran que plantas de tabaco lo fabriquen, lo que podría abaratarlo.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "La nueva Patrulla Animal de Cracovia ha atendido más de 800 avisos en dos meses, con rescates de murciélagos, una oca y un cerdo vietnamita.",
+      "fuente": "Notes from Poland",
+      "url": "https://notesfrompoland.com/2026/12/14/bats-goose-and-pot-bellied-pig-among-creatures-rescued-by-polish-citys-new-animal-patrol/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Hoy martes 15 dic",
+      "texto": "Último día del G20 en Florida, con Trump previsto con Xi y debates sobre energía e IA."
+    },
+    {
+      "fecha": "Hoy martes 15 dic",
+      "texto": "El Consejo de Ministros aprueba la subida de pensiones del 3,5% para 2027."
+    },
+    {
+      "fecha": "Hoy martes 15 dic",
+      "texto": "Bruselas vota la autorización del sistema de conducción autónoma de Tesla en Europa."
+    },
+    {
+      "fecha": "Esta semana",
+      "texto": "Reuniones del Banco de Inglaterra y del Banco de Japón."
+    },
+    {
+      "fecha": "Esta semana",
+      "texto": "Francia debería adoptar su presupuesto de 2027 salvo que prospere una moción de censura."
+    },
+    {
+      "fecha": "Miércoles 16 dic",
+      "texto": "Decisión de tipos del Riksbank."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Reunión del BCE, con subida de tipos del 2,50% al 2,75% esperada por los analistas."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Adif reabre la alta velocidad Madrid-Sevilla, con un 60% del servicio inicial."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Último día de luto oficial en Cataluña por Pasqual Maragall."
+    },
+    {
+      "fecha": "Viernes 18 dic",
+      "texto": "Aina Calvo, número dos de Interior, declara como imputada en la Audiencia Nacional por la entrada masiva en Ceuta."
+    }
+  ],
+  "generado": "2026-12-15T10:34+01:00"
+}
