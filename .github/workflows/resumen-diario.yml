@@ -6,7 +6,14 @@ on:
     - cron: "30 3 * * *"
     # Intento de seguridad por si GitHub se salta el primero (no gasta si ya hay resumen).
     - cron: "10 5 * * *"
-  workflow_dispatch: # botón "Run workflow" para lanzarlo a mano
+    # Último intento a media mañana: 08:30 UTC = 09:30 en invierno (10:30 en verano).
+    - cron: "30 8 * * *"
+  workflow_dispatch: # botón "Run workflow" (a mano) o llamada externa (cron-job.org)
+    inputs:
+      modo:
+        description: "forzar = regenera siempre · si-falta = solo si aún no hay resumen de hoy"
+        required: false
+        default: "forzar"
 
 permissions:
   contents: write
@@ -33,7 +40,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.modo }}" = "si-falta" ]; then
             python scripts/generar.py --si-falta
           else
             python scripts/generar.py
