@@ -1,0 +1,338 @@
+{
+  "fecha": "2026-12-16",
+  "titulo": "Miércoles 16 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Dios es nuestro amparo y fortaleza, Nuestro pronto auxilio en las tribulaciones.",
+    "referencia": "Salmos 46:1"
+  },
+  "tema_del_dia": {
+    "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por el caso Kitchen",
+    "texto": "La Audiencia Nacional impone 12 años de prisión al exministro del Interior Jorge Fernández Díaz y al ex secretario de Estado Francisco Martínez. Declara probado que se montó una operación ilegal de espionaje a Luis Bárcenas para afectar al caso Gürtel. También condena a los comisarios Villarejo, Pino y Gómez Gordo. La sentencia no es firme y los dos principales condenados la recurrirán, así que solo el riesgo de fuga justificaría una prisión provisional inmediata. Feijóo dice que las decisiones judiciales se acatan, y el Gobierno en funciones le exige explicaciones. Los estatutos del PP prevén la expulsión cuando una sentencia por corrupción sea firme.",
+    "fuente": "El País",
+    "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Feijóo afirma que las decisiones judiciales se acatan y que hay independencia judicial tras la condena del 'caso Kitchen', mientras los estatutos del PP prevén expulsar a quien tenga una condena firme por corrupción.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html"
+            },
+            {
+              "texto": "La portavoz del Gobierno en funciones, Elma Saiz, califica la sentencia de \"extraordinaria gravedad\" y exige explicaciones a Feijóo.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El IPC de noviembre baja al 4%, una décima más de lo previsto por las gasolinas, pero suma cuatro meses seguidos en el 4% o por encima.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html"
+            },
+            {
+              "texto": "El ciberataque a Redsys del 30 de noviembre expuso los datos de tarjeta de medio millón de usuarios en España y Andorra, y los bancos ya bloquean tarjetas.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "La reserva de agua en los embalses españoles está al 56,8 % a 15 de diciembre.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMk9aNC1aZF81dFdXbXB1MEd0ejhmLWtYZkd2NGNLLUNSdzFXZGVhVlMzUC1fWWp5c2ZyZGNfNkZGUWx1OGZ2UjBUUWQ3bGk5NFlvR3ZWSld3Z0VyTW1XNVVVX2J3WU5STkdiTHRDdnJuUnIxak9maWpOTndrb2t2UFk4OWJEMENKbTV3SQ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/San_Sebastian_Kontxa_beach_1190650.jpg/1280px-San_Sebastian_Kontxa_beach_1190650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "La Concha San Sebastián",
+        "pagina": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_1190650.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El nuevo ministro de Migración, Benjamin Dousa, promete revisar el umbral salarial de los permisos de trabajo, que considera alto y ajeno a las diferencias salariales entre regiones.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261215/swedens-migration-minister-the-work-permit-salary-threshold-is-set-high-today"
+            },
+            {
+              "texto": "El Partido del Centro cae a su mínimo en las encuestas desde los años 60, tras perder la mitad de sus votantes desde las elecciones.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261215/swedens-centre-party-is-polling-at-its-lowest-level-since-the-1960s"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Suecia estudia un plan para proteger a los hogares de los picos del precio de la electricidad.",
+              "fuente": "Montel News",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXFQZHZFcDB6V0U5a3FiakJOS2hpNDhIWDMxS0g1OGcwY2tTRVhXc184cHctQlF6MlM5cFM4Nnk4TTBKYjd0T3NkelFsT2ZzUDZqS19Wa2FaOVRfTy02bmh3a3pDRXF1ZmM2OXZHWk4taUpmLVdEcFRjTHNYS3FvUnVGcnZUNzFSYmhxMkhHV2FQRkNVUGhnSG9BT2ZyUGZLTFNN?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg/1280px-AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Eskilstuna",
+        "pagina": "https://commons.wikimedia.org/wiki/File:AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia asiste por primera vez a una cumbre del G20, y el presidente Nawrocki presenta su participación como reconocimiento a los logros económicos del país.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/15/poland-attends-g20-summit-for-first-time/"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La última transferencia de los fondos europeos de recuperación (KPO) llegará a Polonia antes de que acabe el año, según el primer ministro.",
+              "fuente": "Polskie Radio",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNS1wZmRlRng4clpYUURiaXVsMFg3RDZITUx1YW9mVG1JX3hHZkp6UUllQWtEbUhfY1NtY1FMOXFOYXpHS3FIelB4dy1BUjc0dGZPRUlDSEZVOGdnT1RrTHo5SXZienN5aWdWRFUxOVl3TWtpMlFRSjdmX001Zkc2blNBeHl6cGVvOG5TSnRtaHJac2VrbHlGRk1VYnJIVmRKcFFJODRpMmxVSHJpazNFcFlVOTd6emp0UHJzUjZMbTcyd01EeS0wOUxSNA?oc=5"
+            },
+            {
+              "texto": "Las siderúrgicas polacas recortan producción por el coste de la electricidad, que penaliza sobre todo a quienes ya se han electrificado.",
+              "fuente": "Rzeczpospolita",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2NlUENNaTNmVDhwTHpjMjkwdHZxaEZyMXA4X2REYW51VDVYT2tvX2dsNDZJUGVRcmF6SzJ6bDNDWUlWdVhzbEgxYmhfeGFBTnc2QmxMZFJWVVhYWXNreU9xRUdPYzdnXzcxcDNDQ0xkV3I3SnlITjBuU2JtY3BWbFItc19BX0pBbC0wQXVncGc1MlVsREYxenhqNTI0UHBhT3hyRm5KN3B0bENyREVZTHpRemQ5cVhSc2pLWm9zaEtwbG1LT0ZKbm9QVWpIZw?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "PNE vende a PGE el proyecto eólico de Slawno, de 27,5 MW, en Polonia.",
+              "fuente": "Renewables Now",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOblFDZjNuRWw5aWVFdnVMVWV1M0xBdnZ2d1pZanJTZGVvMThYVkFZZnVaSDUtMGNrWHo3em1lTEdGWXc4eHRoczZweVBtRUVMZUtsazRtX2hReU1uTmE1bnR5RGVPTFYyc2hHOXJqNUxXbktOdURtekJDNmJJMjZVOWVHWHhMZ0kyOHlXeXZoeXFvM3EyeWthRkJB?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Panorama_of_Malbork_Castle%2C_part_4.jpg/1280px-Panorama_of_Malbork_Castle%2C_part_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Malbork Castle",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_of_Malbork_Castle,_part_4.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El canciller alemán Merz califica de \"fracaso total\" la intervención de Putin por vídeo en el G20, que terminó con una llamada general a Moscú para negociar la paz.",
+              "fuente": "Politico Europe",
+              "url": "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            },
+            {
+              "texto": "Ucrania y Rusia han intercambiado 500 prisioneros cada una, primera fase de un acuerdo más amplio, y Trump dice que Zelenski y Putin deberían reunirse.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Bruselas propone prohibir que un algoritmo decida despidos y garantizar el derecho a la desconexión laboral en toda la UE.",
+              "fuente": "Europa Press",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaDhOd1czOXYtN0YzTURWRUpIRElobEtrODdjaFFOVmNtZTU4bWQ2ZkdYZHBQamxsX3I4aVJ0MFJtUmFMb1NqVnZLX2tMZ1JOMjFiVjBtSWNPYzhyUWFEZWtpT19pYWUzeDI0MlF1NURfN3RpVWtuR183Q09UaGV0Z1dJYm5jdHFCaEVxVkR4TmZWbjBFdC1pWFBaOUYweFdBcWM5cnpXMGdoUTNsQnJwSXp6ZFNfZnNESWJVbUQ3SHFwQ0pBNjlrMFlOdXZ5UjYxMnhHTHBGS3NsZlBwakg4cGU2UUFHWjRzbVJnZUtmc3BJUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "El Parlamento Europeo respalda suavizar de forma condicionada la prohibición de los motores de combustión, con lo que fija su posición negociadora sobre el paquete del automóvil.",
+              "fuente": "Politico Europe",
+              "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            },
+            {
+              "texto": "La Comisión Europea plantea una tasa de basura individual por hogar según el peso y el volumen reales de residuos.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/fiscal/2026/12/15/bruselas-plantea-tasa-individual-basura-peso-volumen-residuos.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Amsterdam_Canals_-_July_2006.jpg/1280px-Amsterdam_Canals_-_July_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Amsterdam canals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canals_-_July_2006.jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El agente de la Patrulla Fronteriza Jesus Ochoa afronta dos cargos de asesinato por la muerte del enfermero Alex Pretti, ciudadano estadounidense cuyo caso provocó protestas en todo el país.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "El Tribunal Supremo deja en pie las leyes de Luisiana y Texas que obligan a exhibir los Diez Mandamientos en las escuelas.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Trump aprovechó el G20 para cerrar nuevos pactos arancelarios y negocia con Xi ampliar la tregua comercial entre EE. UU. y China.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/15/g20-pacta-responder-riesgos-laborales-ciberseguridad-ia.html"
+            },
+            {
+              "texto": "Los agricultores piden al Congreso aprobar esta semana una ley agraria de cinco años, aunque algunos creen que el acuerdo bipartidista no garantiza la viabilidad a largo plazo.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Manhattan_from_Weehawken%2C_NJ.jpg/1280px-Manhattan_from_Weehawken%2C_NJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Manhattan skyline",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: Wall Street cerró mixta, con Oracle al alza tras sus previsiones y la rentabilidad del bono a 10 años cediendo, mientras la caída de Nvidia y las dudas sobre la IA siguen lastrando al sector tecnológico.",
+      "fuente": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5"
+    },
+    {
+      "texto": "Emergentes: Prabowo cifró en 82.000 millones de dólares la salida de capitales de estos mercados, con Indonesia y Brasil en fuga de capital mientras Corea del Sur sube impulsada por el entusiasmo de la IA.",
+      "fuente": "Jakarta Globe",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0F1amVzd1B5QnJkcEROSGFYWjZsTUlmSVdPVFhVdmVRYUVhSkt2dmtxRFdLMTZVODY3RTBsN3I0TC0ydHA3NXJNcWtsQ1RYTkIxSzVpVk1BQWwycE9wYTI2dFVLSEI2N3luTVpFX2J4X0V0R2x5NVJPdmhnaHZVM0ttMnZaWVlQTEFOLWVqSG9HOG01VGs2NktJaS03aVE?oc=5"
+    },
+    {
+      "texto": "BCE: el consejo se reúne este jueves 17 con subida del 2,50% al 2,75% esperada, aunque Natixis ve imposible otra alza en marzo y ninguna en todo 2027; la hipoteca variable ya cuesta 88 euros más al mes.",
+      "fuente": "Cinco Días",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMnhSU2dOVHZITFBFcDB6V0U5a3FiakJOS2hpNDhIWDMxS0g1OGcwY2tTRVhXc184cHctQlF6MlM5cFM4Nnk4TTBKYjd0T3NkelFsT2ZzUDZqS19Wa2FaOVRfTy02bmh3a3pDRXF1ZmM2OXZHWk4taUpmLVdEcFRjTHNYS3FvUnVGcnZUNzFSYmhxMkhHV2FQRkNVUGhnSG9BT2ZyUGZLTFNN?oc=5"
+    },
+    {
+      "texto": "Riksbank: hoy se espera que mantenga el tipo oficial sin cambios en el 2 %.",
+      "fuente": "Sveriges Radio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTJBQW5LQVlUcEpMV3lVNHdOTlZvWE9HLVVXeXZfQkhjVGV1OEE2cnpUY2Z6ME1LVlBZYnNtODlUZlY4M2JBeDA5eXNSU2haN1VxTVRYYXFOUWxWWDhKZDJVRWVPd1RnVU5ac2h2VzhOUUZnWWFvUTRCUmtZRV84aTRfRTJBS2ZBRE1udUdGWjBfNGZDWDhTTE9iYw?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el precio previsto para este miércoles es de 1,66 coronas en el sur del país, con el reactor Ringhals 4 funcionando a media potencia.",
+      "fuente": "Finanstid",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jbUl5WE1LSm5jZ1VlT3YzTGJDa29CYlVZWU1DMHlHZzYwT3FNT084eHZTcHB4cW4zS2dDTDJWc0R6YmE3bmZlUDBERDcwZ2VqTElkVm1aMHcwMV80dmxadUxuWXBEemVIY3RIWTV3?oc=5"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Un programa de la Universidad de Queensland ha logrado que los koalas vuelvan a prosperar en una reserva natural de Brisbane con solo darles un hábitat seguro y algunos machos.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+      "imagen": ""
+    },
+    {
+      "texto": "A solo tres años de un proyecto escocés de rewilding de 100 años, ha reaparecido una planta rara que llevaba desaparecida desde los años 80.",
+      "fuente": "Upworthy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTUyaXg1ZE1TQUdnWlBuZ3NXa3hCR29VcVloOW1LazJROHdCZ2xId3g5M1dSTFNRbUE4a3ZEbFh3T1dfMkQyNkVGTzh5UndPc292NHlnX2ZOTXU3X25kbjdTTk9OM2l2b0g1QlJZdjlUcXJ4S2Fzc0FQZ2ZpTjctTlBWRFBpS0RqR0h5dGpuZldtWDloRE1hUlNvMnd1eGRRUHR0U25jWTk4OThBaE5Idy1GbUxibXJSXzNGdE9iQQ?oc=5",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos han descifrado la receta biológica del taxol, un fármaco contra el cáncer, y han logrado que plantas de tabaco lo fabriquen, lo que podría abaratar y ampliar el acceso al tratamiento.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Unos terrenos sobre la bahía de Hanalei, en Hawái, antes destinados a un resort de 86 unidades, son ahora una reserva permanente que protegerá un estanque de peces centenario y aves acuáticas en peligro.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Hoy, miércoles 16 dic",
+      "texto": "Decisión de tipos del Riksbank, con el tipo oficial esperado sin cambios en el 2 %."
+    },
+    {
+      "fecha": "Hoy, miércoles 16 dic",
+      "texto": "Se constituye el Pleno surgido del 29-N, y la capilla ardiente de Pasqual Maragall está abierta al público de 9 a 21 h."
+    },
+    {
+      "fecha": "Esta semana",
+      "texto": "Reuniones del Banco de Inglaterra y del Banco de Japón."
+    },
+    {
+      "fecha": "Esta semana",
+      "texto": "Francia debería adoptar su presupuesto de 2027 salvo que prospere una moción de censura."
+    },
+    {
+      "fecha": "Esta semana",
+      "texto": "Los agricultores de EE. UU. piden al Congreso aprobar la ley agraria de cinco años antes de que acabe la semana."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Reunión del BCE, con subida de tipos del 2,50% al 2,75% esperada por los analistas."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Adif reabre la alta velocidad Madrid-Sevilla, con un 60% del servicio inicial."
+    },
+    {
+      "fecha": "Jueves 17 dic",
+      "texto": "Último día de los actos de homenaje y luto oficial en Cataluña por Pasqual Maragall."
+    },
+    {
+      "fecha": "Viernes 18 dic",
+      "texto": "Aina Calvo, número dos de Interior, declara como imputada en la Audiencia Nacional por la entrada masiva en Ceuta."
+    },
+    {
+      "fecha": "Lunes 21 dic",
+      "texto": "Último Consejo de Ministros de Sánchez en funciones, donde se estudia renovar las ayudas por la guerra de Irán."
+    }
+  ],
+  "generado": "2026-12-16T00:43+01:00"
+}
