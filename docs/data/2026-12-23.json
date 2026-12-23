@@ -1,0 +1,274 @@
+{
+  "fecha": "2026-12-23",
+  "titulo": "Miércoles 23 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Y el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo",
+    "referencia": "Lucas 2:10"
+  },
+  "tema_del_dia": {
+    "titulo": "Arranca la XVI legislatura con Cayetana Álvarez de Toledo al frente del Congreso",
+    "texto": "Las nuevas Cortes se han constituido con el acuerdo de PP y Vox: Cayetana Álvarez de Toledo preside el Congreso y Pedro Rollán repetirá en el Senado, con Vox presente en ambas Mesas. Feijóo ha dicho a sus diputados que la investidura será la semana del 11 de enero, mientras Abascal no aclara si Vox entrará en el Gobierno. El Rey recibe hoy a la presidenta del Congreso para iniciar la ronda de consultas.",
+    "fuente": "El País",
+    "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Las Cortes arrancan la XVI legislatura con Cayetana Álvarez de Toledo como presidenta del Congreso, con votos de PP y Vox, y Pedro Rollán reelegido en el Senado.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "texto": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero y critica la falta de información del Gobierno saliente en el traspaso de poderes.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El INE confirma que el PIB creció un 0,7% en el tercer trimestre, una décima más de lo estimado, con apoyo del consumo y las exportaciones.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html"
+            },
+            {
+              "texto": "Entre enero y octubre las exportaciones españolas marcan récord (337.206 millones, +3,8%), pero el déficit comercial se dispara un 34,6% hasta 61.665 millones, con China ya por delante de Alemania como primer proveedor.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/china-consolida-sorpasso-alemania-primer-proveedor-espana-agrava-deficit-comercial.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg/1280px-View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Puente Nuevo Ronda",
+        "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El Gobierno sueco congela 4.400 millones de coronas de financiación básica de ayuda exterior para 2027, según Svenska Dagbladet.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261223/sweden-freezes-4-4-billion-kronor-in-foreign-aid-payments-for-2027"
+            },
+            {
+              "texto": "La nueva ministra de Asuntos Rurales, Hanna Mattsson Wagenius (Centerpartiet), está en entredicho por antiguos mensajes de su blog sobre incesto y edad de consentimiento, que ella dice rechazar.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261223/centre-party-minister-disgusted-by-own-past-blog-posts-on-incest-and-age-of-consent"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Las quiebras de concesionarios de coches aumentan en Suecia este año, con márgenes muy ajustados en buena parte del sector.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/lokalt/sormland/tufft-for-bilhandlarna-konkurserna-okar"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Stockholm_Sch%C3%A4rengarten.jpg/1280px-Stockholm_Sch%C3%A4rengarten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Stockholm archipelago",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_Sch%C3%A4rengarten.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El presidente Karol Nawrocki veta la ley del Gobierno para reforzar la aplicación de sanciones, sobre todo a Rusia, alegando que va más allá de las sanciones vigentes y amenaza la libertad de expresión.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Panorama_of_Malbork_Castle%2C_part_4.jpg/1280px-Panorama_of_Malbork_Castle%2C_part_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Malbork Castle",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Panorama_of_Malbork_Castle,_part_4.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "La Comisión Von der Leyen estudia limitar el derecho de asilo en caso de \"llegadas masivas\".",
+              "fuente": "Artículo 14",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM1hxbnRpX2NMbnE2V0R2cTBGRng0NjBJeXEyYUxzZFE2dkJsNW9zVk02RkxiNGlFSjBRSnVVX1B6dW5WQjNRY21faTNoaW9OdEI0RThOTURwbndCaGhVa0hDcXFFTUVFbUJOdVNIeFBFRlpDdUNKbmxnWkdkMnFQbDd4dHp0TXVVSnJXcDczaFMzNV9MemtuRGxfS3lnWmNGQnljMk5JTEdBeTRjNXcxVnAtZ1FpSlhoazJCVF9UOG82NFRyRGlBWnc1bWNiZU4tMGpaWEI0M05RbUdKRzFHdmdkZw?oc=5"
+            },
+            {
+              "texto": "La UE rechaza las nuevas reglas de EE. UU. sobre exportación de chips y defiende su autonomía, mientras China avisa de contramedidas.",
+              "fuente": "MUNDIARIO",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcjFrZ3ZjdGFwUGhoZlliallOelF1czdIRWtpd0kyVnNzc0hmQkV3Q2UzWUJFbHp6QWNQNHlXR1p6eG5rdW0xRnVtZm92UzVhQlZqdy0zT1lDNGVTdGN4MXlWR0s0NEJCenJoaTcxYnRidzk1WHlHVEZOaFRUdXdvcDl1bFFnSGJ3V2NBSHVlY2xNdmgwS2JsYmVwem45V21pY1ptWkpZejZRSWk5dlRhZWdObGNvdHdwU1BkTWlWTXgxcDF1bW5SNUVYcm91di0tOHJYdEUteWoyazFvZ2fSAeMBQVVfeXFMTUxJSmtMbWc4TnNjUnlJOVMwOWU5WXNtSjYxRGliLXdZZnE5eGFxNWZnWnNfUmhERWdUM3h0emFmcTdvUk1UVDhUN2hwd2dKMUY5cnV4SUk4ejRkbnZlVWdnM3VIVTlvZHVZV1F2RUxwaXlsV0NNdFpxaFdkNDRWSHZtZUxodXI0cmlOMG9ONlVFeTFfSk4zUm96d0R0VGFrYmpHOExSbG5ZcnFySTR1WUxSRmtncWQya0x2eHp3TnVvU3NpLTBrRElqLTNUTklRODJGcU10TllUVkd5aWJPSWpPNm8?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Bruselas abona a España 21.322 millones del séptimo y último pago de los fondos Next Generation, aunque retiene otros 1.555 millones.",
+              "fuente": "El Conciso",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZExrSzNLSGE0Y20tTjF0U1JTd1ppNERtVDVNNDNRWmpFUUZSZXo0Q05wYmRZQ3BGcjhOa0dmN0tGQzhsbFp1cVhLZWhJbzA5b3pSSUE3QkxDRkpmYTVXTUZtVy1QSUdybWJUNEpHalJrQXRuV3A5R1BaU3VJcDVPVlFjQUltV2x0SXhzb29SUVZRbmJqY1MwcS0zdzVOdWlLMWljddIBqgFBVV95cUxQVHZpZ2xDd29Na19wN2oweEJ0WFctMllZUWlyM0FQYjFGdlhWOWNITHplVjRPejZPMmMxb3BOdE9FWS1lSEtPaVRGWURsOEM2aDZxVXZ0ejZpSEs0TURHdEJVRHF5Q3ZGbElKSEloNGRHUkRmR2JvVXk5U2FMRTdpU0hZRHpWblJJTE4zQzFEcUpjTkdIMmM2SHloM1BYRmxlM2sxOXZ3V3d3dw?oc=5"
+            },
+            {
+              "texto": "La UE desembolsa otros 10.000 millones de euros a Ucrania.",
+              "fuente": "La Tribuna de Ciudad Real",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQk4wcDMtMEo0Z1YtWWVMdjVyVnlPbFpTU3dFek1Rc0dBaUQ0UVRMN191RFoydUNDSXo5d1JRMXQ4ZkJpRkdwVHhIZVpXd0FjbkYwRFNsV0FpcUdjRVVxWW9SbklIN1ZNTU1vaUxabGlqaW1uM0hWa1BVQTBvVnRTZUdPb1Nqbm54eDE5X2pwTGtRMmpSTlZ6Q1dZUHhKVE83U2xfRnRLMFgwSE01NXFIN1FHaHpBVXNBRnVpeU9RUzV1cGlLLTN5SzNIYmV4Z3lEZHh0MExMT0Nyem5uUnc?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Bruselas prepara un plan contra las olas de calor tras un verano con más de 35.000 muertes adicionales en Europa.",
+              "fuente": "Haro Digital",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMUd4XzdsTWRWaE5fUE1xb0Z1TklsaVBEQ2Nzd0JMem9naGRLVVZxWnNCZlRkV05KSnFZcERtVVVRR0JvTzI5TWd4T2RBX21EeFYyX3NsTGRxNmZOeVJOaFFfbTVBQlJ3S2U4cEVNa3M3V2Jha3Y0M0tQZS1oejluOUZUdDZpcktXZm5yd2c5Wk5CZWhzb2w3cWpfQk9wdlJOTEdvd24xRnRtcVdyRFQ4ek9TdVJRMHlDN0xTMWpIelV3X2twckE3bGF4Z2tKNWdPUGdvNmdLenZDQmFIY2ZMUkR1ejlodw?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Alfama%2C_Lisbon_%28DSC03367%29.jpg/1280px-Alfama%2C_Lisbon_%28DSC03367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Lisbon Alfama",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03367).jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump dice que no hay un plan inmediato de ofensiva conjunta con Israel contra Irán tras reunirse en Mar-a-Lago con el nuevo primer ministro israelí, Gadi Eisenkot.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "Trump confirma la venta por 25 millones de dólares de la sede de la Cruz Roja, cerca de la Casa Blanca, a la fundación de su biblioteca, algo que los demócratas prometen bloquear.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Trump analiza si firmará los controles a la exportación de chips de IA a China que el Congreso aprobó por unanimidad, y Pekín advierte de contramedidas.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/trump-analiza-firmara-controles-exportacion-chips-avalados-congreso.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg/1280px-John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Monument Valley",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las bolsas mundiales suben antes de los datos de inflación de EE. UU., aunque persisten las dudas sobre la inversión en IA.",
+      "fuente": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm5nMHBpQkh4MFFVeUNjUXNTbHVvbDZsLV96bDdvQ2RPSnM5OXg1Y3ppWEhGSFV3UkdHTEVCN2w0bHJ4WFJ0RHJoZl9hZmxaR0dNbVZCNFRjaVpmbWQxWjlxbE0yQjFBdTJENklvUFkyTERGTWx2SWVtTXlrU28xZDNBY3hoQ2hYV2FLR295M05PQVB2RzJIN2J6WUUwUVVHa09v?oc=5"
+    },
+    {
+      "texto": "Emergentes: la bolsa de Taiwán cae un 3% por el temor a los controles de chips de EE. UU., lo que lastra a Asia emergente.",
+      "fuente": "The Edge Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qWVBkQnoxbU5WNVBHdGN2NWltSXpueDVsakpMV21rbVdFNUVzanNfeFpsNzJPd3Q3YWtoVHlGOXN6MVZYVE9EWXVXSktrVE5i?oc=5"
+    },
+    {
+      "texto": "BCE: tras la subida de tipos, que entra en vigor hoy según la agenda previa, la firma de hipotecas en España cae un 20% en octubre y el mercado inmobiliario se frena.",
+      "fuente": "Líder Actual",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjNza1lIWFVCdGZmZGN0YWtGOTBNUE56cjJzejRHUVotWFhuNUE1dUlmbDkzSXFRQ1VEWUVxM01nUlV2a0M5Y3BpM25xRE1Gd0pOdlRPbnctZ1JkaHFlZ2VTTnMwNTMzWDN1MHlqcVpVOWcwWmtzOEVkeExfS1l4bzE0TDRJcFdSNG9EMVBBeUN4b1lzeFVPeHEtOE9jTlk?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: Vattenfall ve perspectivas más favorables para el precio de la electricidad, y varios medios suecos anuncian bajadas.",
+      "fuente": "Affärsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQUc3djZvN1haYnNCZU03QWU3SkpGY0UwUTJjYnIyODBnNjVIV29yWUtLdG5EQ05qT283bDRjQ2FSTFUxTElPWnpEcGVNVXpsbGtqa3Fma19FR05IMXJoeW9QUzNNNnFaRjR1Q29YRnc1R0w1Mm1teTZFeGdZS2JaWmE2Zw?oc=5"
+    },
+    {
+      "texto": "Mudanza a Suecia: desde el 1 de enero se recortan las ayudas a familias con más de tres hijos y se exigen cinco años de residencia para las prestaciones por hijos y vivienda.",
+      "fuente": "The Local Sweden",
+      "url": "https://www.thelocal.se/20261222/listed-the-main-new-laws-coming-into-force-in-sweden-at-the-start-of-2027"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Bosques antiguos de Mozambique engullidos por el mar se han convertido en «arrecifes de turba» con una biodiversidad similar a la de los corales.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos han hallado los nutrientes que faltaban a las abejas y que multiplican hasta por 15 las crías de sus colonias; un pienso relacionado casi redujo a la mitad las pérdidas invernales.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Un ordenador vivo que usa bacterias en multiplicación explora a la vez muchas posibilidades matemáticas y gana potencia a medida que crece.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Un barbero de São Paulo fabrica pelucas a medida que han devuelto la confianza a más de 200 niños con quemaduras o alopecia.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Miércoles 23 dic",
+      "texto": "El Rey recibe a la presidenta del Congreso, que anunciará el calendario de la ronda de consultas con los grupos parlamentarios."
+    },
+    {
+      "fecha": "Miércoles 23 dic",
+      "texto": "Entra en vigor la subida de tipos del BCE al 2,75%."
+    },
+    {
+      "fecha": "Miércoles 23 dic",
+      "texto": "Día previsto como el más caro de la luz en la zona SE3 de Suecia, la de Eskilstuna."
+    },
+    {
+      "fecha": "Jueves 24 dic",
+      "texto": "La Bolsa de Estocolmo cierra por Nochebuena (julafton)."
+    }
+  ],
+  "generado": "2026-12-23T11:31+01:00"
+}
