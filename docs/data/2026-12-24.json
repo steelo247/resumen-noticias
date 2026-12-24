@@ -1,0 +1,302 @@
+{
+  "fecha": "2026-12-24",
+  "titulo": "Jueves 24 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Que os es nacido hoy, en la ciudad de David, un Salvador, que es Cristo el Señor.",
+    "referencia": "Lucas 2:11"
+  },
+  "tema_del_dia": {
+    "titulo": "PP y Vox abren su primer frente en el Congreso: las lenguas cooficiales",
+    "texto": "Tras la sesión constitutiva de las Cortes, PP y Vox, con mayoría en la Mesa, plantean restringir el uso del catalán, gallego y euskera en el Congreso, y el PSOE estudia acudir al Tribunal Constitucional si se aprueba. Mientras tanto, Felipe VI ha citado a los partidos el 28 y 29 de diciembre para sondear apoyos a la investidura de Feijóo, que este sitúa en la semana del 11 de enero.",
+    "fuente": "El País",
+    "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Felipe VI recibirá a los grupos políticos el 28 y 29 de diciembre en las consultas de las que saldrá el candidato a la investidura, con Feijóo como aspirante.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+            },
+            {
+              "texto": "El PSOE estudiará recurrir al Tribunal Constitucional si la mayoría de PP y Vox prohíbe el uso de las lenguas cooficiales en el Congreso.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La recaudación fiscal creció un 8,7% hasta noviembre y superó los 257.000 millones de euros.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html"
+            },
+            {
+              "texto": "En 2027 la base máxima de cotización sube un 4,7% hasta 64.090 euros y los sueldos altos pagarán más de 1.100 euros extra entre equidad intergeneracional (1%) y cuota de solidaridad.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/24/hachazo-sueldos-altos-1-100-euros-extra-cotizaciones-pagar-pensiones.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Cinco meses después del que se describe como el peor incendio de la historia de España, una treintena de municipios de Ávila, Madrid y Toledo siguen afectados en agua, turismo y ganadería.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/papel/historias/2026/12/23/6b253c6ffdddff8a038b459e.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg/1280px-View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Puente Nuevo Ronda",
+        "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El Gobierno sueco congela 4.400 millones de coronas de financiación básica de ayuda exterior para 2027, según Svenska Dagbladet.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261223/sweden-freezes-4-4-billion-kronor-in-foreign-aid-payments-for-2027"
+            },
+            {
+              "texto": "La nueva ministra de Asuntos Rurales, Hanna Mattsson Wagenius (Centro), está bajo presión por opiniones sobre incesto y edad de consentimiento que publicó en su blog hace años y de las que dice sentir rechazo.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261223/centre-party-minister-disgusted-by-own-past-blog-posts-on-incest-and-age-of-consent"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El precio de la luz en Nochebuena ronda los 85 öre en Estocolmo, con una hora especialmente barata para cocinar la cena.",
+              "fuente": "Finanstid",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JckJWQmE5R1pTaHR6cC1qenktRDFGaDVmWTlTYlNZdzRva1JfYl9CSlRVN1B3YU8zeEdGUjBDU3JKTzZyXzJnbzBZZzhNcnBmQXppZGV3?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Port_Cranes_in_Gothenburg_Harbour.jpg/1280px-Port_Cranes_in_Gothenburg_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Gothenburg harbour",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Port_Cranes_in_Gothenburg_Harbour.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia podría entregar dos cazas MiG-29 a Ucrania a principios de 2027.",
+              "fuente": "TVP World",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEdkWXRQR0M3N21NVElSXzVVSWl6Y3R5azNlUDZCeFo5d3JBM3g2QXBQUnJRWTd0V0x2Z3VfcXlIQjJmQU1DZUs2X01qTG02b1ozTlZXYjBwMU1hVlphREhsYWhORGFjRGpCMDJTQkxocXRXS3BoNjdvRXJBZEhpQmJaODRxT3pEZlllbGxpT3R4dExaSlE?oc=5"
+            },
+            {
+              "texto": "Polonia prepara su 51.º paquete de ayuda militar a Ucrania, según su embajador.",
+              "fuente": "Ukrinform",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0tVdTUxaVBONEZQUXZKd0stNTRsVFllMGdXQWRjUHNLWlE4ci1DWnJtdFl1OFRMSWZfU1JNOG9oZVhoV3ctek85YXlFaEFmcEROVjVHVWNMRDBmaW9uZkprX1VFYVlsQ29ZaXlMN1RyM1lob1lGbUR0Mklnd3FEVXVyZWNuWVBsa19NUFQ2bFhhTGo0ckk3RE1OM1hzd2hiSF9UTlZkRzNaS2hnaEZTdWhwTTRqRjR1Q1lDRmhVR0ptWUXSAcgBQVVfeXFMTVNoM1JZMVhGaUhIcDJ0SG9qYmVuR3JCcFRMbVB4SkgtWXlrNUdmWnJWc0JoZk83ZmhsenhoMXRJTHJ1dTI1cTZLT05aRjR3eEZRMVhkYWNLbFNPdzI5NkVSdEQzeDlQZGdqdVBXS1UtUVE2MVY1TkdnQkRyaW4xMlJRSk9ET25ja2RnNDNqc2E3THVpTmZ1d1F5UEJFVFI5QWxGZzZMZ1ZYTGRXOGh2dnVkV1J4MDhiam9LdWVzVVRGMVoxdGFWTWg?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La agencia S&P confirma la calificación crediticia actual de Polonia.",
+              "fuente": "wPolityce",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDZ1eExCMmtIam9PSTJaWGZ4VHlEVE5kdGtLTkU1SmtCeXlCdTZqbE5zYUdKc25qWjNpZFdHSDNYM09LZ016aWhBblFHaWJNcmJSM0NkOUszZHg0ZkNHQUQ0c3Vyb2RNa29sU1ktRzhOZmM3QXZHSkZFTkZJRE9qQy1sd2VEYWtsQ0lqYms5akFBNzEwdlZsRndBbzdMaFk?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "PNE vende un proyecto de parque eólico de 35 MW en Polonia.",
+              "fuente": "Renewables Now",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeThwUFViNzJ6dU9xSUtfb1lUWWMwc21ncEtmTFhTWnRLZ1dESUJ6clVDMVIyc29fQkFZUWFkdlRjczhrWHNjRU9mLURtWGRHUmVwTUV3cnNPY3ctSldyVmx1VVE0aHZ4U3l6Q3BkX0xXUWNMU1NaRWlDaG1HdDBGNHZHMl9DYWxSdG5GdUxNdWw?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fountain_of_Proserpina_in_the_Old_Market_Square_in_Pozna%C5%84%2C_20260621_1303_1841.jpg/1280px-Fountain_of_Proserpina_in_the_Old_Market_Square_in_Pozna%C5%84%2C_20260621_1303_1841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Poznań Old Market Square",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fountain_of_Proserpina_in_the_Old_Market_Square_in_Pozna%C5%84,_20260621_1303_1841.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Bruselas e Israel pactan una hoja de ruta con pasos sobre Gaza y cooperación para reconducir sus relaciones.",
+              "fuente": "Diario de Noticias de Álava",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemd6ckt5bEpCU0dGczk2WlhtUGNrcWhldWFVM1lLUTNWZll1Q05mN3JKaElzRG04NFh5cTB2MkdjWHUtOXpILUxIRHMxTkRsV09TN1UzLWZPa0dnaHljMnc2ZFZIX3c5Y0ZFM0M3ZGRGNUhuR1ZoNUFJcDM2VGNrMDZFUlZWQnVCczd2ak5JTlJDNFhYNzNlQVhIeFpmajFWU1g1aHhR0gGrAUFVX3lxTE1SMjJvVzZZMFdXbzRuOXNXYTktam9xbEU4eE12U2Y3TzVLQ1JweUdlbk1pWlUySmVkcmUtTVlkX21VQms1QzdEbnVpdEduUi1GOXd1NDIzVWxJdl9tQXZpQXhISzMteWFtbklEUF94UkxPVnkwbkZsaGZ3SC1Ra3Z4TkRXU29EbUF5OGwyaG9WOUt4X2JwMzhzWEROYWM0NjRpTVpLcjJzTWRwbw?oc=5"
+            },
+            {
+              "texto": "La ONU nombra a la guyanesa Catherine Pollard secretaria general interina, algo que no ocurría desde 1961, mientras Guterres se despide tras una década.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Bruselas ha pagado 21.300 millones a España en fondos europeos y retiene 1.555.",
+              "fuente": "El Periódico de la Energía",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWXFjU0pnSktVWGx3WUhMVzNhb0tDd0JTanp5NlV3Y2UwN1hsQ0EzX21JQzB5aGo2SUh2TTN2dDdtSFVkVUZza3V5eGxQYkd1WjRvOEtWSVIzT3dDX1YzVC1MNElRTGFjSW9oN19MdG93eUlSUFRaT1ozN0lLd20zS0xFeGU0SUNwbDFUMm9HYWhHM1pYVWlKc0ExODVscllrQmRxdTJpTjhudFpCT1lnZmVMVUVZWFFudnY0ZmNTQlg1N3NJY21tbHlfdGwyTkMtNnlqNWRyTjhPaHRZQUhWdDdRc29qb1V6azhqYg?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hallstatt_-_Zentrum_.JPG/1280px-Hallstatt_-_Zentrum_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Hallstatt",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump dice que no hay un plan inmediato de nueva acción militar en Irán tras reunirse por primera vez con el nuevo primer ministro israelí, Eisenkot.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "EE. UU. y China amplían hasta el 10 de julio la tregua comercial que expiraba este mes, según el Tesoro estadounidense.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html"
+            },
+            {
+              "texto": "El PCE, el indicador de inflación favorito de la Fed, subió al 3,8% interanual en noviembre, con la subyacente en el 3,4%.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kolob_Canyons_part_of_Zion_National_Park.JPG/1280px-Kolob_Canyons_part_of_Zion_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Zion Canyon",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las bolsas mundiales reciben un impulso navideño por la prórroga de seis meses de la tregua comercial EE. UU.-China, con Wall Street apuntando al alza antes de la apertura.",
+      "fuente": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOUNpdGpYbEhwVDRHb2wyOHYwdHlfZXdJMWszcHZMNWpOVDV2TGJCbllCdHpCZVlNSDQtcm10cWZORGdQdXI4bXIwcnQ2cGotLUpRenppMFVGeHJUYUtBcDV4UE5PR3hxeTdZaGU2SFdaNThSdEtGak9WY1F0d2thQ3dNVF84OW16a0pfRThIaXhGZjF0SEt2QXM3Vm9sSmVJUVRrRGR6MUVnYzZ4MFVJRFNvcTkwTVY2UTJBU2Q1YXFDSFRCUFlmUl92SUpTcDd6X2ptUkxyUy16S2pvbGRuUw?oc=5"
+    },
+    {
+      "texto": "Emergentes: las bolsas asiáticas apuntan a subidas por la tregua comercial y el rebote tecnológico.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5"
+    },
+    {
+      "texto": "BCE/euríbor: el euríbor vuelve a su máximo del mes y la revisión de hipotecas de enero será al alza, tras la subida de tipos del BCE.",
+      "fuente": "Rankia",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjJzSHFGLXYtUWlBQWZ1dGFXQzhWNTFnUmVraTJFck9BRlBiOHBBSkJYbUxIWnUyWjVYMEs5alJYRnBwcnYzWFBNRWxrRW1TeHZIUTM3bkUzVGFFNWJ6X0FONUduMWZJWHdxSDhxMGdKM01aXzdPSmdYalVmNTh2ZUs3U19FYUZlaWZr?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: en Nochebuena el kWh ronda los 85 öre en Estocolmo (zona SE3, como Eskilstuna), con una hora especialmente barata.",
+      "fuente": "Finanstid",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JckJWQmE5R1pTaHR6cC1qenktRDFGaDVmWTlTYlNZdzRva1JfYl9CSlRVN1B3YU8zeEdGUjBDU3JKTzZyXzJnbzBZZzhNcnBmQXppZGV3?oc=5"
+    },
+    {
+      "texto": "Madrid: la DGT amplía los plazos de todos sus trámites de vehículos, conductores y multas hasta que se restablezca el servicio tras el ciberataque del lunes.",
+      "fuente": "Europa Press",
+      "url": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Antiguos bosques costeros de Mozambique, hoy sumergidos, se han convertido en «arrecifes de turba» con una biodiversidad marina similar a la de los arrecifes de coral.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos suecos transforman madera común en un material transparente y flexible con una relación resistencia-peso comparable a la del aluminio.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Al aportar los nutrientes de polen que faltaban, colonias de abejas criaron hasta 15 veces más crías, y un pienso relacionado casi redujo a la mitad las pérdidas invernales.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Un viajero alemán recogió durante siete años 1,6 toneladas de plástico y 1,1 millones de colillas en la costa de Portugal.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Jueves 24 dic",
+      "texto": "El Rey pronuncia su mensaje de Navidad, el decimotercero, con un Gobierno en funciones."
+    },
+    {
+      "fecha": "Jueves 24 dic",
+      "texto": "La Bolsa de Estocolmo cierra por Nochebuena (julafton); los mercados europeos operan a medio gas y se publican datos de empleo de EE. UU."
+    },
+    {
+      "fecha": "Viernes 25 dic",
+      "texto": "Expira esta noche la primera de las tres treguas pactadas con Rusia en Ucrania."
+    },
+    {
+      "fecha": "Domingo 27 dic",
+      "texto": "En Suecia se espera que el precio de la luz caiga hasta un 80%."
+    },
+    {
+      "fecha": "Lunes 28 y martes 29 dic",
+      "texto": "Felipe VI recibe a los grupos políticos en la ronda de consultas para la investidura de Feijóo."
+    },
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "En Polonia, los combustibles más baratos se mantienen hasta Nochevieja, sin aclarar qué ocurrirá después."
+    }
+  ],
+  "generado": "2026-12-24T11:36+01:00"
+}
