@@ -1,0 +1,313 @@
+{
+  "fecha": "2026-12-25",
+  "titulo": "Viernes 25 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Y aquel Verbo fué hecho carne, y habitó entre nosotros, (y vimos su gloria, gloria como del unigénito del Padre,) lleno de gracia y de verdad.",
+    "referencia": "Juan 1:14"
+  },
+  "tema_del_dia": {
+    "titulo": "EE. UU. y China prorrogan seis meses su tregua comercial",
+    "texto": "Washington y Pekín han ampliado su tregua arancelaria hasta julio de 2027, lo que dio un respiro a las bolsas y a los emergentes. La prórroga llega con una tensión abierta: Trump ha dicho que firmará la ley que limita las exportaciones de chips avanzados a China, medida que Pekín critica.",
+    "fuente": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Felipe VI pidió en su mensaje de Navidad superar el clima de división en la nueva legislatura y un debate migratorio con \"profundidad y sosiego\"; el PP lo respaldó y ERC, BNG y otras fuerzas de izquierda lo criticaron.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
+            },
+            {
+              "texto": "El Rey recibirá la próxima semana a nueve representantes de partidos antes de proponer candidato a la investidura, y Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las consultas.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El BOE ha publicado los reales decretos-ley que revalorizan las pensiones y prorrogan el impuesto a la banca, convalidados por la Diputación Permanente del Congreso.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/24/boe-publica-reales-decretos-subir-pensiones-prorrogar-impuesto-banca.html"
+            },
+            {
+              "texto": "En 2027 seguirán subiendo alimentos, logística, hipotecas, SMI y telefonía, aunque a menor ritmo, porque se arrastra el shock de los precios energéticos.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Estibaliz Díaz, que preside el grupo que asesora a la UE sobre la pesca de la anguila (en peligro crítico), recuerda que en Navidad el kilo de angulas llega a 1.700 euros.",
+              "fuente": "El País",
+              "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-25/estibaliz-diaz-experta-en-anguilas-no-me-comeria-una-cazuela-de-angulas-hago-caso-a-la-ciencia.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Toledo_Skyline_Panorama%2C_Spain_-_Dec_2006.jpg/1280px-Toledo_Skyline_Panorama%2C_Spain_-_Dec_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Toledo skyline",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Toledo_Skyline_Panorama,_Spain_-_Dec_2006.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Suecia ha encargado nuevas modernizaciones de sus cazas Gripen C/D más antiguos, según UK Defence Journal.",
+              "fuente": "UK Defence Journal",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeGNrTE1LT3JTb201OEFULXJvUzZNcm5DRmwzeHRaX1pDTlVxM19LR1NVT09fWWllOFctZ3c0VFRsVDVTY2pSRnhhTHBBODlwUGFVazY4T2hDeHk2Rkt5bl9ZUE1CaFVaaUJfQUhZOGMwb0xDa1pENGJaY0M1UEVWQTgzY3h2ek9QVzlBcm43UnFuZmQ1?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Un ciberataque ha afectado a los servicios de identidad digital BankID para usuarios que se encuentran fuera de Suecia.",
+              "fuente": "Anadolu Ajansı",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0RRVlFFVFctdU9FeUF3YWphOVJ0TDVCTXhuTGh4RDIwQnZXbkx0c2N2Zi1TWjhhc1pONURzRkZseGt6UUlWRUI4RVFoamFsZkxFcEExZkZleC1jUklndUxkSjBrN3gtd2MzVVFvcmNRa1pRb2dEQVh0ejBnaURxM0FuZEJ3SkhmNlhad2Q0ZG5Rak1pczhqODR6d21Cd0ZmNDd3?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Un investigador de la Universidad de Umeå pide moderar el uso de IA y el scroll de vídeo: un minuto de TikTok equivale a recorrer 50 metros en coche eléctrico y los centros de datos presionan el precio de la luz.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskaren-vill-ge-folk-ai-skam-ger-mindre-miljopaverkan"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Port_Cranes_in_Gothenburg_Harbour.jpg/1280px-Port_Cranes_in_Gothenburg_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Gothenburg harbour",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Port_Cranes_in_Gothenburg_Harbour.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia transferirá dos cazas MiG-29 a Ucrania a principios del nuevo año, según el embajador ucraniano.",
+              "fuente": "EUalive",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2NwRC1HRlZQYW5WRWdPZDBPVlNDbDcyNFQ2ZkRSNU94Y3hkWWhMRzRDUThHa3lFWk5wbW5yNy13dG9sNk1GV19tNzJ2bXJCdnZnQy1JeHFUVWtJRy1tdG1xQkVnTDAtU180UXZaLW1rb2ZfanJRVHlVNzctaVNZYlllLXZRWjQtZ0RiYVFTQWw2MGFqZndV?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Polonia ha firmado un contrato de 2.200 millones de dólares para 46 radares antiaéreos Sajna.",
+              "fuente": "Defensemirror.com",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZHVSRWpzbmk1VnRNa1R6UkxoUGZvYllmVDdrTWxfLVJ5WFlrcDNBeFZMSTlfUDVrcjZvVURYanRuQnhFMjVQa0JVQnJqUEpYTWlpZnhxSURZZjhBN2FzNk1fclFROUFGUkhKc1lwWThVcGFlQ2p4Rm9Ed2c0d0RXQnpSY043WmVOVHo1bi0xeUJXUno0QTZxMUtXaFc?oc=5"
+            },
+            {
+              "texto": "El Gobierno ha transferido otros miles de millones de zlotys para la central nuclear de Pomerania, según Prawy.pl.",
+              "fuente": "Prawy.pl",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RUzRtQ1RpU3l5bE9RSkZ4TXhhbjhRdlE0UnJlc3VORlZFWFNSNm9yNWZ5WVlrN1A3elhRek9ObVFMRXQzTHdkZS1CN2d4cXMta1B6STVrenRxdkk0ejFxeU5qMFVkUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "PNE ha vendido el proyecto eólico de Zawidz, de 35 MW, en Polonia.",
+              "fuente": "energynews.pro",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OZlZHVkpYN0hJbDRPWWt5MmdWNXF3X2YzUWFGbnUyV2NPZUxBMmxjZTZOUDBhSFBvdHRnaFBZVDQzVHFtbDZXbnVNSlBkMThkdjRjZWFwcTJLdVVJMlFlbDVpWHNsWU1JUUxFWnV1V1BXLV9pUW5Z?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg/1280px-Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Warsaw Old Town",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square.,_2026,_Warsaw,_Poland.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Zelenski recibió en Bruselas 2.900 millones de euros y el respaldo de la UE para avanzar en la adhesión de Ucrania.",
+              "fuente": "Canal ViaX",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWljRldLVHVLdE5IdlY2TG5pUEI0VG1LeTdQN2ttUGN2OW1qTk5LLW95RXQ3TnJrZV9PcmhRbThIUGNjM0JTLS1uWUZhTkl1NDNJVU1KY0tlaDFQT1RFaVBVWUlieHc5bVNOcTI2bTJDNWVkZEEwb0xGbHBiTDU2U2xTbHpxTlZBZUtEZURzcUJ6OWVPQTVzdHlCelc1UTJTeVc1dmtZOGRoVnRBMzJ0OGhuMFYtWlV0d0RYc3JiZHhCcE9JcWd3cmdUZWI2X0p1Zzh5azg4WGp6aUJmdFg1M192Tjg?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Productores europeos de alimentos critican una nueva ley de EE. UU. que permitiría a agricultores estadounidenses exportar productos con nombres como parmesano, camembert o prosciutto.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261225/european-food-producers-outraged-at-us-law-allowing-american-camembert"
+            },
+            {
+              "texto": "Bruselas plantea prohibir que un algoritmo decida los despidos y reconocer el derecho a la desconexión digital.",
+              "fuente": "65 y más",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVU41Y1JTTnpRTWd4RTVMREhsQlVtaWdwSGI3Q2k1dVVOZWd3c1hMTmNpM1Bsb1g0NnhMUHRlMUk4TFA1TkFXaDk1bWZ0Q1NvclVOYWg5SU4wVl9QVHI3X3VQWG1nejcwZUplbFR2SWpEYWU3VUhSX1IxeHZDblFPX2R6WXZfVVN6M0JhMTZ2X2I3RWFZcW1nRllBZktyV2puekVVeFJ6N1ctb2ZucU43b2xDWk1uMldVMGFMZjNKdmM2VTl2a1N2NE5Mc0JickZXT2dZ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hallstatt_-_Zentrum_.JPG/1280px-Hallstatt_-_Zentrum_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Hallstatt",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump ha dicho que no vetará y firmará la ley de controles a la exportación de chips avanzados, pese a sus reservas.",
+              "fuente": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+            },
+            {
+              "texto": "Trump afirma que el secretario de Estado, Marco Rubio, conversa con Cuba y avisa de que no tolerará \"ni una pequeña amenaza\" contra EE. UU.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/internacional/noticia-trump-afirma-rubio-conversa-cuba-advierte-no-tolerara-pequena-amenaza-contra-eeuu-20261225025054.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Washington y Pekín prorrogan seis meses su tregua comercial, mientras Trump valora endurecer las restricciones a los chips, algo que Pekín critica.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Un fuerte temporal invernal dejó el jueves más de 7.400 vuelos retrasados y 749 cancelados en EE. UU., y se mantienen avisos de nieve, lluvia e inundaciones en los Grandes Lagos y el este.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg/1280px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Yellowstone Grand Prismatic",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Grand_Prismatic_Spring_--_2022_--_2514.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las bolsas mundiales subieron con la prórroga de la tregua EE. UU.–China, el dólar cedió y el Dow recuperó los 50.000 puntos; hoy Wall Street y la Bolsa española están cerradas.",
+      "fuente": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
+    },
+    {
+      "texto": "Emergentes: sus acciones y divisas subieron tras prorrogarse la tregua comercial EE. UU.–China, que reduce el riesgo arancelario para estos mercados.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5"
+    },
+    {
+      "texto": "Euríbor: 2026 acumula una media anual del 2,860 % y el índice de hoy apenas se mueve, lo que mantiene estables las cuotas de hipotecas variables.",
+      "fuente": "Euribor.com.es",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IYzJCQzY3cFZFU05oRW5OSzNTdXo1dDlNZzVwZGdxSTZRNndaMG1TaDk5dmpzdjB6XzVsbU5nbzcwNllEelFqSk9EbU9BazhLTWtoNg?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el precio de la electricidad se desploma en el norte y sube en el sur, una diferencia por zonas que conviene mirar al elegir vivienda en Eskilstuna.",
+      "fuente": "Oskarshamns-Nytt",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGg4OEJPN2l1N1ZLN3d4TTEwSVhsYTZlZ0cyNU5aOU4taEozYmZsd2pBeENIay1neFlrZl82V011WGl5N1UyV3ZlV2p4S2IwSnhGcXoxaEZyN1ZRSmpxXy1RTXA2QTd5Z3FEZlVFS2EwVTU1Y1oxdHVydnBaNXZHVGtZbGdCMkMtc0RRODk3MGd5a05uS0Zj?oc=5"
+    },
+    {
+      "texto": "Mudanza a Suecia: un ciberataque ha interrumpido BankID para usuarios fuera del país, una herramienta clave para trámites y banca allí.",
+      "fuente": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0RRVlFFVFctdU9FeUF3YWphOVJ0TDVCTXhuTGh4RDIwQnZXbkx0c2N2Zi1TWjhhc1pONURzRkZseGt6UUlWRUI4RVFoamFsZkxFcEExZkZleC1jUklndUxkSjBrN3gtd2MzVVFvcmNRa1pRb2dEQVh0ejBnaURxM0FuZEJ3SkhmNlhad2Q0ZG5Rak1pczhqODR6d21Cd0ZmNDd3?oc=5"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Las nutrias euroasiáticas han vuelto al río Han, en Seúl, tras tres décadas de ausencia, y recuperan su lugar como depredador en lo alto de la cadena alimentaria.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "imagen": ""
+    },
+    {
+      "texto": "Antiguos bosques costeros de Mozambique, sumergidos hace miles de años, se han convertido en \"arrecifes de turba\" con una biodiversidad marina similar a la de los arrecifes de coral.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos suecos han convertido madera ligera en un material transparente y flexible con una relación resistencia-peso comparable a la del aluminio.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "El parque eólico marino East Anglia Three, el mayor del mundo, empieza a abastecer a 1 millón de hogares británicos con sus primeras 85 turbinas y 1,2 GW.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Viernes 25 dic",
+      "texto": "Wall Street y la Bolsa española cierran por Navidad."
+    },
+    {
+      "fecha": "Viernes 25 dic",
+      "texto": "Expira esta noche la primera de las tres treguas de 48 horas pactadas entre Rusia y Ucrania; las otras dos están previstas para Año Nuevo y la Navidad ortodoxa."
+    },
+    {
+      "fecha": "Domingo 27 dic",
+      "texto": "En Suecia se espera que el precio de la luz caiga hasta un 80 %."
+    },
+    {
+      "fecha": "Lunes 28 y martes 29 dic",
+      "texto": "Felipe VI recibe a los partidos en la ronda de consultas previa a la investidura."
+    },
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "En Polonia, los combustibles más baratos se mantienen hasta Nochevieja, sin aclarar qué pasará después."
+    }
+  ],
+  "generado": "2026-12-25T11:10+01:00"
+}
