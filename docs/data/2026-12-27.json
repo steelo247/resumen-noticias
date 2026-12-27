@@ -1,0 +1,354 @@
+{
+  "fecha": "2026-12-27",
+  "titulo": "Domingo 27 de diciembre de 2026",
+  "semanal": true,
+  "frase": {
+    "texto": "Mirad cuán bueno y cuán delicioso es Habitar los hermanos igualmente en uno!",
+    "referencia": "Salmos 133:1"
+  },
+  "tema_del_dia": {
+    "titulo": "Semana de relevo político en España: Cortes constituidas y pacto PP-Vox aún sin fecha",
+    "texto": "Las nuevas Cortes se constituyeron el 23 de diciembre con Cayetana Álvarez de Toledo al frente del Congreso gracias a PP y Vox, Feijóo sitúa la investidura en la semana del 11 de enero y Vox rechaza fijar plazos para el pacto, mientras el PP quiere llegar con nuevo presidente al Consejo Europeo del 21 de enero.",
+    "fuente": "El País",
+    "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Las Cortes arrancaron la XVI legislatura el 23 de diciembre con Cayetana Álvarez de Toledo como presidenta del Congreso, con votos de PP y Vox, y Pedro Rollán repitiendo en el Senado.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "texto": "El Gobierno en funciones indultó parcialmente al ex fiscal general García Ortiz, con una inhabilitación reducida de dos años a un mes por razones de «justicia y equidad».",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html"
+            },
+            {
+              "texto": "Vox frena las prisas del PP por cerrar un acuerdo para cinco Presupuestos («dar una fecha es imposible») y sigue sin aclarar si entrará en el Gobierno, mientras Feijóo prevé acudir el 21 de enero a su primer Consejo Europeo.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El INE confirmó que el PIB creció un 0,7 % en el tercer trimestre, una décima más de lo estimado, con apoyo del consumo y las exportaciones.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html"
+            },
+            {
+              "texto": "La recaudación fiscal creció un 8,7 % hasta noviembre y superó los 257.000 millones de euros.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html"
+            },
+            {
+              "texto": "Hernández de Cos, futuro presidente del BCE, recibirá el cargo tras una gala el 5 de febrero y asegura que no aceptará instrucciones.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "La AEMET avisó de que el invierno podría ser de los más cálidos de la historia tras el otoño más caluroso desde al menos 1869.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnJsVzhPMGlqU3haTGdfT0J2WXRKUE1iX1JlZUM0ZWZFVEdZcTh2VGpMZEdLOUlXWnpZYzdnaVBnVnE3VmNFaVc2aUxETDdPMU9KdzhGcURmeUFtN3lWNWd4cWJHM2owazhNbEY0YUJEU0JjRU1QY3JJQURyT1lITllna2RaY2EyTzJCbGxyYlBKY0wtNEFteQ?oc=5"
+            },
+            {
+              "texto": "Hoy cambia el tiempo con una caída notable de las temperaturas, nieve entre 1.100 y 1.400 metros y viento muy fuerte.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDN6MnA0YmdCUTRfSlBvT19vQWVfRU9yTnNKanhUSTlpR0dNeUtkS3F1cWJmdFVPbERkSXUtZ1h5V1VGS29xM0dkMzFUeUJKOE11ejltYmFDMHRDeFpIMVVPdDRTbXBpYi1PNWJfcTVwTlpfd0NLOTFDcWFVMmRBU19YclpSb2JRY2hUci1pRQ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg/1280px-View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Picos de Europa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Desde el 1 de enero de 2027 entran en vigor, entre otras medidas, un recorte de ayudas a familias con más de tres hijos y cinco años de residencia exigidos para prestaciones por hijos y vivienda.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261222/listed-the-main-new-laws-coming-into-force-in-sweden-at-the-start-of-2027"
+            },
+            {
+              "texto": "El Gobierno sueco congela 4.400 millones de coronas de financiación básica de ayuda exterior para 2027.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261223/sweden-freezes-4-4-billion-kronor-in-foreign-aid-payments-for-2027"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El Riksbank mantuvo los tipos por unanimidad el 15 de diciembre y sus actas apuntan a una posible subida en algún momento de 2027.",
+              "fuente": "Affärsvärlden",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BR0RTYTFWLTBEWldlOHZuSEwwbXBVVzl5UUxlVlZUeF9GQWsxeUo0UlNHczc1SmxhWFR6ME9EWldYNFA5OWxfWnJFRU4zb0ZmRDVEUUh4Y3AzMUdMSm8xd2lIbVVBU2FQaElDdlVIWUlEZngxamFUanVaYWY?oc=5"
+            },
+            {
+              "texto": "El precio de la luz se desplomó el día de San Esteban, de 133 öre a precios negativos en el sur del país.",
+              "fuente": "Dagens PS",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFljanhSVTRSVXFRbTFRbnRsMFRzdXFRU2Zyb21YckpaOVNVcjlFQnJ4eDRGTUo1amxKcXl6TUl0ZGdRVzJ3aTBvQTVMU1FYcDRGMWF6aU5wLXQ4Y1VaOE1OQjFIb1RmWFN4YXBHYlZTcDF5cHR1cDRpSnpUeUN4TXBXTWpHT1Nsd1pXQWFqRQ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Port_Cranes_in_Gothenburg_Harbour.jpg/1280px-Port_Cranes_in_Gothenburg_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Gothenburg harbour",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Port_Cranes_in_Gothenburg_Harbour.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia se prepara para entregar a Ucrania dos cazas MiG-29 a comienzos de 2027.",
+              "fuente": "Ukranews",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYndUQVhYSFBmdlRGYy10QXFiN0tSN1hDN3JRR2pLMGx3ZzZjY09NN0xyaVlSWGxSSVBZdHBpYnRxd2hQS1lHc3NWYUF0M1lrZ2thV2dybzRlTFZIbjh1R255aXhlU0wzWnlibURseEpwdk0xS2s5LTQzRjFwT3YwVUJQWk9DalN4d3h6czFucXUwZURSZmE2cmpzZHRPSFBsbjVRYUpXdjdZdkZrVkZqOU5vc3VjZEJ6Ull3dzBCU2VFYmJwSVZQctIB1wFBVV95cUxPdk9kYnpaUXVodlRZenhzLXNOOFRkOGtRdThYMlhfZVp4R1dRVnd4VmY3QkFxQXlkU2RZNE1OcUhnMlhLX1MyY0NrQWtKQVhlVDlaeDNsRXA4SzhRdGFFa3NFLU1uM2x5dnpCbURRdko3REtWcE5ZdjkwWlBTN2VJYlFfT3IzN0Y5U2JMMXZnU3ZGd21LZjZrZzhXWXQtQnVkQXdGT3p0UEtjMzZMOHlHc2Z3aG1DZmlsbGJoSlZ2OHRnWkpfcWtFUmJNek5GaHZjaVd6aVJUQQ?oc=5"
+            },
+            {
+              "texto": "El presidente Nawrocki vetó la ley del Gobierno para reforzar la aplicación de sanciones, sobre todo a Rusia, alegando que amenaza la libertad de expresión.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+            },
+            {
+              "texto": "Un dron ruso entró unos 20 km en el espacio aéreo polaco y se estrelló cerca de Hrubieszów sin causar heridos.",
+              "fuente": "The Defense Post",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWVXZlZST2tId2s3NTlnUGFsMWZIUHRadkNaWlFtT0llWnk5cDJrOUE5SUlWLUVYZ2RXX0ljRTRnZDc2RW83NjJYZUstWUtlWUQtOHl2TzlZaGlKRmpuek95R2V4SVBXQ21hN0VUek0wUTV3b01IVTY4emFuWktTSFhrVGlqRDJjbjJNdnN1ZllPclB5d3F0V1pScHliLVIxeGdEQzhuVXczVEpWVHNBenpRYjl1LUFx?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El FMI calcula que Polonia necesita ahorros equivalentes al 5,5 % del PIB y que su deuda podría llegar al 82 % del PIB.",
+              "fuente": "Forex Club",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkhwVkhrUGowbWtiU1VnR3hXZEpONWZTQUN1OFoxa3lWRlE5QmRTT1dwNEo5QmlOazdBelV5clo2d1FHNUxCdmJjQmhRZmZFbGVqaUQ4MEFqa0VuNjZVYjhwTFh3TzlWNl83LWtSWkFOLW9pZlVhRTdHMUMwZlRRS2VHNjc4UHQ2YVlxdm9KM0Q4TC1FVlE?oc=5"
+            },
+            {
+              "texto": "El ministro de Finanzas, Domański, asegura que el Gobierno no prevé recortar el 800+ ni el gasto militar y apuesta por el crecimiento.",
+              "fuente": "Zero.pl",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmpfVFlRVHpTQzBEM3NESkJndXNPUGxrbkhINVlEcTZtTDVacno2REhWNF9WYXhicGdEYmtUV04xakFPc2YwY0dNOG8wZUVEejhxRVk0aU01SzNoUEttcTVyZldtVGFQVS1Kam5lcmVLMi1nVXRhNk5YTzZZNFNZTVk5YWd6bDM2bUNvWFZBNmdlZkp6Z2c?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Anti-Ukrainian_protest_Krak%C3%B3w._Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/1280px-Anti-Ukrainian_protest_Krak%C3%B3w._Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Kraków Main Square",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Anti-Ukrainian_protest_Krak%C3%B3w._Main_Market_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Finlandia identificó la incursión del 23 de diciembre como un posible misil ruso Kh-101 que Bruselas calificó de «inaceptable», y Helsinki ha convocado por segunda vez al embajador ruso tras otra posible violación aérea.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html"
+            },
+            {
+              "texto": "Zelenski advierte de un posible ataque ruso «masivo» antes de Año Nuevo; la segunda de tres treguas de 48 horas está prevista del 31 de diciembre al 2 de enero.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+            },
+            {
+              "texto": "La UE y Israel pactaron una hoja de ruta con pasos sobre Gaza y cooperación para reconducir sus relaciones.",
+              "fuente": "Diario de Noticias de Álava",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemd6ckt5bEpCU0dGczk2WlhtUGNrcWhldWFVM1lLUTNWZll1Q05mN3JKaElzRG04NFh5cTB2MkdjWHUtOXpILUxIRHMxTkRsV09TN1UzLWZPa0dnaHljMnc2ZFZIX3c5Y0ZFM0M3ZGRGNUhuR1ZoNUFJcDM2VGNrMDZFUlZWQnVCczd2ak5JTlJDNFhYNzNlQVhIeFpmajFWU1g1aHhR0gGrAUFVX3lxTE1SMjJvVzZZMFdXbzRuOXNXYTktam9xbEU4eE12U2Y3TzVLQ1JweUdlbk1pWlUySmVkcmUtTVlkX21VQms1QzdEbnVpdEduUi1GOXd1NDIzVWxJdl9tQXZpQXhISzMteWFtbklEUF94UkxPVnkwbkZsaGZ3SC1Ra3Z4TkRXU29EbUF5OGwyaG9WOUt4X2JwMzhzWEROYWM0NjRpTVpLcjJzTWRwbw?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La UE desembolsó otros 10.000 millones de euros a Ucrania.",
+              "fuente": "La Tribuna de Ciudad Real",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQk4wcDMtMEo0Z1YtWWVMdjVyVnlPbFpTU3dFek1Rc0dBaUQ0UVRMN191RFoydUNDSXo5d1JRMXQ4ZkJpRkdwVHhIZVpXd0FjbkYwRFNsV0FpcUdjRVVxWW9SbklIN1ZNTU1vaUxabGlqaW1uM0hWa1BVQTBvVnRTZUdPb1Nqbm54eDE5X2pwTGtRMmpSTlZ6Q1dZUHhKVE83U2xfRnRLMFgwSE01NXFIN1FHaHpBVXNBRnVpeU9RUzV1cGlLLTN5SzNIYmV4Z3lEZHh0MExMT0Nyem5uUnc?oc=5"
+            },
+            {
+              "texto": "Bruselas obliga a TikTok a rediseñar su scroll infinito tras una multa de 1.907 millones de euros.",
+              "fuente": "MARCA",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEtfSm45M2ljM3g5UVZKcXBBT281Z2ZtVjBRSG5xZXExNFJ5aW9MNFZPSjIzWS1DM29mQXBNa1BYcW5kYzRYSUlESmJHN1NCM3Eyd1hmaXJ0bnEyanhSTTY4bGQwaExBOGROZm4wTmdhN01jZDVndEsxbF8wODNzVmc0UENFUlByNG1PVFlGa3huY1RRdXBwQ2t0YTc5TnRidS1WOWZkbF9lU2FfdEMzeklxYUd1SkNoMTRpcTR5TTYzb3FKWnFsTFdCWnBIUk45YUk00gHTAUFVX3lxTE9BNnUwcXJxSGZKREU1cVJEeXJyX05yR3A4ajBsdjdNTjI4OE5uWkFVcTRLNVR6R1k4amVSMlhOVC1nVG40YWc1NVhHSjlXeTVNTzFFOXhQblpIQWFySFBRQy1qajRqNTBDOTNmVU0zaFFCd3NDS1FOM0JvQUZXR1pVQk1qVnhXQTNyTDFXeEsyajcyTUFLMGo1T1FkSmpmWGFVcllVbHljTkMyNl82QjJtNHBQbjNXd0tkd0U3RnV3alRsd0hQT0N1VUM2bGFWWm9pZFk?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "El 30 de diciembre entran en juego cambios de la ley europea contra la deforestación, mientras Bruselas ultima una ley de resiliencia climática.",
+              "fuente": "Estrella Digital",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWhjbjhtdkR6d05XNFpjVFVOUHVscEZObmExRFBSa3NpdnlYS3JoNGZOQlFtalNiUUprUjFrbGtUZzBrU1BQa2dJSXJfVUc2MWkxQ19LMmh2WmhvcnpTdXAzUjBaaGZpa1hFYWUtOTdkeWhabUJ6eFNqbDFlV3VyMndiNzZObjQ0RGdIeXR1TnB3cUw5RTN6a2FRZVo0WEh2ZjBEOHp4UFRoUlo3SmlUbXFsaEMxS1JFV3BMLTI5UXR6MXViNW9JSndiYmQxUnIyelV3WdIB3AFBVV95cUxNQ045NjV1RUxrRTI2cFZoUlI1YTZ4RmR2X1YzaDNjUWVKTWhUd0ZaY3BTcXZXeWhabE9zTGF2YXFpNU1taV95cXJXNXVaTGktQVZ0LTR6VkhxQnNuTnRVaUFmYm5qRnNxVDhKMmxjdERyUFFfU1Nod181WG5KTU45TVBkdHNFTFRydmhkM3VNWC1BWEJXdkZ5UzNMaUdwVXN6REdmTThxa1lDMXlPM180aTR5WThmZTR6SkdtWEx5N1pPM1BGWkQ2b2o4LWdSTEJzX2ZMQmlQRF9IcVhZ?oc=5"
+            },
+            {
+              "texto": "Bruselas prepara un plan contra las olas de calor tras un verano con más de 35.000 muertes adicionales en Europa.",
+              "fuente": "Haro Digital",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMUd4XzdsTWRWaE5fUE1xb0Z1TklsaVBEQ2Nzd0JMem9naGRLVVZxWnNCZlRkV05KSnFZcERtVVVRR0JvTzI5TWd4T2RBX21EeFYyX3NsTGRxNmZOeVJOaFFfbTVBQlJ3S2U4cEVNa3M3V2Jha3Y0M0tQZS1oejluOUZUdDZpcktXZm5yd2c5Wk5CZWhzb2w3cWpfQk9wdlJOTEdvd24xRnRtcVdyRFQ4ek9TdVJRMHlDN0xTMWpIelV3X2twckE3bGF4Z2tKNWdPUGdvNmdLenZDQmFIY2ZMUkR1ejlodw?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Prague_07-2016_View_from_Petrinska_Tower_img2.jpg/1280px-Prague_07-2016_View_from_Petrinska_Tower_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Prague Charles Bridge",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img2.jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump dice que decidirá «en semanas» si ataca militarmente Cuba, mientras un buque de transporte de helicópteros fue avistado cerca de Guantánamo y congresistas de ambos partidos impulsan una iniciativa para exigir autorización del Congreso.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/internacional/noticia-congresistas-eeuu-lanzan-iniciativa-bipartidista-intentar-evitar-intervencion-militar-cuba-20261226215946.html"
+            },
+            {
+              "texto": "Tras reunirse con el nuevo primer ministro israelí, Gadi Eisenkot, Trump aseguró que no hay un plan inmediato de nueva acción militar contra Irán.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "EE. UU. y China ampliaron hasta el 10 de julio su tregua comercial, aunque Trump firmará la ley que limita el acceso chino a chips avanzados y Pekín amenaza con represalias.",
+              "fuente": "NewsNation",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFZaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+            },
+            {
+              "texto": "El PCE, indicador de inflación favorito de la Fed, subió al 3,8 % interanual en noviembre, con la subyacente en el 3,4 %.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Un temporal invernal dejó más de 7.400 vuelos retrasados y 749 cancelados el jueves, y un nuevo nor'easter amenaza los viajes de regreso tras Navidad.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg/1280px-Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Yosemite Valley",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las bolsas mundiales subieron en Navidad con la prórroga de seis meses de la tregua EE. UU.–China y el Dow recuperó los 50.000 puntos, y Morgan Stanley ve el S&P 500 en 8.700 puntos en 2027.",
+      "fuente": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
+    },
+    {
+      "texto": "Emergentes: sus acciones y divisas subieron con la tregua comercial, aunque las bolsas chinas pierden un 23 % en 2026 y varios bancos de inversión prevén un rebote en 2027.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5"
+    },
+    {
+      "texto": "BCE/euríbor: con los tipos del BCE en el 2,75 % y el euríbor en el 3,368 % el 21 de diciembre tras cinco subidas seguidas, las revisiones hipotecarias de enero serán al alza.",
+      "fuente": "Rankia",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVJkejREelprYzYtemM3Q1V3TDF6dFlxOVFsdzRnY0l3OXROdVFleXVOaHh0Q1ozVC1RVTVBb2p3VVZBQVc5MkRPWFRwR1p0ZGd3RzFObU84UHFqajl1aEFsYjNUaUQ3UGxQM2RmVGVwZURWWTBpTV9rR0ZnY0lGMkpmVDluYk04MER3?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: los precios se hundieron a valores negativos en el sur en Navidad y son más altos en el norte, una diferencia por zonas que conviene mirar para Eskilstuna (SE3).",
+      "fuente": "Omni",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82cjJxVUQ5QlhBZDI1Q1llSnRMUWtEbGxOODY3c1lyQThBRE1oSm1yYTZ5X3pCRVoyVTk3c25qT1JNOHdLcHhET1pSUkJqY2dYT0swbEVOemxKQWlRNFFLTmlyamdrN0kwbUVwOTNlRUVfcUZvM1JEZm15dmg?oc=5"
+    },
+    {
+      "texto": "Para tu mudanza: desde el 1 de enero Suecia exige cinco años de residencia para las prestaciones por hijos y vivienda, y la nueva ETIAS llegará en 2027 para viajeros a Europa.",
+      "fuente": "The Local Sweden",
+      "url": "https://www.thelocal.se/20261222/listed-the-main-new-laws-coming-into-force-in-sweden-at-the-start-of-2027"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "La nutria euroasiática ha vuelto al río Han, en Seúl, tras 30 años de ausencia y recupera su lugar como depredador en lo alto de la cadena alimentaria.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "imagen": ""
+    },
+    {
+      "texto": "Científicos hallaron por casualidad una flor de 100 millones de años, de la época de los dinosaurios, escondida en una roca de museo recogida hace más de 130 años.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Un test de heces basado en bacterias intestinales y aprendizaje automático detecta el 90 % de los casos de cáncer colorrectal, lo que podría evitar colonoscopias.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "La OMS certifica a Bután como país libre de malaria, el 48.º del mundo, tras seis décadas de trabajo.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Lunes 28 y martes 29 dic",
+      "texto": "Felipe VI recibe a los partidos en la ronda de consultas previa a la investidura; Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán."
+    },
+    {
+      "fecha": "Miércoles 30 dic",
+      "texto": "Entran en juego cambios de la ley europea contra la deforestación."
+    },
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "En Polonia, los combustibles más baratos se mantienen hasta Nochevieja, sin aclarar qué pasará después."
+    },
+    {
+      "fecha": "Del 31 dic al 2 ene",
+      "texto": "Segunda tregua de 48 horas entre Rusia y Ucrania, con Zelenski avisando de un posible ataque masivo antes."
+    }
+  ],
+  "generado": "2026-12-27T10:42+01:00"
+}
