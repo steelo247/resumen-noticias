@@ -1,0 +1,287 @@
+{
+  "fecha": "2026-12-29",
+  "titulo": "Martes 29 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+    "referencia": "Salmos 121:2"
+  },
+  "tema_del_dia": {
+    "titulo": "EE. UU. bombardea La Habana y el mundo pide contención",
+    "texto": "Aviones de combate estadounidenses bombardearon en la madrugada del lunes una instalación del puerto de La Habana. Trump lo justifica por una amenaza de drones cubanos «directa» para EE. UU. y avisa de que responderá con «una fuerza como nunca han visto» si la isla contraataca. Cuba rompió relaciones diplomáticas con Washington, y Díaz-Canel asegura que defenderá su territorio. La UE, con un comunicado sin la firma de Eslovaquia, pidió «máxima contención» sin condenar el ataque, y México, Brasil y Canadá se ofrecieron a mediar. Hoy se reúne de urgencia el Consejo de Seguridad de la ONU. Los mercados reaccionaron con un dólar más fuerte y caídas en Wall Street y en bolsas emergentes.",
+    "fuente": "El País",
+    "url": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Santiago Abascal comunicó a Felipe VI que Vox apoyará la investidura de Feijóo, en la jornada que cierra la ronda de consultas y tras la que el Rey propondrá previsiblemente al líder del PP.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "texto": "Feijóo llega ante el Rey con la investidura encarrilada pero sin pacto de Gobierno con Vox, y la presidenta del Congreso, Álvarez de Toledo, no tiene obligación de convocar el pleno de inmediato.",
+              "fuente": "El País",
+              "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La renta de un trabajador agrario cae un 9,7% en 2026 por la sequía, el calor extremo y los costes, hasta niveles de 1990, y el sector pierde 17.900 profesionales.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html"
+            },
+            {
+              "texto": "Las exportaciones españolas a Cuba se desplomaron un 39% hasta octubre, hasta 354,4 millones de euros, mientras las importaciones subieron un 7,1%, hasta 100,8 millones.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/28/exportaciones-espana-cuba-desplomaron-39-octubre.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg/1280px-View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Puente Nuevo Ronda",
+        "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "La ministra de Exteriores, Ebba Busch, pide una «rápida desescalada» tras el ataque de EE. UU. a Cuba, con un tono más suave que el de otros países.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack"
+            },
+            {
+              "texto": "Las muertes por disparos caen de forma acusada en Suecia por segundo año consecutivo, pese al reciente doble homicidio en Tallkrogen (Estocolmo).",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261228/gun-violence-drops-dramatically-in-sweden-as-fatal-shootings-plummet"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La corona sueca es la peor divisa del G10 en 2026, según EFN.",
+              "fuente": "EFN",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zY1pNVUVCSWpoZEYyNmdVX21ZZVlJbDltbVV1d2RyUHk0c0NTZUxfMUtyYmFaVFVITTZTOVdkVHRGcTNoTjhmbVZJejdXNjI3OGFVd2huMlllaGtSYzcxRjZralhiOHZtRWctNHJhSjN5WEhXTm5aV3ZSVQ?oc=5"
+            },
+            {
+              "texto": "Suecia da luz verde a la conducción autónoma supervisada FSD de Tesla, que se convierte en el 15.º país europeo en recibirla.",
+              "fuente": "BASENOR",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnlDMC10ZU50cGYtLWNOTGozeGdoVEJrdV9rZktkX0IwNmhLdU9qblNQWjFIVm9FcGlIeVAzcUdMVFFmdHM3c0RuMHhhb2ppbmNfR1JmeER6WlNxZWxBMWdkdElXbkNVMmtVejJEcWFiYzZnN0VmVUhEZVMtb3JBUGlWY3JBM0txcTc1QjdDZW02Vk14NUlfQTJvWldQZmdW?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Visby_ringmur_June_2026_01.jpg/1280px-Visby_ringmur_June_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Visby",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Visby_ringmur_June_2026_01.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Rusia advierte a Polonia y Rumanía de que serían «primeros objetivos» si acogen radares alemanes de alerta de misiles.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/"
+            },
+            {
+              "texto": "Los investigadores creen que el objeto que impactó en Polonia fue un dron de ataque ruso a reacción con ojiva, que dañó edificios sin causar heridos.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Puls Biznesu incluye a Polonia entre las mejores economías de 2026.",
+              "fuente": "Puls Biznesu",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3p4SFRrZlRsZkJKRzl5YjRHNlhEWTVfZ0F3UF8wZG5JQUotUWVzODFzNGRXaXlXNllEWmxacUI3bE9CMk5USy1XdG5jN0VKM2RSeHpfSDN4cXhUT3BaTlNYRVEtLU96SzNFTlZDTldYVEd0cWVWSk5mWW9VT1pNc2ZLamM?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gda%C5%84ski_Bridge_in_Warsaw_at_night_02.jpg/1280px-Gda%C5%84ski_Bridge_in_Warsaw_at_night_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Gdańsk Long Bridge",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gda%C5%84ski_Bridge_in_Warsaw_at_night_02.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Los Veintiséis piden «máxima contención» y respeto al derecho internacional por Cuba en un comunicado sin la firma de Eslovaquia y sin condenar a EE. UU.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/internacional/noticia-ue-evita-condenar-ataque-eeuu-cuba-comunicado-firma-eslovaquia-20261229013711.html"
+            },
+            {
+              "texto": "Los bombardeos rusos de la noche matan al menos a cuatro personas en Ucrania y provocan un apagón en Kiev, mientras Ucrania golpea la fábrica de misiles de Smolensk.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg/1280px-Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Grand-Place Brussels",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Edificios_en_la_Grand-Place,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_184-186_HDR.jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Los demócratas impulsan una medida de poderes de guerra y amenazan con limitar la financiación militar, al considerar insuficiente la justificación de Trump para atacar Cuba.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "Con el ataque a Cuba, las fuerzas de EE. UU. han atacado ya nueve países sin autorización del Congreso.",
+              "fuente": "El País",
+              "url": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Trump no firmará la ley que limita estrictamente las exportaciones de chips de IA, por el daño a la relación con China, pero permitirá que siga adelante sin su firma.",
+              "fuente": "BBC US",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Un potente temporal con lluvia y nieve deja al menos tres muertos en la Costa Este y se espera otro sistema en el norte de California.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg/1280px-Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Yosemite Valley",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: el rally navideño se frena, con Wall Street a la baja por las tecnológicas, futuros en rojo tras el ataque a Cuba y dólar más fuerte.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+    },
+    {
+      "texto": "Emergentes: caen por el ataque a Cuba y por las restricciones a chips de IA, y la bolsa china lo acusa, con el Hang Seng Tech un 37% abajo en 2026.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5"
+    },
+    {
+      "texto": "Euríbor: sube de nuevo al arrancar la última semana del año, lo que encarece las hipotecas variables.",
+      "fuente": "Euribor.com.es",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qbWFXY1ltcTBnblVvSk9ydXE3dVNNdm9sczVNZTRyeXFrdEJlXzlpbTZ6aURFV3FocFBjZkRuUy1LMm52T1FZTjBKRzl2MVBJQ1VnZk90YTFhOW03SHhGanRWREEyTmYxalZOajB6X0dZdHFaN0sw?oc=5"
+    },
+    {
+      "texto": "Corona sueca: es la peor divisa del G10 en 2026 y el dólar cuesta un 14% más a los suecos, algo a tener en cuenta al cambiar euros a coronas para la mudanza.",
+      "fuente": "Dagens PS",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRJdC1OX2JaLVNwUXlVOXd0OF9wQklGUWdYbFBQYmpxYVRISVNuY245R25MQUlWaDdPbHFOOHdTbDR6aGRVV3pGU0F4WmhiZXBQRXRLSWRyd3BjQlllem9NU19sSHBudzRCNmdSa2xOc2NzbHBucFdGQUxybWFINElHLWJIYlBDUUE1bmZDVzNCdV8xZjJvMVQ0MzRGcy15?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: en la zona sur (SE4) el precio se dispara un 126% en las horas más caras, un riesgo para el gasto invernal.",
+      "fuente": "Oskarshamns-Nytt",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemRNT21pZ09RUWgta2RIaXZab2lTbDhvVGU1Q0RILUFKbklTbFhVZzRMSTVhMnljaUJ0czlDUmhnQUp1WU5KLTRpMjhXc2VQbjM5WHpLMVJqV1hzTV9RVEZ1LVhqdGdUNmpuakdMS04xUG9KN3UxWkVuT05zRnk4QmQ2d0FNZWtwQ2I4QXN1UE93aVpHMnFUVlhmWWk2SmxadHNlOXdKTV95MkNNYWM5NjlRTnUwRDhiV1hEY3RuQXM1NFF4VXVUU0gxWHNJUEVGOUJqYndUbnhvaEgtTEhBaXhOMWoxaHJqdlpQV3pSN01zVDVnQXV2QXFtVnJIU3VRazI3aGNPTExYaU1SZmRYMWxaYUoyNzYyVVNkUWpmdFJkSVprMGRZY2lHTmFvUHdJdWw5b0FhWXB1OEl1Y0cySzRPSGZob0NSUG1UejlvSVBMSHBlYjN1Y2JmSFhrWFI?oc=5"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Hospitales chinos estrenan un TAC comercial de conteo de fotones que reduce hasta un 90% la radiación que recibe el paciente.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "imagen": ""
+    },
+    {
+      "texto": "El hielo marino del Ártico esconde un ecosistema de diminutos animales que sobreviven meses de oscuridad y lo usan como refugio invernal y guardería.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "En 2025 hubo 83,8 millones de voluntarios formales en EE. UU., el máximo registrado: casi 1 de cada 3 estadounidenses.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "imagen": ""
+    },
+    {
+      "texto": "Londres planea sacar de nuevo a la superficie ríos enterrados, tras el éxito de recuperar 500 yardas de un afluente en el norte de la ciudad.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Martes 29 dic",
+      "texto": "Felipe VI cierra las consultas con Abascal y otros partidos y se prevé que proponga a Feijóo como candidato a la investidura."
+    },
+    {
+      "fecha": "Martes 29 dic",
+      "texto": "Consejo de Seguridad de la ONU en sesión de emergencia sobre el bombardeo de EE. UU. a Cuba, a las 16:00 (hora peninsular)."
+    },
+    {
+      "fecha": "Martes 29 dic",
+      "texto": "Polonia decide qué ocurrirá con los precios de los combustibles."
+    },
+    {
+      "fecha": "Miércoles 30 dic",
+      "texto": "Entran en juego cambios de la ley europea contra la deforestación."
+    },
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "En Polonia, los combustibles más baratos se mantienen hasta Nochevieja, sin aclarar qué pasará después; en España decaían ese día los descuentos a los carburantes, aunque el Gobierno prorrogó algunas ayudas."
+    },
+    {
+      "fecha": "Del 31 dic al 2 ene",
+      "texto": "Segunda tregua de 48 horas entre Rusia y Ucrania, con Zelenski avisando de un posible ataque masivo antes."
+    }
+  ],
+  "generado": "2026-12-29T10:24+01:00"
+}
