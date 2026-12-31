@@ -1,0 +1,303 @@
+{
+  "fecha": "2026-12-31",
+  "titulo": "Jueves 31 de diciembre de 2026",
+  "semanal": false,
+  "frase": {
+    "texto": "Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.",
+    "referencia": "Salmos 90:12"
+  },
+  "tema_del_dia": {
+    "titulo": "Ataque de EE. UU. a Cuba: Trump habla de diálogo y La Habana lo niega",
+    "texto": "Tras el bombardeo del lunes contra un presunto almacén de drones en La Habana, Trump notificó al Congreso al día siguiente, dentro del plazo legal de 48 horas, y asegura que habla con Cuba a diario, mientras el Gobierno cubano dice que no hay negociaciones ni diálogo estructurado y Guterres calificó el ataque de violación del derecho internacional.",
+    "fuente": "Europa Press",
+    "url": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El Gobierno en funciones acusa a Feijóo de desviar la atención con el traspaso de poderes mientras negocia \"de forma clandestina\" con Vox.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-saiz-cree-feijoo-desvia-atencion-traspaso-poderes-no-hablar-vox-no-hay-quejas-internas-20261230085605.html"
+            },
+            {
+              "texto": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El salario mínimo sube un 5,3% desde mañana, 1 de enero, hasta 1.286 euros al mes en 14 pagas.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html"
+            },
+            {
+              "texto": "El IPC de diciembre baja cinco décimas hasta el 3,5%, su nivel más bajo desde junio, por el abaratamiento de los carburantes.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "2026 cierra con un calentamiento récord, disputándose con 2024 el título de año más caluroso, mientras las políticas verdes se debilitan.",
+              "fuente": "El País",
+              "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alhambra_in_the_evening.jpg/1280px-Alhambra_in_the_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Alhambra Granada",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Tres cuartas partes de los extranjeros que respondieron a la encuesta de The Local creen que la vida en Suecia empeorará en 2027, por el temor a un endurecimiento migratorio del nuevo Gobierno y la incertidumbre económica.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261230/one-word-bleak-foreigners-in-sweden-share-downbeat-predictions-for-2027"
+            },
+            {
+              "texto": "Suecia estrena una nueva agencia de espionaje, apodada su \"MI6\", y su ministro de Exteriores dice que el ataque de EE. UU. a Cuba violó el derecho internacional.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261230/today-in-sweden-new-spy-agency-to-launch-and-us-attack-on-cuba-broke-international-law"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La electricidad en Nochevieja costará 91 öre por kWh en Estocolmo, según Finanstid, que también señala la hora más barata para la cena.",
+              "fuente": "Finanstid (Google News)",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQ1M4cW5FUFlLNWk1TXAzRUFWMFhHenlTdzJBc1hOSmNINTItaEEydG1weDJ5SEhYdXF2MnF2WVpPZkNQWUZkZlpwSjk4U01rVk9fa1N6Z1I?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Stockholm_Sch%C3%A4rengarten.jpg/1280px-Stockholm_Sch%C3%A4rengarten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Stockholm archipelago",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_Sch%C3%A4rengarten.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El viceministro Władysław Teofil Bartoszewski deja el Gobierno tras perder el recurso en un pleito que le obliga a devolver 13 millones de zlotys (2,9 millones de euros) que se le acusa de haber malversado.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Polonia prorroga de nuevo el IVA reducido del 8% en los combustibles.",
+              "fuente": "vatcalc.com (Google News)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTRoOFBMaEtsWXktZ2E3cjNFRzRmWXRHcTg5SmFJTTZmZTR4NkFNZ0JVanNIMWh1Q0N3WG12WGpXSm9jbXVvNHBlOUJ2ZGxCQ0d0X2xPNkNUM3UwZnc2MHJrY2RvQmVCM3lrMy1tTWFoeTRqWTEwM3J5N2lWZjNLVw?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2016_Wroc%C5%82aw%2C_Rynek_49.jpg/1280px-2016_Wroc%C5%82aw%2C_Rynek_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Wrocław Market Square",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2016_Wroc%C5%82aw,_Rynek_49.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El primer ministro de Kosovo, Albin Kurti, advierte de que la ultraderecha frena la ampliación de la UE y pide a Bruselas que actúe ya.",
+              "fuente": "upday News (Google News)",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObl9rZDZhQzhfaGszQXBJV1RRX2tNTG50QVNRZ0VsbUJPQ2tUTVNaZHp6TGhrVmdDdmFvYTFzZXN6N1FGZ2p0R1R6U01iYUtGUXA1djVxa1ZvWVhWdFQzTVV3V0plZ3AzWDNab3Rab0FKX3lpMXhLR2kxbng5SHhIcWNta3E4VWNKOGwyTWg0NV83T2tZVFppWE01a2xWM0ZWOXFtNTZXd1JILVc0dC1yNmZqMTRSWXZfQmc?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La candidatura de Móra la Nova (Tarragona) formaliza su aspiración a acoger una gigafactoría europea de inteligencia artificial.",
+              "fuente": "El Nacional.cat (Google News)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjJjMFI4dTZHVUxIOU1iM05SUF9pVzluVkFfVlFrNDllQkVGQ3gwQjFOaEdySktYQnVRX2dTSFVqaG1DUXlHcFhhdmpVSVRtWGtLZV9veHluRWZaUk01SHJHenFraDVXZ05odW91ZzZVU0lvRWZCN1dnU29KRVRnNm5PM1Q3S1U1T2NqSFVPMVR1WHo2LWt3NWtkR1hpOThhSWxtQW1falBWZVZqS2d5Q2tWYjh5dzZSVFAwLV9SYlBzczdvcnc?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Entra en vigor la ley europea contra la deforestación, tras años de retrasos.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261230/european-unions-landmark-deforestation-law-comes-into-force"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Amsterdam_Canals_-_July_2006.jpg/1280px-Amsterdam_Canals_-_July_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Amsterdam canals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canals_-_July_2006.jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump prometió una \"Cuba libre\" ante aliados latinoamericanos un día después de los ataques, y varios legisladores cuestionan si la isla suponía una amenaza inminente.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+            },
+            {
+              "texto": "El presidente cubano, Díaz-Canel, afirma que Cuba \"no se arrodillará ante el imperio\" dos días después del ataque a un astillero de La Habana.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Millones de personas menos reciben ayudas alimentarias federales o Medicaid que hace un año, según NPR.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+            },
+            {
+              "texto": "Snapchat pagará hasta 500 millones de dólares en un acuerdo por seguridad infantil en EE. UU. e introducirá límites diarios de pantalla para adolescentes en algunos estados.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Un gran temporal inunda el norte de California y obliga a aplazar por primera vez en 137 años el Desfile de las Rosas.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg/1280px-John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Monument Valley",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Ford%27s_Point_Monument_Valley_Luca_Galuzzi_2007.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las actas de la Fed apuntan a más subidas de tipos en 2027, Wall Street cae y el petróleo se desploma por el aumento de inventarios, en una jornada de poco volumen previa al cierre anual.",
+      "fuente": "BigGo Finance (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNVNrQS10QTRkTkZCaUJmel9ncm5OUWVzQWF2MnlRRHNWcnRsdHh1a2xFaF9QaHU5bnVLdk1TVndlR3U1cy1WemdwbmE5YUxhOVpZeXRIdXAxeFlHM21fTFBkRkN6ejVOX2dBS01oWEctdDhKVWc?oc=5"
+    },
+    {
+      "texto": "Emergentes: sus bolsas suben impulsadas por el repunte tecnológico, al disiparse las dudas sobre los chips.",
+      "fuente": "Livemint (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUNJZHg1d1ZDN3AzZGY4M3VwOFBQLUU0RDhFdGgzMzY0a0c5OExyalI4bkJYYlh5d1NFcU5TbFpYX2E4aEVDVzNINU1EZ0oyaGx1dDlwV0pKcjZHX0RjWGU1Uk5NTzNHVUR0SmpWcFktclZrQkdDVjhTeS1IbmhtLWp2YzBQQTZmelZBTUk5MV9RQmNjX0U2ZzdTaUdTaFVPTkJrWE9zdW84c1NRQW1aTUFrRdIBuAFBVV95cUxPeFk3WURvLWMyMS04Zy1Da2tmU2RhWkNGVGdFcFZwNVE2cFJJam1fX0trTWNadmpjd1ZHazVETjZ6LWk4ODFsdmdtRzhidW52VEFPamNCQUNxaGJJZVlWVEQzMXdBUWo5U0lLb0NDYmRTVG1nNTZrUDFWYVRkVHVwSW9fYkZfRzJ6TmpZdHZid3JXeklXWUlKLUx1WGpPMDN4VElOQjdBd1l4WllNZWJKdkJNNHE2c3pP?oc=5"
+    },
+    {
+      "texto": "BCE/euríbor: el euríbor cierra 2026 en el 3,33%, máximo desde julio de 2024 tras la subida de tipos del BCE, lo que encarece hasta 206 euros al mes una hipoteca variable.",
+      "fuente": "65 y más (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODNnUnlVeENpVXBxQnZoT3J3MENqd1VGVmZndkZHd3A2RlFfZ2ZlQkx6WVJxVjM3RXBBeGRGUUlzNW1BVlRzQWhib0VuS2xWYVN5a1RMVHRBdXg2MWxNMDJKdXQzZ3lyQTkxRmN5WGNyTWNxdmdUQ01kQUtGY2cxSXhWZG5xbXRzQXdMa2JSS2FRUHhoZmdSSkNtUE5VYUZtcWFoZ1NMZElaa0JBQjZlc01Mbk54VjM5aWpDS0Nmdw?oc=5"
+    },
+    {
+      "texto": "Corona: el dólar se dispara y tanto la corona sueca como el euro se debilitan, algo a tener en cuenta para tus gastos al mudarte.",
+      "fuente": "Sveriges Radio (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZpWlhqQ3g3Y3R3RzZqZHd6N0VZblJKRWtHQ0oxSDJBY2JfQlJmRWxQcXR3VWtxQm9NN3g5SmJYNUZqdnQxSmNadVplTHc3blBDME1lLVFUcXFDd1RfTnI3UUF1OUNnS2lET3BQd3lta0MtUk1sN0pRcnFZbGVmN0gzNmZrZ1J6d0lPRFpodE11cjJQTW04MERRVQ?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: la electricidad en Estocolmo se paga a 91 öre por kWh en Nochevieja.",
+      "fuente": "Finanstid (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQ1M4cW5FUFlLNWk1TXAzRUFWMFhHenlTdzJBc1hOSmNINTItaEEydG1weDJ5SEhYdXF2MnF2WVpPZkNQWUZkZlpwSjk4U01rVk9fa1N6Z1I?oc=5"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Dos caracales árabes han vuelto a una reserva del noroeste de Arabia Saudí, donde la especie no se registraba desde los años 90, en el primer regreso de un depredador del programa ReWild Arabia.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "imagen": ""
+    },
+    {
+      "texto": "La deforestación en la Amazonia y el Cerrado brasileños marca mínimos históricos, con solo 1.288 millas cuadradas perdidas entre julio de 2025 y 2026 en la Amazonia, un 42% menos.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "imagen": ""
+    },
+    {
+      "texto": "Una incubadora portátil de bajo coste ha salvado a miles de bebés prematuros en 37 países, entre ellos India y Senegal.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+      "imagen": ""
+    },
+    {
+      "texto": "Hospitales chinos ya usan escáneres TC de conteo de fotones que reducen hasta un 90% la radiación que recibe el paciente.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "Cierre anual del Ibex 35 y Wall Street, con los PMI de China y los datos de paro de EE. UU."
+    },
+    {
+      "fecha": "Jueves 31 dic",
+      "texto": "La comisión de planificación de Washington (NCPC) estudia los proyectos de Trump, días antes de que cambie su composición."
+    },
+    {
+      "fecha": "Del 31 dic al 2 ene",
+      "texto": "Segunda tregua de 48 horas entre Rusia y Ucrania, con Zelenski avisando de un posible ataque masivo antes."
+    },
+    {
+      "fecha": "Viernes 1 ene",
+      "texto": "El salario mínimo en España sube un 5,3% hasta 1.286 euros al mes."
+    },
+    {
+      "fecha": "Viernes 1 ene",
+      "texto": "Polonia prolonga parte del paquete de precios de combustibles hasta finales de enero, mientras la subida del impuesto especial sobre carburantes podría sumar unos 0,3 puntos a la inflación."
+    }
+  ],
+  "generado": "2026-12-31T08:28+01:00"
+}
