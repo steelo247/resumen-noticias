@@ -1,37 +1,245 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Resumen</title>
-  <meta name="theme-color" content="#0e0f11">
-  <!-- iPhone: abrir a pantalla completa desde la pantalla de inicio -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Resumen">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=4">
-  <link rel="icon" href="icons/icon-192.png?v=4">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0f11">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Daily News">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=4">
+<link rel="icon" href="icons/icon-192.png?v=4">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Daily News</title>
+<meta name="claude:search" content="Borrador de una app personal para el móvil con un menú de inicio de cuatro botones grandes: noticias diarias, una calculadora de ingeniería estructural, un repaso diario de sueco y un panel de cartera de inversión. Tema oscuro azul marino con acentos dorados, parecido a una app de productividad o un panel personal.">
+<style>
+:root{color-scheme:dark;--bg:#0e0f11;--card:#17191c;--line:#25282d;--ink:#e8e6e1;--soft:#9a9ca1;--gold:#e0b354;--green:#6fcf97;--red:#eb6b5e;--r:16px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:0 16px 40px}
+h1{font-size:22px;margin:0;line-height:1.15}h2{font-size:13px;font-weight:600;color:var(--soft);margin:22px 0 8px;letter-spacing:.04em}
+button,input,select{font:inherit;color:inherit}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.view{display:none}.view.on{display:block}
+.note{font-size:13px;color:var(--soft);margin:6px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <header class="barra">
-    <button id="anterior" class="nav" aria-label="Día anterior">‹</button>
-    <div class="cabecera">
-      <h1 id="fecha">Cargando…</h1>
+
+<style>
+.top{display:flex;align-items:center;gap:12px;padding:calc(18px + env(safe-area-inset-top)) 0 6px}
+.top img{width:52px;height:52px;border-radius:12px}
+.top p{margin:0;color:var(--soft);font-size:14px}
+.hola{font-size:32px;font-weight:700;line-height:1.05;margin:18px 0 4px}
+.menu{display:grid;gap:12px;margin-top:18px}
+.tile{display:flex;align-items:center;gap:16px;padding:20px 18px;border-radius:20px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);min-height:96px;cursor:pointer;text-align:left;width:100%}
+.tile svg{flex:none;width:44px;height:44px}
+.tile b{display:block;font-size:20px}.tile span{color:var(--soft);font-size:14px}
+.tile:focus-visible,.back:focus-visible,.seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.t-news{background:linear-gradient(135deg,#2a2212,#17191c 70%);border-color:#3a3120}
+</style>
+<section class="view on" id="v-inicio">
+<main>
+  <div class="top"><img id="logo" alt="Logo Daily News"><div><h1>Daily News</h1><p id="hoy"></p></div></div>
+  <div class="hola">Buenos días</div>
+  <p class="note">Elige qué quieres hacer.</p>
+  <nav class="menu">
+    <a class="tile t-news" href="noticias.html">
+      <svg viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="26" rx="4" fill="none" stroke="#e0b354" stroke-width="3"/><path d="M12 17h20M12 23h20M12 29h12" stroke="#e0b354" stroke-width="3" stroke-linecap="round"/></svg>
+      <div><b>Noticias diarias</b><span>Tu resumen de hoy, el tiempo y la agenda</span></div></a>
+    <button class="tile" data-ir="winthrop">
+      <svg viewBox="0 0 44 44"><rect x="8" y="5" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="17" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="29" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><circle cx="14" cy="10" r="2" fill="#6fcf97"/><circle cx="14" cy="22" r="2" fill="#6fcf97"/><circle cx="14" cy="34" r="2" fill="#e0b354"/><path d="M20 10h11M20 22h11M20 34h11" stroke="#8fa3c7" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div><b>Winthrop</b><span>Calculadora rápida: vigas, zapatas y cargas</span></div></button>
+    <button class="tile" data-ir="sueco">
+      <svg viewBox="0 0 44 44"><rect x="5" y="10" width="34" height="24" rx="4" fill="#2b6cb0"/><path d="M15 10v24M5 22h34" stroke="#f6c945" stroke-width="5"/></svg>
+      <div><b>Sueco</b><span>10 palabras, una frase y un mini test</span></div></button>
+    <button class="tile" data-ir="cartera">
+      <svg viewBox="0 0 44 44"><path d="M8 34V24M17 34V18M26 34V21M35 34V11" stroke="#6fcf97" stroke-width="5" stroke-linecap="round"/><path d="M7 20l9-7 9 4 11-9" stroke="#e0b354" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <div><b>Cartera</b><span>Reequilibrio y proyección</span></div></button>
+  </nav>
+  <p class="note">Winthrop, Sueco y Cartera: versión de prueba con datos de ejemplo.</p>
+</main>
+</section>
+
+<style>
+.head{position:sticky;top:0;z-index:5;padding-top:calc(10px + env(safe-area-inset-top))!important;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -16px;padding:10px 12px;display:flex;align-items:center;gap:10px}
+.back{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer}
+.head h1{font-size:18px}.head span{margin-left:auto;font-size:13px;color:var(--gold)}
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.word{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;min-height:96px;text-align:left;width:100%}
+.word b{display:block;font-size:19px}.word i{font-style:normal;font-size:12px;color:var(--soft)}
+.word em{display:block;font-style:normal;color:var(--gold);margin-top:6px;visibility:hidden}
+.word.open em{visibility:visible}.word small{display:block;font-size:11px;color:var(--soft);margin-top:2px}
+.frase{border-left:3px solid var(--gold)}.frase b{font-size:19px;display:block}.frase p{margin:4px 0 0;color:var(--soft)}
+.q{margin-bottom:10px}.q p{margin:0 0 8px;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:#1f2226;cursor:pointer}
+.opt.ok{background:#1f3a2b;border-color:var(--green)}.opt.ko{background:#3a2020;border-color:var(--red)}
+</style>
+<section class="view" id="v-sueco">
+<main>
+  <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Sueco</h1><span id="racha"></span></div>
+  <p class="note">Ejemplo del día 1 · toca cada palabra para ver la traducción. Pronunciación aproximada.</p>
+  <h2>Palabras de hoy</h2>
+  <div class="words" id="palabras"></div>
+  <h2>Frase del día</h2>
+  <div class="card frase"><b>Kan du skicka ritningen till mig?</b><p>¿Puedes enviarme el plano?</p><p class="note">Útil el primer día en obra. «Ritningen» = «el plano»: en sueco el artículo va pegado al final.</p></div>
+  <h2>Mini test</h2>
+  <div id="test"></div>
+  <p class="note" id="nota-test"></p>
+</main>
+</section>
+
+<style>
+.seg{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:14px 0}
+.seg button{flex:1;min-height:44px;border:0;border-radius:10px;background:none;cursor:pointer;color:var(--soft)}
+.seg button.on{background:#262a30;color:var(--ink);font-weight:600}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.form label{font-size:13px;color:var(--soft);display:grid;gap:4px}
+.form input,.form select{font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:#101214;padding:8px 10px;width:100%}
+.form input:focus-visible,.form select:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.res>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.res b{display:block;font-size:24px}.res span{font-size:13px;color:var(--soft)}
+.bar{height:10px;border-radius:6px;background:#262a30;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;border-radius:6px}
+.verdict{margin-top:12px;font-weight:600}
+.pane{display:none}.pane.on{display:block}
+</style>
+<section class="view" id="v-winthrop">
+<main>
+  <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Winthrop · calculadora</h1></div>
+  <div class="seg" role="tablist">
+    <button class="on" data-pane="viga">Viga</button><button data-pane="zapata">Zapata</button><button data-pane="comb">Cargas</button>
+  </div>
+
+  <div class="pane on" id="p-viga">
+    <p class="note">Viga biapoyada con carga uniforme. Ejemplo: IPE 300 de 6 m.</p>
+    <div class="form">
+      <label>Carga q (kN/m)<input id="vq" type="number" inputmode="decimal" value="12"></label>
+      <label>Luz L (m)<input id="vl" type="number" inputmode="decimal" value="6"></label>
+      <label>E (GPa)<input id="ve" type="number" inputmode="decimal" value="210"></label>
+      <label>Inercia I (cm⁴)<input id="vi" type="number" inputmode="decimal" value="8360"></label>
+      <label>Flecha límite<select id="vlim"><option value="250">L/250</option><option value="300" selected>L/300</option><option value="400">L/400</option></select></label>
     </div>
-    <button id="siguiente" class="nav" aria-label="Día siguiente">›</button>
-  </header>
+    <div class="res" id="r-viga"></div>
+  </div>
 
-  <section id="frase" class="frase"></section>
+  <div class="pane" id="p-zapata">
+    <p class="note">Zapata cuadrada centrada: tamaño mínimo por tensión admisible.</p>
+    <div class="form">
+      <label>Axil N (kN)<input id="zn" type="number" inputmode="decimal" value="800"></label>
+      <label>σ admisible (kPa)<input id="zs" type="number" inputmode="decimal" value="200"></label>
+      <label>Peso propio (+%)<input id="zp" type="number" inputmode="decimal" value="10"></label>
+    </div>
+    <div class="res" id="r-zapata"></div>
+  </div>
 
-  <section id="tiempo" class="tiempo"></section>
+  <div class="pane" id="p-comb">
+    <p class="note">Combinaciones básicas del Eurocódigo (EN 1990) para una carga permanente y una variable.</p>
+    <div class="form">
+      <label>Permanente G (kN)<input id="cg" type="number" inputmode="decimal" value="250"></label>
+      <label>Variable Q (kN)<input id="cq" type="number" inputmode="decimal" value="120"></label>
+      <label>ψ2 (cuasipermanente)<input id="cp" type="number" inputmode="decimal" value="0.3" step="0.1"></label>
+    </div>
+    <div class="res" id="r-comb"></div>
+  </div>
+  <p class="note">Herramienta de comprobación rápida. No sustituye al cálculo del proyecto.</p>
+</main>
+</section>
 
-  <main id="contenido"></main>
+<section class="view" id="v-cartera">
+<main>
+  <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Cartera</h1></div>
+  <p class="note">Datos de ejemplo: cambia las cifras por las tuyas.</p>
+  <h2>Tu cartera hoy</h2>
+  <div class="form">
+    <label>MSCI World (€)<input id="kw" type="number" inputmode="decimal" value="8500"></label>
+    <label>Emergentes (€)<input id="ke" type="number" inputmode="decimal" value="1200"></label>
+    <label>Objetivo World (%)<input id="kp" type="number" inputmode="decimal" value="85"></label>
+    <label>Aportación mensual (€)<input id="kc" type="number" inputmode="decimal" value="300"></label>
+  </div>
+  <div id="reparto"></div>
+  <h2>Proyección</h2>
+  <div class="form">
+    <label>Rentabilidad anual (%)<input id="kr" type="number" inputmode="decimal" value="6" step="0.5"></label>
+    <label>Años<input id="ka" type="number" inputmode="decimal" value="20"></label>
+  </div>
+  <div class="card" style="margin-top:12px"><svg id="graf" width="100%" height="220" role="img" aria-label="Proyección de la cartera"></svg></div>
+  <div class="res" id="r-proy"></div>
+  <p class="note">La proyección usa una rentabilidad constante: es una estimación, no una previsión.</p>
+</main>
+</section>
 
-  <footer id="pie"></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const n=id=>parseFloat($(id).value)||0;
+const f=(x,d=0)=>x.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+$('logo').src='icons/apple-touch-icon.png?v=4';
+const hoy=new Date();
+$('hoy').textContent=hoy.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
 
-  <script src="app.js"></script>
+// --- navegación por hash ---
+const vistas=['inicio','sueco','winthrop','cartera'];
+function mostrar(){const v=vistas.includes(location.hash.slice(1))?location.hash.slice(1):'inicio';
+  vistas.forEach(x=>$('v-'+x).classList.toggle('on',x===v));scrollTo(0,0);if(v==='cartera')dibujar();}
+document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.ir==='inicio'?'':b.dataset.ir;if(b.dataset.ir==='inicio')mostrar();});
+addEventListener('hashchange',mostrar);
+
+// --- sueco ---
+const pal=[['betong','be-TONG','hormigón','Obra'],['armering','ar-MEH-ring','armadura','Obra'],['balk','balk','viga','Obra'],['pelare','PEH-la-re','pilar','Obra'],
+ ['ritning','RIIT-ning','plano (dibujo)','Trabajo'],['bygglov','BÜG-lov','licencia de obra','Trabajo'],['skyddshjälm','SHÜDS-yelm','casco de seguridad','Obra'],
+ ['glutenfri','glu-TEN-fri','sin gluten','Súper'],['kvitto','KVI-to','tique, recibo','Súper'],['Hur mycket kostar det?','hur MÜ-ke KOS-tar de','¿Cuánto cuesta?','Súper']];
+$('palabras').innerHTML=pal.map(([s,p,e,c])=>`<button class="word"><b>${s}</b><i>[${p}]</i><em>${e}</em><small>${c}</small></button>`).join('');
+$('palabras').onclick=e=>{const w=e.target.closest('.word');if(w)w.classList.toggle('open');};
+const test=[['¿Qué significa «balk»?',['viga','pilar','losa'],0],['¿Cómo se dice «hormigón»?',['armering','betong','bygglov'],1],['«Kan du skicka ritningen till mig?» significa…',['¿Dónde está la obra?','¿Puedes enviarme el plano?','¿Cuánto cuesta el plano?'],1]];
+let aciertos=0,hechas=0;
+$('test').innerHTML=test.map(([q,o],i)=>`<div class="card q"><p>${q}</p><div class="opts">${o.map((t,j)=>`<button class="opt" data-q="${i}" data-o="${j}">${t}</button>`).join('')}</div></div>`).join('');
+$('test').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;const q=+b.dataset.q,box=b.parentNode;if(box.dataset.done)return;box.dataset.done=1;hechas++;
+  const ok=+b.dataset.o===test[q][2];if(ok)aciertos++;b.classList.add(ok?'ok':'ko');if(!ok)box.children[test[q][2]].classList.add('ok');
+  if(hechas===test.length)$('nota-test').textContent=`Resultado: ${aciertos} de ${test.length}. Mañana, palabras nuevas y repaso de las que fallaste.`;};
+let racha=1;try{racha=+(localStorage.getItem('racha-sueco')||1)}catch(e){}
+$('racha').textContent=`Racha: ${racha} día${racha>1?'s':''}`;
+
+// --- winthrop ---
+document.querySelector('.seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id==='p-'+b.dataset.pane));};
+const caja=(v,t)=>`<div><b>${v}</b><span>${t}</span></div>`;
+function viga(){const q=n('vq'),L=n('vl'),E=n('ve')*1000,I=n('vi')*1e4,lim=n('vlim');
+  const M=q*L*L/8,V=q*L/2,d=E&&I?5*q*(L*1000)**4/(384*E*I):0,dl=L*1000/lim,u=dl?d/dl*100:0;
+  $('r-viga').innerHTML=caja(f(M,1)+' kN·m','Momento máximo (qL²/8)')+caja(f(V,1)+' kN','Cortante en apoyos (qL/2)')+caja(f(d,1)+' mm','Flecha (5qL⁴/384EI)')+caja(f(dl,1)+' mm','Límite L/'+lim)+
+  `<div style="grid-column:1/-1"><span>Aprovechamiento de flecha</span><div class="bar"><i style="width:${Math.min(u,100)}%;background:${u>100?'var(--red)':'var(--green)'}"></i></div><div class="verdict" style="color:${u>100?'var(--red)':'var(--green)'}">${u>100?'No cumple':'Cumple'} · ${f(u,0)} %</div></div>`;}
+function zapata(){const N=n('zn'),s=n('zs'),p=n('zp');const A=s?N*(1+p/100)/s:0,B=Math.ceil(Math.sqrt(A)*20)/20,sr=B?N*(1+p/100)/(B*B):0;
+  $('r-zapata').innerHTML=caja(f(A,2)+' m²','Área necesaria')+caja(f(B,2)+' m','Lado (redondeado a 5 cm)')+caja(f(sr,0)+' kPa','Tensión con ese lado')+caja(f(B,2)+' × '+f(B,2)+' m','Zapata propuesta');}
+function comb(){const G=n('cg'),Q=n('cq'),p=n('cp');
+  $('r-comb').innerHTML=caja(f(1.35*G+1.5*Q,1)+' kN','ELU: 1,35·G + 1,5·Q')+caja(f(G+Q,1)+' kN','ELS característica: G + Q')+caja(f(G+p*Q,1)+' kN','ELS cuasipermanente: G + ψ2·Q')+caja(f(G,1)+' kN','Solo permanente');}
+
+// --- cartera ---
+function reparto(){const W=n('kw'),E=n('ke'),pw=n('kp')/100,C=n('kc'),T=W+E;const aw=T?W/T:0;
+  const tras=T+C,compraW=Math.max(0,Math.min(C,tras*pw-W)),compraE=C-compraW,desv=(aw-pw)*100;
+  $('reparto').innerHTML=`<div class="card" style="margin-top:12px"><span class="note">Reparto actual · total ${f(T)} €</span>
+   <div class="bar" style="height:16px;display:flex"><i style="width:${aw*100}%;background:var(--gold);border-radius:0"></i><i style="width:${(1-aw)*100}%;background:#8fa3c7;border-radius:0"></i></div>
+   <p class="note">World ${f(aw*100,1)} % · Emergentes ${f((1-aw)*100,1)} % · objetivo ${f(pw*100,0)}/${f(100-pw*100,0)}</p>
+   <div class="verdict">${Math.abs(desv)<1?'Estás en tu reparto objetivo.':'Te desvías '+f(Math.abs(desv),1)+' puntos del objetivo.'}</div>
+   <p style="margin:6px 0 0">Este mes, de tus ${f(C)} €: <b style="color:var(--gold)">${f(compraW)} € a World</b> y <b style="color:#8fa3c7">${f(compraE)} € a Emergentes</b>.</p></div>`;}
+function serie(){const P=n('kw')+n('ke'),C=n('kc'),r=n('kr')/100/12,a=Math.max(1,Math.min(50,Math.round(n('ka'))));
+  const pts=[],apo=[];for(let y=0;y<=a;y++){const m=y*12,g=r?P*(1+r)**m+C*((1+r)**m-1)/r:P+C*m;pts.push(g);apo.push(P+C*m);}return{pts,apo,a};}
+function dibujar(){const s=$('graf'),W=s.clientWidth||320,H=220,{pts,apo,a}=serie(),max=Math.max(...pts)*1.08,pad=44;
+  const x=i=>pad+(W-pad-10)*i/a,y=v=>H-24-(H-40)*v/max,line=arr=>arr.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+  const ticks=[0,.5,1].map(t=>max/1.08*t);
+  s.innerHTML=ticks.map(v=>`<line x1="${pad}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#25282d"/><text x="${pad-6}" y="${y(v)+4}" fill="#9a9ca1" font-size="11" text-anchor="end">${f(v/1000)}k</text>`).join('')+
+   `<path d="${line(apo)}" fill="none" stroke="#8fa3c7" stroke-width="2" stroke-dasharray="5 4"/><path d="${line(pts)}" fill="none" stroke="#e0b354" stroke-width="3"/>`+
+   `<text x="${x(a)}" y="${H-6}" fill="#9a9ca1" font-size="11" text-anchor="end">${a} años</text><text x="${pad}" y="${H-6}" fill="#9a9ca1" font-size="11">hoy</text>`;
+  $('r-proy').innerHTML=caja(f(pts[a])+' €','Valor estimado en '+a+' años')+caja(f(apo[a])+' €','Total aportado')+caja(f(pts[a]-apo[a])+' €','Ganancia estimada')+caja(f(n('kr'),1)+' %','Rentabilidad anual supuesta');}
+const ro=new ResizeObserver(dibujar);ro.observe($('graf'));
+
+function todo(){viga();zapata();comb();reparto();dibujar();}
+document.addEventListener('input',todo);todo();mostrar();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
