@@ -1,0 +1,297 @@
+{
+  "fecha": "2027-01-01",
+  "titulo": "Viernes 1 de enero de 2027",
+  "semanal": false,
+  "frase": {
+    "texto": "Jehová te bendiga, y te guarde: Jehová haga resplandecer su rostro sobre ti, y haya de ti misericordia: Jehová alce sobre ti su rostro, y ponga en ti paz.",
+    "referencia": "Números 6:24-26"
+  },
+  "tema_del_dia": {
+    "titulo": "Cuba, tras el ataque de EE. UU.: Trump anticipa la salida de los Castro",
+    "texto": "Trump dice que espera que la familia Castro \"se vaya\" de Cuba y que \"todas las opciones\" siguen sobre la mesa, mientras Raúl Castro, en su primera declaración desde el ataque estadounidense, asegura que la isla superará todos los obstáculos. Según el Miami Herald, recogido por El Mundo, los contactos directos parecen avanzar, aunque siguen los problemas que frenaron un acuerdo durante el año.",
+    "fuente": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El PP fija la investidura de Alberto Núñez Feijóo para los días 12 y 13 de enero.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-pp-felicita-2027-referencias-ceuta-reivindica-empieza-ano-apasionante-futuro-escribir-20270101113937.html"
+            },
+            {
+              "texto": "El Congreso de la XVI Legislatura aprobará al empezar el año la constitución de los grupos parlamentarios y la distribución de escaños, requisitos previos al debate de investidura.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Entra en vigor el último hito de la reforma pactada en 2011: la edad legal de jubilación llega a los 67 años, mientras la edad efectiva media de retiro es de 65,4.",
+              "fuente": "El País",
+              "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html"
+            },
+            {
+              "texto": "La base máxima de cotización sube un 4,7% en 2027 hasta 5.341 euros mensuales (64.094 al año).",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2027/01/01/base-maxima-cotizacion-2027-salarios-altos-pagaran-cuota-extra-elevada-2026.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "La borrasca Eric traerá lluvia el sábado y nieve desde los 800 metros el domingo.",
+              "fuente": "ECOticias",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVpNZWU5SUhqSVVDOGVDcmpWZFpfMVZ3M0xaVEVaZnB4YlNWQmh5Q0pjXzRrMmtsbEJGcmxyMnJYUXdaWkl5YXl6T3JqTXg5M2V6N3JMMGJySVpsYmtMcnhjdFBBX3N2ZDlNYW5Ic3J5Zm9qdUFVY2tMX1VVdDNUY0RfN3dRdDNmQzVGM0dXT3cyZDRpTEVkdGlN?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg/1280px-View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Puente Nuevo Ronda",
+        "pagina": "https://commons.wikimedia.org/wiki/File:View_of_Puente_Nuevo_bridge_in_Ronda_Spain.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Muchos suecos se quedan sin ayuda pública a la electricidad (elstöd) correspondiente a diciembre.",
+              "fuente": "Nu.se",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtdnViRWdRR3NFeWZIOHd6dDJ4NjlLMFE4dUF5N0tBZlhTM0pPRHl1M2ZUNTRwbHZEZmRERXBpQnMxYUpRVDE1LU5WUVI2Y3JaMUlTWXhqeGhFWjRId3R1ZF9HN3VaMFY0ay1uM3NPenR1RG8?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg/1280px-AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Eskilstuna",
+        "pagina": "https://commons.wikimedia.org/wiki/File:AFC_Eskilstuna_firar_firar_vinsten_i_Gothia_cup_2022_03.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Polonia compra helicópteros para la Guardia Fronteriza por 71,5 millones de euros mediante un procedimiento de emergencia.",
+              "fuente": "TVP World",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaVpqSG0wOG1ucXB4SFMwX3BWZHduLWRTelV1N3ZkU1plak9XX0N2Umd4VmJtVFJwRkV4d1plemcxUk1uWE9XY0hPd3gtQVlvTm5zbE5iU0I0R2ZQNl9VYzBvVllxRGtwZk9KWnFZcktQbGxzZ2ZzX1JGdXdrQlNBWFZVVTJveWIyV0Rj?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La economía polaca se ralentizará en 2027, con un PIB que crecería por debajo del 3% y una inflación que se acelera.",
+              "fuente": "XYZ",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTm5TMERVUllTOGVwMFdnQUR2NWx2c2JnaDhZYVV6aVIwZlZiS2cwT0g1YloyZTBVc1JReEpUaFhmVWtwdHVHYXBibExrcmI1Znh1R1JEd1l5Ym1LTmdRNlZyR21EV1VlcU9QOV94ZlNiS0NzMnM1R25HQjQtUk8zY2dLNVlFWnpYSzg1NFo1dEp1ZmYtWHJvb1J5TVA?oc=5"
+            },
+            {
+              "texto": "El plan de defensa pierde 2.000 millones de zlotys, aunque Domański promete un año \"absolutamente récord\".",
+              "fuente": "Dziennik Narodowy",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjZWUmJwS0M5OGxDUVFjNU02WTBURUFCVDgtNXMzUk1vYkNsMHRiRWhCRmlGV1FMR3pIYXM1MnVod3pURnBLMk1RVHBxYjV0SHBhV1dnOEdSVkNLaHVFekpma1JwdHhPa3dJYjJHRUtGR0xDbFJTNzljZTd3WjlJRGJEN0ZJZTA5S0J2V3VqM0YzeFRsbm5PZjdpaUVSZ3lx?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg/1280px-Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Warsaw Old Town",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square.,_2026,_Warsaw,_Poland.jpg"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Macron, en su último discurso de Año Nuevo, afirma que \"la historia juzgará\" sus años en el cargo; las presidenciales francesas son el 11 y el 25 de abril y el traspaso será en mayo.",
+              "fuente": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Entra en vigor hoy la prohibición de la UE a las importaciones de gas natural licuado ruso.",
+              "fuente": "El Periódico",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXRISXJLQTZxVWhXcDA1RFVPTHQ0TTVZRnZwVGpPMm9ZenVlWUh2NXltRnQtdTFHOHE5SndqTnI4aDllaDVidE0wX2FpSjdzZFJtTlhIZ2JqZUhkVS1QMDdZZkp0ei03RDcwVkFBS1FYek5Sa29tZjBqZlZzU2JHb0xwd1QtX0dJd1cwR3diTDN3Yk5ONDNOMXUySDd6WUtqN3VIdWJGdFQ3cEZOeTZrQmF5WjdOSlFodlZnS0xQcElwLWRoYmR2V2NB?oc=5"
+            },
+            {
+              "texto": "El IPC de la eurozona arranca 2027 estancado en el 3,7%, lo que da margen al BCE para más subidas de tipos.",
+              "fuente": "El Economista",
+              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM2ZsOUo5aHVJQlVIbkVSa0NfX2ltX0cxODRsV0MxMEpzeWVjc2hCdzZ0QTlLSDNCcmYxdEMwc3EzdG1VakVZZDRnMmotWU5SM0VTdTlvMUhGZFFsVHgtSlFGcTJOTWlhVjljZ21XR2U5TnV4bUpPLXI3LUt6TEFjYU9sSEtoemZocENEeHkzc09oTU5Hbk5iS0xyY3ZwZzZweUtxYy1uSmQyYVB6U1ZENjVwSHdIcF9pN0kzcU9ySWdFZjdpcmY1NVgydEM1dm1iOV9UeWJrTEs3YXQ3c3A2cG1oOFRTNURXNDYzaHcwYkMweWhicUYyNVZYQzRPd2Jtb0UyNQ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Alfama%2C_Lisbon_%28DSC03367%29.jpg/1280px-Alfama%2C_Lisbon_%28DSC03367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Lisbon Alfama",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03367).jpg"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump firma la ley que prohíbe los coches chinos en EE. UU. durante al menos 15 años.",
+              "fuente": "PBS",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTJ4OGM3Tm5KalZwWGRRczVPYmJZOFk0LXdVTEtrQkZ4UkI0SEs4UHRHb004Rm1PYUlZRDdPQXVTMVNBNDFQSzNtYlgxMFBMQXdOb2tORG92MGZ6T3VZWkdFcGVfTnRreVVXWVBqeEJEdkZIc3FwZ2dLS2hIRU14ODFPYndsWlBVZWRadEdJUDl6YW94LTFRNlp6XzlfbVF0eTFvb1hJU0x2Q1V5d0tUQVQ2U1VFbU1DR2pHcldORTdvZlVMTEY0RGNxV3pvUjhCUzNNUnNn?oc=5"
+            },
+            {
+              "texto": "La comisión de planificación de Washington aprobó por 7 votos a 4 el campo de golf de Trump en DC, aunque un juez federal sigue bloqueando el proyecto.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+            },
+            {
+              "texto": "El Tribunal Supremo de California rechaza la petición de Newsom de conmutar las penas de los 548 condenados a muerte del estado.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "EE. UU. sube al 35% los aranceles a vehículos y autopartes de Canadá.",
+              "fuente": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            },
+            {
+              "texto": "China amenaza con represalias por el veto a sus coches, con baterías, minerales y tierras raras como posibles armas de presión.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/economia/2027/01/01/6b378699e9cf4af01d8b456f.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Los demócratas de la Cámara de Representantes preparan una agenda climática bipartidista para 2027.",
+              "fuente": "Inside Climate News",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUDRWZmRXN2tiX0tuY1UzOTJOVTJLZU42N3QwQ3NQdV92UEE2dVlXZS1MTWRWbTJ3N0NXVmFVZUtyNzAyaDBUVFllVnd5aEgyY3hvVEJsdVBtYV9JaEtHaXdxbkRnRTJ6YjBmckVieUxRVlpPdUtaVDFGcHBMT0lMcy1lTnhIN3h0ck04dnFQTlhSWElOYWc?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach%2C_March_2018.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach%2C_March_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Golden Gate Bridge",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: Wall Street despide 2026 con lecturas dispares, pues El Economista habla de su peor año desde 2022 por las dudas sobre la IA y el regreso de las subidas de tipos, mientras Business Insider lo da en positivo con récords y sustos.",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVDc4S2FEcGpNRTFFdnRaYXlLRnJCZFhYcDZRSXF6Rzdoa3NKOG92TEZUOHdOc2lRNjRMUlhJM2JIVS01MktkZE1QWFpCam5EQV9QSVdqWTIyckVVU1ZQbGlUb0RMaTllbnNKRkdfcFhvYm1Cc1FmTTdNSHJDbjhMM201Z2dkMTIyV0JVSnRESEQwT1JXZzVHdHcxRTU4VHBhaWVjY1A4RDFPUzUxVFhybzdZZDdZak1BNWYzT01ual9XZ3RRQjVpQTYtdng0d3FTVnlVSFBBbmt0Z0pxTk1uNGtHMFYzUjc3X2toMmhMLUdTdTVPWUJ1OFlxT1FOQmNPam51a0k1Y2dBaGdERzl4UnhfY0rSAf8B?oc=5"
+    },
+    {
+      "texto": "Emergentes: las bolsas emergentes encaminan su cuarto año seguido de ganancias y cierran 2026 al alza, con el petróleo —casi un 50% más en el año— como principal foco de riesgo.",
+      "fuente": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5"
+    },
+    {
+      "texto": "Euríbor: diciembre cierra con una media del 3,335%, la más alta desde julio de 2024, lo que encarece las hipotecas variables, con subidas de hasta 181 euros al mes en las cuotas.",
+      "fuente": "Expansión",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUxvN0twNm5LRDZZazFOODYxZW01c0xQMVVBSE4tX2ZVRVItdkxDUDA0aU9SUXZJOTJ5UHBiYzNZUHR5V2dQZU11bzdhV3gwYWM4WGJKRnljWjhBN09ONk1VMHNvcFdPZHE5VWd0QmJ0MFpxVjBzQ1Y4UTZmWTZoc1p2bGVpeXZwcjV4OFhRY0dwVWRyQ21Dc1NjRmhKanJWekJWUEptYzhRZ9IBqgFB?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el día de Año Nuevo es cuando la electricidad resulta más barata, según Oskarshamns-Nytt.",
+      "fuente": "Oskarshamns-Nytt",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmk3UzRzR1duWWVDQ0ZxSHBDTUNuZXdNaGd2aS1zQ3JJanVlU3VEOERsdE8wNklXWmR1SVJvODNyQW1LdU1lQVNhR0xyWGxZNjJqZ3ZSLVNQMlZHNFJHeUtVR2UxVnhsT2pyRFNLaVFmR2ZlUkVlV2hhV0lSbUdPZHJySGg0QWZsSlVkN3lwSmpsMDBu?oc=5"
+    },
+    {
+      "texto": "Mudanza a Suecia: desde el cambio de año es obligatorio que haya recogida de reciclaje cerca del hogar, y cada municipio lo resuelve a su manera (en Umeå, cuatro contenedores por hogar).",
+      "fuente": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-funkar-nya-sopsorteringen-ny-lag-fran-arsskiftet"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "Brasil registra el nivel más bajo de deforestación desde que hay mediciones tanto en la Amazonía como en el Cerrado: la Amazonía perdió 1.288 millas cuadradas entre julio de 2025 y julio de 2026, un 42% menos.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "imagen": ""
+    },
+    {
+      "texto": "Dos caracales árabes vuelven a una reserva de Arabia Saudí, donde la especie no se registraba en el noroeste desde los años 90, en el primer depredador reintroducido por el programa ReWild Arabia.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "imagen": ""
+    },
+    {
+      "texto": "Un extracto de hojas de fresa, ricas en polifenoles antioxidantes, mejoró el movimiento y redujo el daño neuronal en ratones con síntomas parecidos al párkinson.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "imagen": ""
+    },
+    {
+      "texto": "Mark Allison, de Northumberland, había corrido una media maratón cada día del año y tenía previsto completar la 365.ª el 31 de diciembre, con unos 10.300 dólares recaudados para un hospicio.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Viernes 1 ene",
+      "texto": "El salario mínimo en España sube un 5,3% hasta 1.286 euros al mes."
+    },
+    {
+      "fecha": "Viernes 1 ene",
+      "texto": "Entra en vigor la prohibición de la UE a las importaciones de gas natural licuado ruso."
+    },
+    {
+      "fecha": "Viernes 1 ene",
+      "texto": "Polonia prolonga parte del paquete de precios de combustibles hasta finales de enero; la subida del impuesto especial podría sumar unos 0,3 puntos a la inflación."
+    },
+    {
+      "fecha": "Hasta el sábado 2 ene",
+      "texto": "Termina la tregua de Año Nuevo entre Rusia y Ucrania, con el precedente de la de Navidad invitando al pesimismo."
+    },
+    {
+      "fecha": "Sábado 2 y domingo 3 ene",
+      "texto": "La borrasca Eric trae lluvia el sábado y nieve desde los 800 metros el domingo en España."
+    },
+    {
+      "fecha": "Martes 12 y miércoles 13 ene",
+      "texto": "Debate de investidura de Alberto Núñez Feijóo en el Congreso."
+    }
+  ],
+  "generado": "2027-01-01T12:42+01:00"
+}
