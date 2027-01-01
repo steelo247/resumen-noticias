@@ -43,8 +43,6 @@ button,input,select{font:inherit;color:inherit}
 <section class="view on" id="v-inicio">
 <main>
   <div class="top"><img id="logo" alt="Logo Daily News"><div><h1>Daily News</h1><p id="hoy"></p></div></div>
-  <div class="hola">Buenos días</div>
-  <p class="note">Elige qué quieres hacer.</p>
   <nav class="menu">
     <a class="tile t-news" href="noticias.html">
       <svg viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="26" rx="4" fill="none" stroke="#e0b354" stroke-width="3"/><path d="M12 17h20M12 23h20M12 29h12" stroke="#e0b354" stroke-width="3" stroke-linecap="round"/></svg>
@@ -59,7 +57,6 @@ button,input,select{font:inherit;color:inherit}
       <svg viewBox="0 0 44 44"><path d="M8 34V24M17 34V18M26 34V21M35 34V11" stroke="#6fcf97" stroke-width="5" stroke-linecap="round"/><path d="M7 20l9-7 9 4 11-9" stroke="#e0b354" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
       <div><b>Cartera</b><span>Reequilibrio y proyección</span></div></button>
   </nav>
-  <p class="note">Winthrop, Sueco y Cartera: versión de prueba con datos de ejemplo.</p>
 </main>
 </section>
 
@@ -77,18 +74,23 @@ button,input,select{font:inherit;color:inherit}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
 .opt{min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:#1f2226;cursor:pointer}
 .opt.ok{background:#1f3a2b;border-color:var(--green)}.opt.ko{background:#3a2020;border-color:var(--red)}
+.leccion{margin-top:14px;font-size:22px;font-weight:700}.leccion span{display:block;font-size:13px;font-weight:600;color:var(--gold)}
+.hecho{display:block;width:100%;min-height:52px;margin-top:20px;border-radius:14px;border:0;background:var(--gold);color:#1a1408;font-weight:700;font-size:17px;cursor:pointer}
+.hecho:disabled{background:#1f3a2b;color:var(--green);cursor:default}.hecho:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
 <section class="view" id="v-sueco">
 <main>
   <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Sueco</h1><span id="racha"></span></div>
-  <p class="note">Ejemplo del día 1 · toca cada palabra para ver la traducción. Pronunciación aproximada.</p>
+  <div class="leccion" id="leccion"></div>
   <h2>Palabras de hoy</h2>
   <div class="words" id="palabras"></div>
   <h2>Frase del día</h2>
-  <div class="card frase"><b>Kan du skicka ritningen till mig?</b><p>¿Puedes enviarme el plano?</p><p class="note">Útil el primer día en obra. «Ritningen» = «el plano»: en sueco el artículo va pegado al final.</p></div>
+  <div class="card frase" id="frase"></div>
   <h2>Mini test</h2>
   <div id="test"></div>
   <p class="note" id="nota-test"></p>
+  <button class="hecho" id="hecho">✓ He hecho el ejercicio de hoy</button>
+  <p class="note" id="estado" style="text-align:center"></p>
 </main>
 </section>
 
@@ -172,6 +174,7 @@ button,input,select{font:inherit;color:inherit}
 </main>
 </section>
 
+<script src="sueco.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -188,20 +191,49 @@ function mostrar(){const v=vistas.includes(location.hash.slice(1))?location.hash
 document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.ir==='inicio'?'':b.dataset.ir;if(b.dataset.ir==='inicio')mostrar();});
 addEventListener('hashchange',mostrar);
 
-// --- sueco ---
-const pal=[['betong','be-TONG','hormigón','Obra'],['armering','ar-MEH-ring','armadura','Obra'],['balk','balk','viga','Obra'],['pelare','PEH-la-re','pilar','Obra'],
- ['ritning','RIIT-ning','plano (dibujo)','Trabajo'],['bygglov','BÜG-lov','licencia de obra','Trabajo'],['skyddshjälm','SHÜDS-yelm','casco de seguridad','Obra'],
- ['glutenfri','glu-TEN-fri','sin gluten','Súper'],['kvitto','KVI-to','tique, recibo','Súper'],['Hur mycket kostar det?','hur MÜ-ke KOS-tar de','¿Cuánto cuesta?','Súper']];
-$('palabras').innerHTML=pal.map(([s,p,e,c])=>`<button class="word"><b>${s}</b><i>[${p}]</i><em>${e}</em><small>${c}</small></button>`).join('');
+// --- sueco: una lección por día; avanza al día siguiente de marcarla como hecha ---
+const L=window.LECCIONES||[];
+const dia=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const HOY=dia(new Date()),AYER=dia(new Date(Date.now()-864e5));
+let st={leccion:0,ultimo:'',racha:0,total:0,avanzar:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem('sueco-estado')||'{}'))}catch(e){}
+const guardar=()=>{try{localStorage.setItem('sueco-estado',JSON.stringify(st))}catch(e){}};
+if(st.avanzar&&st.ultimo!==HOY&&L.length){st.leccion=(st.leccion+1)%L.length;st.avanzar=false;guardar();}
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mezcla=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+let test=[];
+function pregunta(lec,i,alReves){const w=lec.palabras[i],otras=mezcla(lec.palabras.filter((_,j)=>j!==i)).slice(0,2);
+  const ops=mezcla([w,...otras]);return alReves?[`¿Cómo se dice «${w[2]}»?`,ops.map(o=>o[0]),ops.indexOf(w)]:[`¿Qué significa «${w[0]}»?`,ops.map(o=>o[2]),ops.indexOf(w)];}
+function sueco(){
+  if(!L.length)return;
+  const lec=L[st.leccion],n=st.leccion+1;
+  $('leccion').innerHTML=`<span>Día ${n} de ${L.length}</span>${esc(lec.tema)}`;
+  $('palabras').innerHTML=lec.palabras.map(([s,p,e])=>`<button class="word"><b>${esc(s)}</b><i>[${esc(p)}]</i><em>${esc(e)}</em></button>`).join('');
+  $('frase').innerHTML=`<b>${esc(lec.frase[0])}</b><p>${esc(lec.frase[1])}</p><p class="note">${esc(lec.frase[2])}</p>`;
+  const idx=mezcla([...lec.palabras.keys()]);
+  test=[pregunta(lec,idx[0],false),pregunta(lec,idx[1],true)];
+  if(st.leccion>0){const prev=L[st.leccion-1];const q=pregunta(prev,Math.floor(Math.random()*prev.palabras.length),false);q[0]='Repaso: '+q[0];test.push(q);}
+  else test.push(pregunta(lec,idx[2],false));
+  $('test').innerHTML=test.map(([q,o],i)=>`<div class="card q"><p>${esc(q)}</p><div class="opts">${o.map((t,j)=>`<button class="opt" data-q="${i}" data-o="${j}">${esc(t)}</button>`).join('')}</div></div>`).join('');
+  aciertos=0;hechas=0;$('nota-test').textContent='';
+  estado();
+}
+function estado(){
+  const viva=(st.ultimo===HOY||st.ultimo===AYER)?st.racha:0;
+  $('racha').textContent=`Racha: ${viva} día${viva===1?'':'s'}`;
+  const hecho=st.ultimo===HOY,sig=L[(st.leccion+1)%L.length];
+  $('hecho').disabled=hecho;
+  $('hecho').textContent=hecho?'✓ Hecho hoy':'✓ He hecho el ejercicio de hoy';
+  $('estado').textContent=hecho?`Mañana: ${sig?sig.tema:''}. Llevas ${st.total} lección${st.total===1?'':'es'} completada${st.total===1?'':'s'}.`
+    :(st.total?`Llevas ${st.total} lección${st.total===1?'':'es'} completada${st.total===1?'':'s'}.`:'');
+}
+$('hecho').onclick=()=>{if(st.ultimo===HOY)return;st.racha=st.ultimo===AYER?st.racha+1:1;st.total++;st.ultimo=HOY;st.avanzar=true;guardar();estado();};
 $('palabras').onclick=e=>{const w=e.target.closest('.word');if(w)w.classList.toggle('open');};
-const test=[['¿Qué significa «balk»?',['viga','pilar','losa'],0],['¿Cómo se dice «hormigón»?',['armering','betong','bygglov'],1],['«Kan du skicka ritningen till mig?» significa…',['¿Dónde está la obra?','¿Puedes enviarme el plano?','¿Cuánto cuesta el plano?'],1]];
 let aciertos=0,hechas=0;
-$('test').innerHTML=test.map(([q,o],i)=>`<div class="card q"><p>${q}</p><div class="opts">${o.map((t,j)=>`<button class="opt" data-q="${i}" data-o="${j}">${t}</button>`).join('')}</div></div>`).join('');
 $('test').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;const q=+b.dataset.q,box=b.parentNode;if(box.dataset.done)return;box.dataset.done=1;hechas++;
   const ok=+b.dataset.o===test[q][2];if(ok)aciertos++;b.classList.add(ok?'ok':'ko');if(!ok)box.children[test[q][2]].classList.add('ok');
-  if(hechas===test.length)$('nota-test').textContent=`Resultado: ${aciertos} de ${test.length}. Mañana, palabras nuevas y repaso de las que fallaste.`;};
-let racha=1;try{racha=+(localStorage.getItem('racha-sueco')||1)}catch(e){}
-$('racha').textContent=`Racha: ${racha} día${racha>1?'s':''}`;
+  if(hechas===test.length)$('nota-test').textContent=`Resultado: ${aciertos} de ${test.length}.`;};
+sueco();
 
 // --- winthrop ---
 document.querySelector('.seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;
