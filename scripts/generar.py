@@ -21,6 +21,10 @@ import feedparser
 
 sys.path.insert(0, str(Path(__file__).parent))
 from fuentes import FUENTES, HORAS, HORAS_POR_REGION, LUGARES, MAX_POR_FEED  # noqa: E402
+try:
+    from fuentes import FOTOS_FIJAS
+except ImportError:
+    FOTOS_FIJAS = {}
 
 MODELO = "claude-sonnet-5-5"
 ZONA = ZoneInfo("Europe/Madrid")
@@ -73,7 +77,7 @@ def leer_feeds() -> str:
                 if not titulo or clave in vistos:
                     continue
                 vistos.add(clave)
-                resumen = limpiar(e.get("summary", ""))
+                resumen = limpiar(e.get("summary", ""), 160)  # entradilla corta: abarata el resumen
                 img = imagen_entrada(e) if region == "Positivas" else ""
                 img = f" [img: {img}]" if img else ""
                 lineas.append(f"- [{medio}] {titulo} — {resumen} <{e.get('link', '')}>{img}")
@@ -87,6 +91,8 @@ def leer_feeds() -> str:
 
 def foto_lugar(region: str, hoy: datetime) -> dict | None:
     """Busca en Wikimedia Commons una foto horizontal de un lugar de la región."""
+    if region in FOTOS_FIJAS:
+        return FOTOS_FIJAS[region]
     lugares = LUGARES.get(region)
     if not lugares:
         return None
@@ -307,7 +313,7 @@ def main():
     if "--si-falta" in sys.argv and (DATA / f"{hoy.date()}.json").exists():
         print(f"Ya existe el resumen de {hoy.date()}: no hago nada.")
         return
-    semanal = "--semanal" in sys.argv or hoy.weekday() == 6
+    semanal = "--semanal" in sys.argv  # los domingos también es un resumen normal
     titulares = leer_feeds()
     datos = pedir_resumen(titulares, hoy, semanal)
     datos["generado"] = hoy.isoformat(timespec="minutes")

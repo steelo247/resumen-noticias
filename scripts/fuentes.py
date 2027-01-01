@@ -79,6 +79,11 @@ LUGARES = {
 }
 
 # Máximo de titulares por feed (controla el coste: más titulares = más tokens).
-MAX_POR_FEED = 12
+MAX_POR_FEED = 8
 # Solo noticias de las últimas N horas.
 HORAS = 30
+
+
+# Fotos fijas de cabecera por región (si una región está aquí, se usa siempre esta foto
+# en vez de buscar una distinta cada día). Formato: {"url":..., "lugar":..., "pagina":...}
+FOTOS_FIJAS = {}

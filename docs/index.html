@@ -38,6 +38,16 @@ button,input,select{font:inherit;color:inherit}
 .tile svg{flex:none;width:44px;height:44px}
 .tile b{display:block;font-size:20px}.tile span{color:var(--soft);font-size:14px}
 .tile:focus-visible,.back:focus-visible,.seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.divisa{display:block;cursor:default}
+.d-top{display:flex;align-items:center;gap:16px}
+.d-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin-top:14px}
+.d-in{display:flex;align-items:center;border:1px solid var(--line);background:#101214;border-radius:14px;padding:0 14px;min-height:56px}
+.d-in:focus-within{outline:2px solid var(--gold);outline-offset:1px}
+.d-in input{border:0;background:none;font-size:24px;font-weight:700;width:100%;min-width:0;outline:none;padding:8px 0}
+.d-in span{color:var(--soft);font-weight:600}
+.d-in input::-webkit-inner-spin-button,.d-in input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.d-in input{-moz-appearance:textfield}
+.d-eq{color:var(--soft);font-size:20px}
+.d-out{font-size:24px;font-weight:700;color:var(--gold);text-align:right;overflow-wrap:anywhere}
 .t-news{background:linear-gradient(135deg,#2a2212,#17191c 70%);border-color:#3a3120}
 </style>
 <section class="view on" id="v-inicio">
@@ -49,13 +59,25 @@ button,input,select{font:inherit;color:inherit}
       <div><b>Noticias diarias</b><span>Tu resumen de hoy, el tiempo y la agenda</span></div></a>
     <button class="tile" data-ir="winthrop">
       <svg viewBox="0 0 44 44"><rect x="8" y="5" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="17" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="29" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><circle cx="14" cy="10" r="2" fill="#6fcf97"/><circle cx="14" cy="22" r="2" fill="#6fcf97"/><circle cx="14" cy="34" r="2" fill="#e0b354"/><path d="M20 10h11M20 22h11M20 34h11" stroke="#8fa3c7" stroke-width="2.5" stroke-linecap="round"/></svg>
-      <div><b>Winthrop</b><span>Calculadora rápida: vigas, zapatas y cargas</span></div></button>
+      <div><b>Winthrop</b><span>Zapatas, pilares, cargas y vigas</span></div></button>
     <button class="tile" data-ir="sueco">
       <svg viewBox="0 0 44 44"><rect x="5" y="10" width="34" height="24" rx="4" fill="#2b6cb0"/><path d="M15 10v24M5 22h34" stroke="#f6c945" stroke-width="5"/></svg>
       <div><b>Sueco</b><span>10 palabras, una frase y un mini test</span></div></button>
     <button class="tile" data-ir="cartera">
       <svg viewBox="0 0 44 44"><path d="M8 34V24M17 34V18M26 34V21M35 34V11" stroke="#6fcf97" stroke-width="5" stroke-linecap="round"/><path d="M7 20l9-7 9 4 11-9" stroke="#e0b354" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
       <div><b>Cartera</b><span>Reequilibrio y proyección</span></div></button>
+    <div class="tile divisa">
+      <div class="d-top">
+        <svg viewBox="0 0 44 44"><circle cx="15" cy="16" r="11" fill="#17191c" stroke="#e0b354" stroke-width="2.5"/><text x="15" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#e0b354" font-family="system-ui">kr</text><circle cx="30" cy="29" r="11" fill="#17191c" stroke="#8fa3c7" stroke-width="2.5"/><text x="30" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#8fa3c7" font-family="system-ui">€</text></svg>
+        <div><b>Corona ⇄ Euro</b><span id="tile-divisa">Cargando el cambio…</span></div>
+      </div>
+      <div class="d-row">
+        <label class="d-in"><input id="hsek" type="number" inputmode="decimal" placeholder="0" aria-label="Coronas suecas"><span>kr</span></label>
+        <span class="d-eq">=</span>
+        <output class="d-out" id="heur">0,00 €</output>
+      </div>
+      <p class="note" id="d-nota"></p>
+    </div>
   </nav>
 </main>
 </section>
@@ -113,22 +135,10 @@ button,input,select{font:inherit;color:inherit}
 <main>
   <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Winthrop · calculadora</h1></div>
   <div class="seg" role="tablist">
-    <button class="on" data-pane="viga">Viga</button><button data-pane="zapata">Zapata</button><button data-pane="comb">Cargas</button>
+    <button class="on" data-pane="zapata">Zapata</button><button data-pane="pilar">Pilar</button><button data-pane="comb">Cargas</button><button data-pane="viga">Viga</button>
   </div>
 
-  <div class="pane on" id="p-viga">
-    <p class="note">Viga biapoyada con carga uniforme. Ejemplo: IPE 300 de 6 m.</p>
-    <div class="form">
-      <label>Carga q (kN/m)<input id="vq" type="number" inputmode="decimal" value="12"></label>
-      <label>Luz L (m)<input id="vl" type="number" inputmode="decimal" value="6"></label>
-      <label>E (GPa)<input id="ve" type="number" inputmode="decimal" value="210"></label>
-      <label>Inercia I (cm⁴)<input id="vi" type="number" inputmode="decimal" value="8360"></label>
-      <label>Flecha límite<select id="vlim"><option value="250">L/250</option><option value="300" selected>L/300</option><option value="400">L/400</option></select></label>
-    </div>
-    <div class="res" id="r-viga"></div>
-  </div>
-
-  <div class="pane" id="p-zapata">
+  <div class="pane on" id="p-zapata">
     <p class="note">Zapata cuadrada centrada: tamaño mínimo por tensión admisible.</p>
     <div class="form">
       <label>Axil N (kN)<input id="zn" type="number" inputmode="decimal" value="800"></label>
@@ -136,6 +146,18 @@ button,input,select{font:inherit;color:inherit}
       <label>Peso propio (+%)<input id="zp" type="number" inputmode="decimal" value="10"></label>
     </div>
     <div class="res" id="r-zapata"></div>
+  </div>
+
+  <div class="pane" id="p-pilar">
+    <p class="note">Predimensionado de pilar cuadrado de hormigón armado a compresión (EC2, sin pandeo).</p>
+    <div class="form">
+      <label>Axil de cálculo NEd (kN)<input id="pn" type="number" inputmode="decimal" value="1800"></label>
+      <label>fck hormigón (MPa)<input id="pf" type="number" inputmode="decimal" value="30"></label>
+      <label>Cuantía de acero (%)<input id="pr" type="number" inputmode="decimal" value="1" step="0.5"></label>
+      <label>fyk acero (MPa)<input id="py" type="number" inputmode="decimal" value="500"></label>
+      <label>Factor por excentricidad<input id="pk" type="number" inputmode="decimal" value="1.2" step="0.1"></label>
+    </div>
+    <div class="res" id="r-pilar"></div>
   </div>
 
   <div class="pane" id="p-comb">
@@ -147,6 +169,18 @@ button,input,select{font:inherit;color:inherit}
     </div>
     <div class="res" id="r-comb"></div>
   </div>
+  <div class="pane" id="p-viga">
+    <p class="note">Viga biapoyada con carga uniforme. Ejemplo: IPE 300 de 6 m.</p>
+    <div class="form">
+      <label>Carga q (kN/m)<input id="vq" type="number" inputmode="decimal" value="12"></label>
+      <label>Luz L (m)<input id="vl" type="number" inputmode="decimal" value="6"></label>
+      <label>E (GPa)<input id="ve" type="number" inputmode="decimal" value="210"></label>
+      <label>Inercia I (cm⁴)<input id="vi" type="number" inputmode="decimal" value="8360"></label>
+      <label>Flecha límite<select id="vlim"><option value="250">L/250</option><option value="300" selected>L/300</option><option value="400">L/400</option></select></label>
+    </div>
+    <div class="res" id="r-viga"></div>
+  </div>
+
   <p class="note">Herramienta de comprobación rápida. No sustituye al cálculo del proyecto.</p>
 </main>
 </section>
@@ -246,6 +280,10 @@ function viga(){const q=n('vq'),L=n('vl'),E=n('ve')*1000,I=n('vi')*1e4,lim=n('vl
   `<div style="grid-column:1/-1"><span>Aprovechamiento de flecha</span><div class="bar"><i style="width:${Math.min(u,100)}%;background:${u>100?'var(--red)':'var(--green)'}"></i></div><div class="verdict" style="color:${u>100?'var(--red)':'var(--green)'}">${u>100?'No cumple':'Cumple'} · ${f(u,0)} %</div></div>`;}
 function zapata(){const N=n('zn'),s=n('zs'),p=n('zp');const A=s?N*(1+p/100)/s:0,B=Math.ceil(Math.sqrt(A)*20)/20,sr=B?N*(1+p/100)/(B*B):0;
   $('r-zapata').innerHTML=caja(f(A,2)+' m²','Área necesaria')+caja(f(B,2)+' m','Lado (redondeado a 5 cm)')+caja(f(sr,0)+' kPa','Tensión con ese lado')+caja(f(B,2)+' × '+f(B,2)+' m','Zapata propuesta');}
+function pilar(){const N=n('pn'),fcd=n('pf')/1.5,r=n('pr')/100,sd=Math.min(n('py')/1.15,400),k=n('pk')||1;
+  const Ac=(fcd+r*sd)?k*N*1000/(fcd+r*sd):0,b=Math.max(250,Math.ceil(Math.sqrt(Ac)/50)*50),As=r*b*b,NRd=(b*b*fcd+As*sd)/1000,u=NRd?k*N/NRd*100:0;
+  $('r-pilar').innerHTML=caja(f(Ac/100,0)+' cm²','Área de hormigón necesaria')+caja(f(b/10,0)+' × '+f(b/10,0)+' cm','Pilar propuesto (mín. 25 cm)')+caja(f(As/100,1)+' cm²','Armadura longitudinal')+caja(f(NRd,0)+' kN','Axil resistente N<sub>Rd</sub>')+
+  `<div style="grid-column:1/-1"><span>Aprovechamiento (k·N<sub>Ed</sub> / N<sub>Rd</sub>)</span><div class="bar"><i style="width:${Math.min(u,100)}%;background:${u>100?'var(--red)':'var(--green)'}"></i></div><div class="verdict" style="color:${u>100?'var(--red)':'var(--green)'}">${u>100?'No cumple':'Cumple'} · ${f(u,0)} %</div></div>`;}
 function comb(){const G=n('cg'),Q=n('cq'),p=n('cp');
   $('r-comb').innerHTML=caja(f(1.35*G+1.5*Q,1)+' kN','ELU: 1,35·G + 1,5·Q')+caja(f(G+Q,1)+' kN','ELS característica: G + Q')+caja(f(G+p*Q,1)+' kN','ELS cuasipermanente: G + ψ2·Q')+caja(f(G,1)+' kN','Solo permanente');}
 
@@ -268,7 +306,27 @@ function dibujar(){const s=$('graf'),W=s.clientWidth||320,H=220,{pts,apo,a}=seri
   $('r-proy').innerHTML=caja(f(pts[a])+' €','Valor estimado en '+a+' años')+caja(f(apo[a])+' €','Total aportado')+caja(f(pts[a]-apo[a])+' €','Ganancia estimada')+caja(f(n('kr'),1)+' %','Rentabilidad anual supuesta');}
 const ro=new ResizeObserver(dibujar);ro.observe($('graf'));
 
-function todo(){viga();zapata();comb();reparto();dibujar();}
+// --- divisa: cambio oficial del BCE (Frankfurter), guardado por si no hay conexión ---
+let tasa=null,tasaFecha='',tasaNota='';
+try{const c=JSON.parse(localStorage.getItem('divisa')||'null');if(c){tasa=c.tasa;tasaFecha=c.fecha;}}catch(e){}
+function divisa(){
+  if(!tasa){$('tile-divisa').textContent='Sin cambio disponible';return;}
+  const v=n('hsek');
+  $('heur').textContent=f(v/tasa,2)+' €';
+  $('tile-divisa').textContent=`1 € = ${f(tasa,2)} kr · 100 kr = ${f(100/tasa,2)} €`;
+  $('d-nota').textContent=`Cambio oficial del BCE${tasaFecha?' del '+new Date(tasaFecha+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'long'}):''}${tasaNota}`;
+}
+async function cargarTasa(){
+  const urls=['https://api.frankfurter.dev/v1/latest?base=EUR&symbols=SEK','https://api.frankfurter.app/latest?from=EUR&to=SEK'];
+  for(const u of urls){try{const r=await fetch(u);if(!r.ok)continue;const d=await r.json();
+    if(d.rates&&d.rates.SEK){tasa=d.rates.SEK;tasaFecha=d.date||'';tasaNota='';try{localStorage.setItem('divisa',JSON.stringify({tasa,fecha:tasaFecha}))}catch(e){}divisa();return;}}catch(e){}}
+  if(!tasa){tasa=11.2;tasaNota=' · sin conexión: cambio aproximado de ejemplo';}
+  else tasaNota=' · sin conexión: último cambio guardado';
+  divisa();
+}
+cargarTasa();
+
+function todo(){viga();zapata();pilar();comb();reparto();dibujar();divisa();}
 document.addEventListener('input',todo);todo();mostrar();
 }
 </script>

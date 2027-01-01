@@ -16,11 +16,25 @@ const lista = (items) => `<ul>${(items || []).map((it) =>
 const bloque = (titulo, interior, clase = "", abierto = true) =>
   `<details class="${clase}" ${abierto ? "open" : ""}><summary>${titulo}</summary><div class="cuerpo">${interior}</div></details>`;
 
-// Foto de cabecera de cada región (Wikimedia Commons)
+// Fotos fijas elegidas para algunas regiones (las demás usan la foto del resumen).
+const FOTOS_FIJAS = {
+  "España": { url: "fotos/madrid.jpg", lugar: "Parque El Capricho, Madrid", credito: "Foto: Antonello Dellanotte" },
+  "Polonia": { url: "fotos/poznan.jpg", lugar: "Stary Rynek, Poznań", credito: "Foto: wielkapolskaciekawie.pl" },
+  "Suecia": { url: "fotos/estocolmo.jpg", lugar: "Estocolmo en invierno", credito: "" },
+  "EE. UU.": { url: "fotos/manhattan.jpg", lugar: "Manhattan desde el Rockefeller Center", credito: "" },
+  "Unión Europea": { url: "fotos/belgica.jpg", lugar: "Dinant, Bélgica", credito: "" },
+};
+
+const norm = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u036f.\s]/g, "").toLowerCase();
+const ALIAS = { ue: "Unión Europea", eeuu: "EE. UU.", usa: "EE. UU.", estadosunidos: "EE. UU." };
+const fotoFija = (n) => FOTOS_FIJAS[n] || FOTOS_FIJAS[ALIAS[norm(n)]] ||
+  Object.entries(FOTOS_FIJAS).find(([k]) => norm(k) === norm(n))?.[1];
+
+// Foto de cabecera de cada región
 const foto = (img) => img?.url ? `
   <figure class="banner">
     <img src="${esc(img.url)}" alt="${esc(img.lugar)}" loading="lazy" onerror="this.parentNode.remove()">
-    <figcaption>${esc(img.lugar)}${img.pagina ? ` · <a href="${esc(img.pagina)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : ""}</figcaption>
+    <figcaption>${esc(img.lugar)}${img.pagina ? ` · <a href="${esc(img.pagina)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : ""}${img.credito ? ` · ${esc(img.credito)}` : ""}</figcaption>
   </figure>` : "";
 
 
@@ -98,7 +112,7 @@ function pintar(d) {
   for (const r of d.regiones || []) {
     const secs = (r.secciones || []).filter((s) => s.items?.length)
       .map((s) => `<h3>${esc(s.tema)}</h3>${lista(s.items)}`).join("");
-    if (secs) html += bloque(`${r.bandera || ""} ${esc(r.nombre)}`, foto(r.imagen) + secs, "region");
+    if (secs) html += bloque(`${r.bandera || ""} ${esc(r.nombre)}`, foto(fotoFija(r.nombre) || r.imagen) + secs, "region");
   }
 
   if (d.me_afecta?.length) html += bloque("💶 Lo que me afecta", lista(d.me_afecta));
