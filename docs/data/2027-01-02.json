@@ -1,0 +1,288 @@
+{
+  "fecha": "2027-01-02",
+  "titulo": "Sábado 2 de enero de 2027",
+  "semanal": false,
+  "frase": {
+    "texto": "Levántate, resplandece; que ha venido tu luz, y la gloria de Jehová ha nacido sobre ti.",
+    "referencia": "Isaías 60:1"
+  },
+  "tema_del_dia": {
+    "titulo": "EE. UU. e Israel reabren la ofensiva contra Irán",
+    "texto": "Estados Unidos e Israel han lanzado una nueva oleada de ataques contra Irán, con Fordow y un búnker vinculado al líder supremo entre los objetivos y un balance provisional de más de 42 muertos, en su mayoría civiles. Teherán ha respondido con misiles contra Israel y con el veto al atraque de petroleros en los terminales del golfo Pérsico y del golfo de Omán. Las aerolíneas europeas han suspendido vuelos a Oriente Medio y el petróleo queda como principal variable para los mercados.",
+    "fuente": "El Mundo",
+    "url": "https://www.elmundo.es/internacional/2027/01/02/6b38be7afc6c83af6f8b4571.html"
+  },
+  "regiones": [
+    {
+      "nombre": "España",
+      "bandera": "🇪🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "María Jesús Montero cree que Pedro Sánchez seguirá en un \"segundo plano\" tras dimitir y desea que una mujer le suceda al frente del PSOE.",
+              "fuente": "Europa Press",
+              "url": "https://www.europapress.es/andalucia/noticia-montero-cree-sanchez-seguira-segundo-plano-dimision-desea-le-suceda-mujer-lider-psoe-20270102102951.html"
+            },
+            {
+              "texto": "Una encuesta de El Mundo recoge que tres de cada cuatro votantes de Vox quieren que el partido entre en el Gobierno del PP, y solo el 19,6% prefiere que quede fuera.",
+              "fuente": "El Mundo",
+              "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Las pensiones contributivas suben un 3,5% desde el 1 de enero y el salario mínimo interprofesional sube un 5,3%.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
+            },
+            {
+              "texto": "El Gobierno en funciones prorroga un año más el impuesto especial a la banca, con el objetivo de recaudar 1.400 millones de euros adicionales.",
+              "fuente": "Expansión",
+              "url": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "España contabiliza 177.517 grullas este invierno, una cifra que la lluvia podría estar ocultando como señal de recuperación tras la gripe aviar.",
+              "fuente": "ECOticias.com",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mNmIwYjJJcUh1TWdEdkppbUxJa0tObGt5SWxJU3F2WFIxeTdPeUI2TFJKZjRmajZyRm14TmNaaVlna2xTT1pJNmVnbTBTd00wang3akdUY1lqbU1OVE5pMHJSd2VwSGw0S3RLZVF0YVFlU0w2aFBGa2FjNEY?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alhambra_in_the_evening.jpg/1280px-Alhambra_in_the_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Alhambra Granada",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Alhambra_in_the_evening.jpg"
+      }
+    },
+    {
+      "nombre": "Suecia",
+      "bandera": "🇸🇪",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Desde el endurecimiento del requisito salarial para inmigrantes laborales en otoño, una trabajadora de guardería de 33 años será expulsada de Suecia por ganar unas 700 coronas menos de lo exigido.",
+              "fuente": "SVT Nyheter",
+              "url": "https://www.svt.se/nyheter/lokalt/stockholm/tjanade-700-kronor-for-lite-i-lon-nu-utvisas-hon-fran-sverige"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "Las matriculaciones de Tesla en Suecia alcanzan su nivel más alto en 27 meses, y en Dinamarca suben un 63%.",
+              "fuente": "electric-vehicles.com",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3EtT016XzBVd3ZzdERfNVJSaGdWT2VzcjJoVENSZi1zYldRMzBqYl9jeW5iSElWcEJqZ2dZQjlLMGkyQllFdU8xZHJCY0xQZHdjdTlRcjVZX2FxNGRydmNTXzZuX3dibmdRMm9nMV96eU96SGxTeXpDaTVzUmVwZWcyVWRoNVpUU21CUzVwWjcwMDBJQ3lITFJxSnRYYm83aDdXVUVldkM?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uppsala_domkyrka_April_2013.jpg/1280px-Uppsala_domkyrka_April_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Uppsala Cathedral",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Uppsala_domkyrka_April_2013.jpg"
+      }
+    },
+    {
+      "nombre": "Polonia",
+      "bandera": "🇵🇱",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "El exministro Michał Woś será juzgado por presunto abuso de poder y afirma que la acusación se basa en cargos inventados.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2027/01/01/former-polish-government-minister-to-stand-trial-over-alleged-abuse-of-power/"
+            },
+            {
+              "texto": "Polonia condena el asesinato de cristianos en Nigeria y Mozambique, donde varias decenas de personas murieron en ataques recientes.",
+              "fuente": "Notes from Poland",
+              "url": "https://notesfrompoland.com/2027/01/01/poland-condemns-killings-of-christians-in-nigeria-and-mozambique/"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "El salario mínimo en Polonia sube a 4.950 eslotis.",
+              "fuente": "Revolution Radio",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1QxYXowOFNBY0JRR1Y2c2V3aVd0aTBGRHYtZUFjYmhnQm5qbEVOa3hjcy1FemtCSGQxWURma0d3ZmxkSlFjXzZuTHdEWVBpVllLTzFDa3hta1FwUlJxdWRLTlpSMnFUWnFSZHVaMVpjRzNmS0liZ2paMGRWT1hBOFhQV2JaN3Uwa1hJanhwQmtmX2swbVpxbC1LajFrSTg?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Vientos de fuerza huracanada dejan a miles de personas sin electricidad en el sur de Polonia.",
+              "fuente": "TVP World",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEpGSHJsS1RXVF9XaUExeEx5Q2JyVTZYTFVFbzNHbGxHbDluUV9lZTVXbWxXQl9sTVNjLVNpanhNTmRkcWktZm1mNnVIYldycmhETnVLRXN0WjdJU0V6RlNlSV9Gel90S2ZPU1MybGVxdDN6MzUyb21vYjNrWjRoSXdpU1FTQQ?oc=5"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG/1280px-Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Bieszczady",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bieszczady_-_view_from_Po%C5%82onina_Cary%C5%84ska.JPG"
+      }
+    },
+    {
+      "nombre": "Unión Europea",
+      "bandera": "🇪🇺",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "La UE pide contención a todas las partes tras los ataques a Irán y reclama romper el ciclo de violencia y volver al diálogo nuclear.",
+              "fuente": "Demócrata",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzI3Nk9mN0l0WE5BSGVwdmw4UFhVbnpyS2YyMjlKUVBIeVNsXzk5TWE5MEtWc0RrdS1YZFJsdENTbEMxc0U0dkt6ZTgza0tac3FtY25rLVJac3RBdVQzSFgzd1plWlNkV013cWkwV2tfT1NyUERqYnVaaW5VX2ZVQWUtdVRGSk1CRnhodWN3RUV1LVZVb3N1S2paVzVxS3FWWVlhR1k0dDJwMlM2ZDlaaEI5djFiMWNPMllVUC1n0gHDAUFVX3lxTE1kUzQwWmI0dFhxR1p5cHpwOGRNZ3FldlZ0c0dkSkZiNGZqZzBtWlZlV0hFVU9CUVVJYk55WFh3Z3NNXzZBcjkxQkd0WlN1WnVtaFRSRTlISDlkS1NKektaUll1YVV2OTB1VHBESXAtcW1reVlENUZQOUQtVFhwQ0laaEhIVmVZbXU4cVd6RldxYW8yZ0ZHMDBncGJPWnRYcnN2YzJ3M2hJOGNlQWpRaGRUcTE2MnVDckVSX0lselhReE1ZOA?oc=5"
+            }
+          ]
+        },
+        {
+          "tema": "Economía",
+          "items": [
+            {
+              "texto": "La prohibición europea de importar gas natural licuado ruso entró en vigor el viernes, como paso hacia el fin total de las compras de energía rusa.",
+              "fuente": "The Local Sweden",
+              "url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hallstatt_-_Zentrum_.JPG/1280px-Hallstatt_-_Zentrum_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Hallstatt",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG"
+      }
+    },
+    {
+      "nombre": "EE. UU.",
+      "bandera": "🇺🇸",
+      "secciones": [
+        {
+          "tema": "Política",
+          "items": [
+            {
+              "texto": "Trump ha lanzado operaciones militares en Cuba e Irán a pocos días de que los demócratas tomen el control del Congreso, lo que anticipa un choque con la nueva mayoría.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "texto": "Trump dice esperar que la familia Castro \"se vaya\" de Cuba y mantiene \"todas las opciones\" sobre la mesa.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "tema": "Medioambiente",
+          "items": [
+            {
+              "texto": "Las tormentas del día de Año Nuevo inundan Los Ángeles y obligan a aplazar por primera vez en más de cien años el Rose Bowl, mientras la sierra acumula nieve intensa.",
+              "fuente": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Grand_Canyon_South_Rim_at_Sunset.jpg/1280px-Grand_Canyon_South_Rim_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "lugar": "Grand Canyon",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_at_Sunset.jpg"
+      }
+    }
+  ],
+  "me_afecta": [
+    {
+      "texto": "MSCI World: las bolsas mundiales siguen a la baja tras unas actas de la Fed de tono restrictivo, con el petróleo cediendo, y la escalada en Irán añade incertidumbre al inicio del año.",
+      "fuente": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWtSVjM1MEJoaVJKNTA1ZDJmR2Fwb3hZTTZudmdkLUZybVpxbG00UGQzN0dyZHVLU20weGtKVTF5X242TzNMeGFvNUM0dFQ1UER3VlhfWHNhSXlhSmhsSlo0NjJ0UXRCRFhnSUpJcmstcjk2eVJTT1RLQTdlNDVrX0ExSzhxT0xfel9SXw?oc=5"
+    },
+    {
+      "texto": "Emergentes: el índice de Indonesia perdió cerca de un 40% en 2026, el peor entre los grandes mercados, y en India el petróleo a 90 dólares frena al Nifty y al Sensex pese a las compras de extranjeros.",
+      "fuente": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFFmN2t4Ri04NzE5RnhOOS1TZ0tvWGVOSmN1bS10VWczMk4zRkl4WVlDQXVxQzZZam43S2lKdS1SclVVcW1PVjAzRFdwRGdwLVdiQm9Gci1HTlp4VjNEQWZCUG9wVHBlQlRpVEVCUDdiRC1VTWR6dm90dndDQWVpS0FCaTVDOGNQZjZDRmMxOVhvZw?oc=5"
+    },
+    {
+      "texto": "El euríbor cierra 2026 en el 3,33%, su nivel más alto desde 2024, lo que encarece unos 100 euros al mes las hipotecas variables, y la banca prevé que ronde el 3% en 2027.",
+      "fuente": "navarra información",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdjJuWVAyek1DbXl2clo0by1vdWlVMHdzRkNwbEdrcEk4RUoxS0JuLWpKNEE2T1dvVmNIVDhvUHktS25SdEhfUFUwbS1HMmRGM2N2d0cwd3lkTUNLUjVSUURQcDBCUklFWVR4TmdueEJTVGJYVl9hcDVRUmI3ZVJENXQwbjNQUE9kTEpMT20yYktXSWp5Um5ncDJTMl8wUjJuNm1hQ19GU3pTOUtjYjhuYXI2d0R4d2IxMzRyNWRnc0ZJN193NWx6ZDk4R05GZlJGZ0JFaHFmZkJfTGpqVVVydEZHRQ?oc=5"
+    },
+    {
+      "texto": "Luz en Suecia: el precio de la electricidad sube en todo el país, y la prensa sueca ya publica las horas más caras del día.",
+      "fuente": "Oskarshamns-Nytt",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGpJaHFMREFWbG1wbzNFNDhwaEFkNDY5LW8ybFZuaTFGbFUxeFZMRU5kaUEwdU1PYThwOFFnSWE5LU5RQUU2QXVlcEx6YThRWDVKZDNWbnhLQ0s3S21TdTJrVThKblBneGRKZ0ZqQklPLUpjTXRNaXBXNElTcUtBRnhYSlJMVm4tRnlNaFhiTUZmUG8?oc=5"
+    },
+    {
+      "texto": "Para la mudanza: The Local resume los cambios de enero de 2027 en Suecia, con restricciones en prestaciones, cambios fiscales y novedades de defensa.",
+      "fuente": "The Local Sweden",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNVkpieWpma2RHMTE0Y1ZJQV9zY1J6VUZqNG1ZcWt3Rjhnc1lMRlFXOWpQV20yNG50Wi01eVUwNzBFS25fdjFENmNXdDRwVE13aVJfRV94M0N1MDNMQXpLZHFnQ2dmTTVPWHB3NGJXVnZaZ09yRldEU09WdFluQ0toN2tWaFFqTEUzVzV2eVJOOERBVmJyT3I3T1lsdE52NXV5cXZHMDJWS0hJY3QyOW1YRDgzenFoYWREUGg1YlZHS2l1bnM5YzJMWm82TFZ4cjNISmFNVkRJQUhBNVlnSFVXMVZaTnZQVFpEVnVUMllDdEl4aURuQnRFY1d4SEViSzYxUU9iOWpadnBQODlMM2dLRVgwdl96dHNaUThPSXpoUkJyMWV4UmM4RXpQUW5keEY3Z3gzN0t2MU1LLXZYN0w0MkZmaWhUbEVqMlFVajM2ZnNad0lDYkVNWmdJalh3OTVZbi14dWpnWEJNYld1RUxoOFJBSFhpTktXdHg4bTduX3cyeHN0WWtYT01mdWlwbkI0QTRhSXdHeS01U0VrTjZmZzhFZVRYNUs4LTBTYzFPOWlMZ3dOV0dsNlFR?oc=5"
+    }
+  ],
+  "positivas": [
+    {
+      "texto": "El gato montés europeo se reproduce en la campiña inglesa por primera vez en más de un siglo, con camadas nacidas en Somerset tras soltar 36 ejemplares.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "imagen": ""
+    },
+    {
+      "texto": "Propietarios privados del \"Reino de las Flores\" de Sudáfrica ceden voluntariamente sus terrenos para crear nuevas áreas protegidas.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "imagen": ""
+    },
+    {
+      "texto": "Un análisis de cien años muestra que los árboles absorben hoy un 25% más de carbono que hace un siglo, porque hacen la fotosíntesis con más eficiencia.",
+      "fuente": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "imagen": ""
+    },
+    {
+      "texto": "Las hojas de fresa desechadas tienen más polifenoles antioxidantes que la fruta y podrían ayudar a proteger las neuronas frente al párkinson.",
+      "fuente": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "imagen": ""
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "Sábado 2 ene",
+      "texto": "Termina la tregua de Año Nuevo entre Rusia y Ucrania."
+    },
+    {
+      "fecha": "Sábado 2 ene",
+      "texto": "Se disputa el Rose Bowl, aplazado por primera vez en su historia por las tormentas en California."
+    },
+    {
+      "fecha": "Sábado 2 y domingo 3 ene",
+      "texto": "La borrasca Eric trae lluvia el sábado y nieve desde los 800 metros el domingo en España."
+    },
+    {
+      "fecha": "Hasta el 31 ene",
+      "texto": "Plazo en Polonia para que los propietarios de casas presenten la declaración obligatoria, con multa de 5.000 eslotis."
+    },
+    {
+      "fecha": "Martes 12 y miércoles 13 ene",
+      "texto": "Debate de investidura de Alberto Núñez Feijóo en el Congreso."
+    }
+  ],
+  "generado": "2027-01-02T11:44+01:00"
+}
