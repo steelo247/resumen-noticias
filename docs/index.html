@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e0f11">
@@ -189,24 +189,42 @@ button,input,select{font:inherit;color:inherit}
 <section class="view" id="v-cartera">
 <main>
   <div class="head"><button class="back" data-ir="inicio" aria-label="Volver al menú">‹</button><h1>Cartera</h1></div>
-  <p class="note">Datos de ejemplo: cambia las cifras por las tuyas.</p>
   <h2>Tu cartera hoy</h2>
   <div class="form">
-    <label>MSCI World (€)<input id="kw" type="number" inputmode="decimal" value="8500"></label>
-    <label>Emergentes (€)<input id="ke" type="number" inputmode="decimal" value="1200"></label>
-    <label>Objetivo World (%)<input id="kp" type="number" inputmode="decimal" value="85"></label>
-    <label>Aportación mensual (€)<input id="kc" type="number" inputmode="decimal" value="300"></label>
+    <label>MSCI World (€)<input id="kw" type="number" inputmode="decimal" value="44000"></label>
+    <label>Emergentes (€)<input id="ke" type="number" inputmode="decimal" value="6700"></label>
+    <label>Objetivo World (%)<input id="kp" type="number" inputmode="decimal" value="90"></label>
+    <label>Aportación mensual (€)<input id="kc" type="number" inputmode="decimal" placeholder="0"></label>
+    <label>Kutxabank (€)<input id="kk" type="number" inputmode="decimal" value="10000"></label>
+    <label>TAE Kutxabank (%)<input id="kt" type="number" inputmode="decimal" value="1.5" step="0.1"></label>
   </div>
+  <label class="chk"><input id="kx" type="checkbox" checked> Contar Kutxabank para la entrada</label>
   <div id="reparto"></div>
-  <h2>Proyección</h2>
+  <h2>Objetivo Donosti</h2>
   <div class="form">
-    <label>Rentabilidad anual (%)<input id="kr" type="number" inputmode="decimal" value="6" step="0.5"></label>
-    <label>Años<input id="ka" type="number" inputmode="decimal" value="20"></label>
+    <label>Precio del piso (€)<input id="kpiso" type="number" inputmode="decimal" value="500000"></label>
+    <label>Entrada + gastos (%)<input id="kent" type="number" inputmode="decimal" value="30"></label>
   </div>
-  <div class="card" style="margin-top:12px"><svg id="graf" width="100%" height="220" role="img" aria-label="Proyección de la cartera"></svg></div>
-  <div class="res" id="r-proy"></div>
-  <p class="note">La proyección usa una rentabilidad constante: es una estimación, no una previsión.</p>
+  <div class="form esc">
+    <label><span><i class="sw" style="background:var(--c1)"></i>Malo (%)</span><input id="r1" type="number" inputmode="decimal" value="4" step="0.5"></label>
+    <label><span><i class="sw" style="background:var(--c2)"></i>Normal (%)</span><input id="r2" type="number" inputmode="decimal" value="7" step="0.5"></label>
+    <label><span><i class="sw" style="background:var(--c3)"></i>Optimista (%)</span><input id="r3" type="number" inputmode="decimal" value="10" step="0.5"></label>
+  </div>
+  <div class="card" style="margin-top:12px;position:relative"><svg id="graf" width="100%" height="240" role="img" aria-label="Proyección de la cartera en tres escenarios frente a la entrada del piso"></svg><div id="tip" class="tip" hidden></div></div>
+  <div class="res res3" id="r-proy"></div>
+  <p class="note">Rentabilidad anual constante (histórico MSCI World en euros ≈ 8,4 % antes de comisiones; el normal usa un 7 % más prudente). Al vender pagarás impuestos sobre la plusvalía, así que en la práctica necesitarás algo más que la entrada. Es una estimación, no una previsión.</p>
 </main>
+<style>
+:root{--c1:#6f9bf2;--c2:#c8922a;--c3:#2fa36f}
+.form.esc{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:10px}
+.form.esc span{display:flex;align-items:center;gap:6px}
+.chk{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:var(--soft)}.chk input{width:20px;height:20px;accent-color:var(--gold)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px}
+.res3{grid-template-columns:repeat(3,minmax(0,1fr))}.res3 b{font-size:20px}
+.res3>div{border-top:3px solid var(--k);padding:10px}.res3 span{font-size:12px}
+.tip{position:absolute;top:10px;background:#0e0f11;border:1px solid var(--line);border-radius:10px;padding:6px 9px;font-size:12px;line-height:1.45;pointer-events:none;white-space:nowrap}
+.tip i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+</style>
 </section>
 
 <script src="sueco.js"></script>
@@ -289,22 +307,46 @@ function comb(){const G=n('cg'),Q=n('cq'),p=n('cp');
   $('r-comb').innerHTML=caja(f(1.35*G+1.5*Q,1)+' kN','ELU: 1,35·G + 1,5·Q')+caja(f(G+Q,1)+' kN','ELS característica: G + Q')+caja(f(G+p*Q,1)+' kN','ELS cuasipermanente: G + ψ2·Q')+caja(f(G,1)+' kN','Solo permanente');}
 
 // --- cartera ---
+const CK=['kw','ke','kp','kc','kk','kt','kx','kpiso','kent','r1','r2','r3'];
+try{const g=JSON.parse(localStorage.getItem('cartera2')||'null');if(g)CK.forEach(k=>{if(g[k]!==undefined&&$(k)){if($(k).type==='checkbox')$(k).checked=g[k];else $(k).value=g[k];}});}catch(e){}
+function guardarCartera(){try{const g={};CK.forEach(k=>g[k]=$(k).type==='checkbox'?$(k).checked:$(k).value);localStorage.setItem('cartera2',JSON.stringify(g));}catch(e){}}
 function reparto(){const W=n('kw'),E=n('ke'),pw=n('kp')/100,C=n('kc'),T=W+E;const aw=T?W/T:0;
   const tras=T+C,compraW=Math.max(0,Math.min(C,tras*pw-W)),compraE=C-compraW,desv=(aw-pw)*100;
-  $('reparto').innerHTML=`<div class="card" style="margin-top:12px"><span class="note">Reparto actual · total ${f(T)} €</span>
+  const K=n('kk');$('reparto').innerHTML=`<div class="card" style="margin-top:12px"><span class="note">Invertido ${f(T)} € · Kutxabank ${f(K)} € · <b style="color:var(--ink)">total ${f(T+K)} €</b></span>
    <div class="bar" style="height:16px;display:flex"><i style="width:${aw*100}%;background:var(--gold);border-radius:0"></i><i style="width:${(1-aw)*100}%;background:#8fa3c7;border-radius:0"></i></div>
    <p class="note">World ${f(aw*100,1)} % · Emergentes ${f((1-aw)*100,1)} % · objetivo ${f(pw*100,0)}/${f(100-pw*100,0)}</p>
    <div class="verdict">${Math.abs(desv)<1?'Estás en tu reparto objetivo.':'Te desvías '+f(Math.abs(desv),1)+' puntos del objetivo.'}</div>
-   <p style="margin:6px 0 0">Este mes, de tus ${f(C)} €: <b style="color:var(--gold)">${f(compraW)} € a World</b> y <b style="color:#8fa3c7">${f(compraE)} € a Emergentes</b>.</p></div>`;}
-function serie(){const P=n('kw')+n('ke'),C=n('kc'),r=n('kr')/100/12,a=Math.max(1,Math.min(50,Math.round(n('ka'))));
-  const pts=[],apo=[];for(let y=0;y<=a;y++){const m=y*12,g=r?P*(1+r)**m+C*((1+r)**m-1)/r:P+C*m;pts.push(g);apo.push(P+C*m);}return{pts,apo,a};}
-function dibujar(){const s=$('graf'),W=s.clientWidth||320,H=220,{pts,apo,a}=serie(),max=Math.max(...pts)*1.08,pad=44;
-  const x=i=>pad+(W-pad-10)*i/a,y=v=>H-24-(H-40)*v/max,line=arr=>arr.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
-  const ticks=[0,.5,1].map(t=>max/1.08*t);
-  s.innerHTML=ticks.map(v=>`<line x1="${pad}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#25282d"/><text x="${pad-6}" y="${y(v)+4}" fill="#9a9ca1" font-size="11" text-anchor="end">${f(v/1000)}k</text>`).join('')+
-   `<path d="${line(apo)}" fill="none" stroke="#8fa3c7" stroke-width="2" stroke-dasharray="5 4"/><path d="${line(pts)}" fill="none" stroke="#e0b354" stroke-width="3"/>`+
-   `<text x="${x(a)}" y="${H-6}" fill="#9a9ca1" font-size="11" text-anchor="end">${a} años</text><text x="${pad}" y="${H-6}" fill="#9a9ca1" font-size="11">hoy</text>`;
-  $('r-proy').innerHTML=caja(f(pts[a])+' €','Valor estimado en '+a+' años')+caja(f(apo[a])+' €','Total aportado')+caja(f(pts[a]-apo[a])+' €','Ganancia estimada')+caja(f(n('kr'),1)+' %','Rentabilidad anual supuesta');}
+   ${C>0?`<p style="margin:6px 0 0">Este mes, de tus ${f(C)} €: <b style="color:var(--gold)">${f(compraW)} € a World</b> y <b style="color:#8fa3c7">${f(compraE)} € a Emergentes</b>.</p>`:''}</div>`;}
+const ESC=[['r1','Malo','var(--c1)','#6f9bf2','6 5'],['r2','Normal','var(--c2)','#c8922a',''],['r3','Optimista','var(--c3)','#2fa36f','2 4']];
+const AÑO0=new Date().getFullYear();
+function meses(P,C,r,obj,K,ik){if(P+K>=obj)return 0;let v=P,c=K;const i=r/100/12;for(let m=1;m<=720;m++){v=v*(1+i)+C;c*=1+ik;if(v+c>=obj)return m;}return null;}
+let G=null;
+function dibujar(){const s=$('graf');if(!s.clientWidth)return;guardarCartera();
+  const P=n('kw')+n('ke'),C=n('kc'),K=$('kx').checked?n('kk'):0,ik=n('kt')/100/12,obj=n('kpiso')*n('kent')/100,W=s.clientWidth,H=240,padL=42,padR=12,top=14,bot=26;
+  const cruces=ESC.map(e=>meses(P,C,n(e[0]),obj,K,ik));
+  const mN=cruces[1]??cruces[2]??360;let A=Math.ceil(mN/12)+4;A=Math.max(8,Math.min(35,A));
+  const series=ESC.map(e=>{const i=n(e[0])/100/12,arr=[P+K];let v=P,c=K;for(let m=1;m<=A*12;m++){v=v*(1+i)+C;c*=1+ik;if(m%12===0)arr.push(v+c);}return arr;});
+  const max=Math.max(obj*1.35,series[1][A]*1.08);
+  const x=y=>padL+(W-padL-padR)*y/A,y=v=>top+(H-top-bot)*(1-v/max);
+  const step=max>400000?100000:max>150000?50000:25000;let h='';
+  for(let v=0;v<=max;v+=step)h+=`<line x1="${padL}" x2="${W-padR}" y1="${y(v)}" y2="${y(v)}" stroke="#25282d"/><text x="${padL-6}" y="${y(v)+4}" fill="#9a9ca1" font-size="11" text-anchor="end">${v?f(v/1000)+'k':'0'}</text>`;
+  const ty=A>20?10:5;for(let t=0;t<=A;t+=ty)h+=`<text x="${x(t)}" y="${H-8}" fill="#9a9ca1" font-size="11" text-anchor="${t?'middle':'start'}">${AÑO0+t}</text>`;
+  h+=`<line x1="${padL}" x2="${W-padR}" y1="${y(obj)}" y2="${y(obj)}" stroke="#e8e6e1" stroke-width="1.5" stroke-dasharray="3 4"/><text x="${padL+4}" y="${y(obj)-6}" fill="#e8e6e1" font-size="11">Entrada ${f(obj/1000)}k €</text>`;
+  h+=`<clipPath id="clp"><rect x="${padL}" y="${top-6}" width="${W-padL-padR+6}" height="${H-top-bot+6}"/></clipPath>`;
+  series.forEach((a,k)=>{h+=`<path clip-path="url(#clp)" d="${a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('')}" fill="none" stroke="${ESC[k][3]}" stroke-width="${k===1?3:2}" stroke-dasharray="${ESC[k][4]}" stroke-linecap="round"/>`;});
+  cruces.forEach((m,k)=>{if(m==null||m/12>A)return;h+=`<circle cx="${x(m/12)}" cy="${y(obj)}" r="5" fill="${ESC[k][3]}" stroke="#17191c" stroke-width="2"/>`;});
+  h+=`<line id="cross" x1="0" x2="0" y1="${top}" y2="${H-bot}" stroke="#9a9ca1" stroke-width="1" visibility="hidden"/>`;
+  s.innerHTML=h;G={A,series,x,padL,padR,W};notip();
+  $('r-proy').innerHTML=ESC.map((e,k)=>{const m=cruces[k];const t=m==null?'+60 años':m===0?'Ya':(AÑO0+Math.floor(m/12)+(new Date().getMonth()+m%12>=12?1:0));
+    const d=m==null?'no llega':m===0?'cubierto':`${f(m/12,0)} años`;return `<div style="--k:${e[3]}"><span>${e[1]}</span><b>${t}</b><span>${f(n(e[0]),1)} % · ${d}</span></div>`;}).join('');}
+function tip(ev){if(!G)return;const s=$('graf'),r=s.getBoundingClientRect(),px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;
+  const t=Math.max(0,Math.min(G.A,Math.round((px-G.padL)/(G.W-G.padL-G.padR)*G.A))),cx=G.x(t),c=$('cross');
+  c.setAttribute('x1',cx);c.setAttribute('x2',cx);c.setAttribute('visibility','visible');
+  const el=$('tip');el.hidden=false;el.innerHTML=`<b>${AÑO0+t}</b><br>`+ESC.map((e,k)=>`<i style="background:${e[3]}"></i>${e[1]} ${f(G.series[k][t]/1000,0)}k €`).join('<br>');
+  const w=el.offsetWidth;el.style.left=Math.max(8,cx+16+w>G.W?cx-w-16:cx+16)+'px';}
+function notip(){$('tip').hidden=true;const c=$('cross');if(c)c.setAttribute('visibility','hidden');}
+$('graf').addEventListener('pointermove',tip);$('graf').addEventListener('pointerdown',tip);$('graf').addEventListener('pointerleave',notip);
+$('graf').addEventListener('touchmove',tip,{passive:true});$('graf').addEventListener('touchend',()=>setTimeout(notip,1500));
 const ro=new ResizeObserver(dibujar);ro.observe($('graf'));
 
 // --- divisa: cambio oficial del BCE (Frankfurter), guardado por si no hay conexión ---
