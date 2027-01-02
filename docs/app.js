@@ -87,6 +87,7 @@ async function tiempoCiudad(c) {
 
 async function cargarTiempo() {
   const caja = document.getElementById("tiempo");
+  if (!caja) return;
   try {
     const partes = await Promise.all(CIUDADES.map(tiempoCiudad));
     caja.innerHTML = partes.join("");

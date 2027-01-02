@@ -32,6 +32,12 @@ button,input,select{font:inherit;color:inherit}
 <style>
 .top{display:flex;align-items:center;gap:12px;padding:calc(18px + env(safe-area-inset-top)) 0 6px}
 .top img{width:52px;height:52px;border-radius:12px}
+.top{justify-content:space-between;gap:10px}
+.top p{font-size:13px}
+.tw{display:grid;gap:6px;flex:none}
+.tw>div{display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 10px;line-height:1.15;min-height:44px}
+.tw .ic{font-size:17px}.tw b{font-size:16px}.tw small{color:var(--soft);font-size:11px;display:block;white-space:nowrap}
+.tw:empty{display:none}
 .top p{margin:0;color:var(--soft);font-size:14px}
 .hola{font-size:32px;font-weight:700;line-height:1.05;margin:18px 0 4px}
 .menu{display:grid;gap:12px;margin-top:18px}
@@ -53,11 +59,11 @@ button,input,select{font:inherit;color:inherit}
 </style>
 <section class="view on" id="v-inicio">
 <main>
-  <div class="top"><img id="logo" alt="Logo Daily News"><div><h1>Daily News</h1><p id="hoy"></p></div></div>
+  <div class="top"><div style="display:flex;align-items:center;gap:12px"><img id="logo" alt="Logo Daily News"><div><h1>Daily News</h1><p id="hoy"></p></div></div><div class="tw" id="tw" aria-label="El tiempo hoy"></div></div>
   <nav class="menu">
     <a class="tile t-news" href="noticias.html">
       <svg viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="26" rx="4" fill="none" stroke="#e0b354" stroke-width="3"/><path d="M12 17h20M12 23h20M12 29h12" stroke="#e0b354" stroke-width="3" stroke-linecap="round"/></svg>
-      <div><b>Noticias diarias</b><span>Tu resumen de hoy, el tiempo y la agenda</span></div></a>
+      <div><b>Noticias diarias</b><span>Tu resumen de hoy y la agenda</span></div></a>
     <button class="tile" data-ir="winthrop">
       <svg viewBox="0 0 44 44"><rect x="8" y="5" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="17" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><rect x="8" y="29" width="28" height="10" rx="2.5" fill="none" stroke="#8fa3c7" stroke-width="2.5"/><circle cx="14" cy="10" r="2" fill="#6fcf97"/><circle cx="14" cy="22" r="2" fill="#6fcf97"/><circle cx="14" cy="34" r="2" fill="#e0b354"/><path d="M20 10h11M20 22h11M20 34h11" stroke="#8fa3c7" stroke-width="2.5" stroke-linecap="round"/></svg>
       <div><b>Winthrop</b><span>Zapatas, pilares, cargas y vigas</span></div></button>
@@ -235,7 +241,7 @@ const n=id=>parseFloat($(id).value)||0;
 const f=(x,d=0)=>x.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
 $('logo').src='icons/apple-touch-icon.png?v=4';
 const hoy=new Date();
-$('hoy').textContent=hoy.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+$('hoy').textContent=hoy.toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});
 
 // --- navegación por hash ---
 const vistas=['inicio','sueco','winthrop','cartera'];
@@ -348,6 +354,16 @@ function notip(){$('tip').hidden=true;const c=$('cross');if(c)c.setAttribute('vi
 $('graf').addEventListener('pointermove',tip);$('graf').addEventListener('pointerdown',tip);$('graf').addEventListener('pointerleave',notip);
 $('graf').addEventListener('touchmove',tip,{passive:true});$('graf').addEventListener('touchend',()=>setTimeout(notip,1500));
 const ro=new ResizeObserver(dibujar);ro.observe($('graf'));
+
+// --- tiempo (Open-Meteo, gratis) ---
+const CIU=[['Madrid',40.4168,-3.7038],['Eskilstuna',59.3666,16.5077]];
+const ICO={0:'☀️',1:'🌤️',2:'⛅',3:'☁️',45:'🌫️',48:'🌫️',51:'🌦️',53:'🌦️',55:'🌧️',56:'🌧️',57:'🌧️',61:'🌧️',63:'🌧️',65:'🌧️',66:'🌧️',67:'🌧️',71:'🌨️',73:'🌨️',75:'❄️',77:'🌨️',80:'🌦️',81:'🌧️',82:'⛈️',85:'🌨️',86:'❄️',95:'⛈️',96:'⛈️',99:'⛈️'};
+const gr=x=>Math.round(x).toString().replace('-','−')+'°';
+function pintaTiempo(d){$('tw').innerHTML=d.map(c=>`<div><span class="ic" aria-hidden="true">${ICO[c.w]||'🌡️'}</span><span><b>${gr(c.t)}</b><small>${c.n} · ${gr(c.min)}/${gr(c.max)}</small></span></div>`).join('');}
+try{const c=JSON.parse(localStorage.getItem('tiempo')||'null');if(c)pintaTiempo(c);}catch(e){}
+(async()=>{try{const d=await Promise.all(CIU.map(async([n,la,lo])=>{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&daily=weather_code,temperature_2m_max,temperature_2m_min&current=temperature_2m,weather_code&timezone=auto&forecast_days=1`);const j=await r.json();
+  return{n,t:j.current.temperature_2m,w:j.current.weather_code??j.daily.weather_code[0],min:j.daily.temperature_2m_min[0],max:j.daily.temperature_2m_max[0]};}));
+  pintaTiempo(d);try{localStorage.setItem('tiempo',JSON.stringify(d))}catch(e){}}catch(e){}})();
 
 // --- divisa: cambio oficial del BCE (Frankfurter), guardado por si no hay conexión ---
 let tasa=null,tasaFecha='',tasaNota='';
